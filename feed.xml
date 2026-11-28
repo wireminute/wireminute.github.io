@@ -5,13 +5,22 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:10:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:19:48 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>More Than 20 Dead as Toxic Bootleg Alcohol Poisonings Spread Across Iran</title>
+      <title>Tear Gas and Petrol Bombs as Thousands Clash With Police in Tirana on Independence Day</title>
+      <link>https://wireminute.com/s/albania-tirana-protests-independence-day-clashes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/albania-tirana-protests-independence-day-clashes.html</guid>
+      <description>Thousands of protesters clashed with police in Tirana on Saturday as an anti-government rally on Albania&apos;s Independence Day turned violent, with demonstrators throwing stones and petrol bombs and officers answering with tear gas, water cannon and rubber bullets.</description>
+      <pubDate>Sat, 28 Nov 2026 22:19:48 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-albania-tirana-protests-independence-day-clashes.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>32 Dead as Toxic Bootleg Alcohol Poisonings Spread Across Iran</title>
       <link>https://wireminute.com/s/iran-bootleg-alcohol-poisoning.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/iran-bootleg-alcohol-poisoning.html</guid>
-      <description>More than 20 people have died and at least 500 have been poisoned across Iran after drinking bootleg alcohol laced with methanol, in a wave of cases that has spread across at least four provinces since mid-November.</description>
+      <description>At least 32 people have died and 865 have been taken to medical centres across Iran after drinking bootleg alcohol laced with methanol, the health ministry said on Saturday, as a poisoning wave that began in mid-November keeps spreading.</description>
       <pubDate>Sat, 28 Nov 2026 21:10:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-bootleg-alcohol-poisoning.jpg" type="image/jpeg" />
@@ -123,6 +132,15 @@
       <pubDate>Sat, 28 Nov 2026 03:39:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-centcom-rejects-iran-claims-tankers-carrier-toll.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Houthis Claim Five Strikes Deep Inside Saudi Arabia, Including Riyadh Airport, as Coalition Hits Back</title>
+      <link>https://wireminute.com/s/saudi-intercepts-houthi-cruise-missile-riyadh.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/saudi-intercepts-houthi-cruise-missile-riyadh.html</guid>
+      <description>Yemen&apos;s Houthis claimed on Saturday they carried out five operations against targets deep inside Saudi Arabia over the previous 48 hours, including a direct hit on Riyadh&apos;s international airport, as Saudi defences intercepted more missiles and the coalition hit back at Houthi assets.</description>
+      <pubDate>Sat, 28 Nov 2026 03:39:20 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-saudi-intercepts-houthi-cruise-missile-riyadh.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Russia Rejects Black Sea Grain-Ship Ceasefire as Ukraine Warns Food Exports Are at Risk</title>
@@ -258,24 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 13:07:00 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-marc-marquez-announces-motogp-retirement.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Australia Sanctions Two Men Accused of Running Iran-Backed Arson Attacks on Synagogue and Kosher Restaurant</title>
-      <link>https://wireminute.com/s/australia-sanctions-iran-linked-antisemitic-arson-suspects.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/australia-sanctions-iran-linked-antisemitic-arson-suspects.html</guid>
-      <description>Australia has placed counter-terrorism financing sanctions on two men it says orchestrated antisemitic arson attacks on a Sydney kosher restaurant and a Melbourne synagogue in 2024 on behalf of Iran&apos;s Revolutionary Guard Corps, naming them publicly for the first time.</description>
-      <pubDate>Fri, 27 Nov 2026 11:09:13 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-australia-sanctions-iran-linked-antisemitic-arson-suspects.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>News Agency AFP Takes Content Platform Offline After Cyberattack</title>
-      <link>https://wireminute.com/s/afp-cyberattack-forum-platform-offline.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/afp-cyberattack-forum-platform-offline.html</guid>
-      <description>One of the world&apos;s biggest news agencies has taken its main content platform offline after a cyberattack in the early hours of Thursday, and says it does not yet know who was behind it.</description>
-      <pubDate>Fri, 27 Nov 2026 10:41:57 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-afp-cyberattack-forum-platform-offline.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
