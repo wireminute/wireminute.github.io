@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:48:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:10:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More Than 20 Dead as Toxic Bootleg Alcohol Poisonings Spread Across Iran</title>
+      <link>https://wireminute.com/s/iran-bootleg-alcohol-poisoning.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-bootleg-alcohol-poisoning.html</guid>
+      <description>More than 20 people have died and at least 500 have been poisoned across Iran after drinking bootleg alcohol laced with methanol, in a wave of cases that has spread across at least four provinces since mid-November.</description>
+      <pubDate>Sat, 28 Nov 2026 21:10:57 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-bootleg-alcohol-poisoning.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Paraguay&apos;s Ex-Economy Minister Arrested in Ueno Bank Collapse Fallout</title>
       <link>https://wireminute.com/s/paraguay-ex-minister-arrested-ueno-bank-collapse.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 11:09:13 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-australia-sanctions-iran-linked-antisemitic-arson-suspects.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>News Agency AFP Takes Content Platform Offline After Cyberattack</title>
-      <link>https://wireminute.com/s/afp-cyberattack-forum-platform-offline.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/afp-cyberattack-forum-platform-offline.html</guid>
-      <description>One of the world&apos;s biggest news agencies has taken its main content platform offline after a cyberattack in the early hours of Thursday, and says it does not yet know who was behind it.</description>
-      <pubDate>Fri, 27 Nov 2026 10:41:57 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-afp-cyberattack-forum-platform-offline.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
