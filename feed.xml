@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:19:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:54:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Somali Pirates Seize Cargo Ship Off Yemen, Then Leave With All 19 Crew Safe</title>
+      <link>https://wireminute.com/s/somali-pirates-seize-cargo-ship-yemen-marsa-virgo.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/somali-pirates-seize-cargo-ship-yemen-marsa-virgo.html</guid>
+      <description>Six armed pirates seized a cargo ship off the southern coast of Yemen on Saturday, taking control of the vessel before leaving it hours later with all 19 crew members safe, maritime authorities said.</description>
+      <pubDate>Sat, 28 Nov 2026 22:54:21 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-somali-pirates-seize-cargo-ship-yemen-marsa-virgo.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tear Gas and Petrol Bombs as Thousands Clash With Police in Tirana on Independence Day</title>
       <link>https://wireminute.com/s/albania-tirana-protests-independence-day-clashes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 13:08:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-saudi-strike-kills-11-civilians-taiz-yemen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Marquez Bows Out at the Top With Shock MotoGP Retirement After Eighth Title</title>
-      <link>https://wireminute.com/s/marc-marquez-announces-motogp-retirement.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/marc-marquez-announces-motogp-retirement.html</guid>
-      <description>Eight-time MotoGP champion Marc Marquez will retire after this weekend&apos;s Valencia Grand Prix, his Ducati team announced on Friday, bringing one of motorcycle racing&apos;s greatest careers to a close at the very top.</description>
-      <pubDate>Fri, 27 Nov 2026 13:07:00 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-marc-marquez-announces-motogp-retirement.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
