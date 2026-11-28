@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:45:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:02:41 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Myanmar Military Strikes Kill About 60 in Three Days, Hitting Wedding, School and Market</title>
+      <link>https://wireminute.com/s/myanmar-airstrikes-wedding-school-market-60-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/myanmar-airstrikes-wedding-school-market-60-killed.html</guid>
+      <description>Myanmar&apos;s military has killed about 60 people in three days of airstrikes, hitting a wedding venue, a school and monastery compound, and a market in three separate parts of the country, according to witnesses and rescue workers.</description>
+      <pubDate>Sat, 28 Nov 2026 20:02:41 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-myanmar-airstrikes-wedding-school-market-60-killed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Magnitude 5.0 Earthquake Jolts Los Angeles Coast During Thanksgiving Weekend</title>
       <link>https://wireminute.com/s/los-angeles-earthquake-manhattan-beach.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 09:53:24 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-india-us-trade-deal-close-goyal-says.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UN Rapporteur Albanese Leaves Costa Rica Airport After Court Orders Her Release</title>
-      <link>https://wireminute.com/s/costa-rica-bars-un-rapporteur-albanese-entry.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/costa-rica-bars-un-rapporteur-albanese-entry.html</guid>
-      <description>Francesca Albanese, the United Nations special rapporteur for the occupied Palestinian territory, has left the airport in San Jose after two nights held there, following a court order, and is due to travel on to Mexico after Costa Rica refused her entry over alleged terror links she calls false.</description>
-      <pubDate>Fri, 27 Nov 2026 09:34:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-francesca-albanese-marea-2026.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
