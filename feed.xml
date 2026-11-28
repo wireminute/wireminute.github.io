@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:07:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:45:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Magnitude 5.0 Earthquake Jolts Los Angeles Coast During Thanksgiving Weekend</title>
+      <link>https://wireminute.com/s/los-angeles-earthquake-manhattan-beach.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/los-angeles-earthquake-manhattan-beach.html</guid>
+      <description>A magnitude 5.0 earthquake struck off the Southern California coast on Saturday morning, shaking Los Angeles, driving shoppers out of stores in Santa Monica and bringing tiles down from a terminal ceiling at the city&apos;s main airport.</description>
+      <pubDate>Sat, 28 Nov 2026 19:45:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-los-angeles-earthquake-manhattan-beach.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Regulators Shut United Fidelity Bank in Biggest US Bank Failure Since 2024</title>
       <link>https://wireminute.com/s/united-fidelity-bank-failure.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 09:34:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-francesca-albanese-marea-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ecuador Flood Toll Rises to 34 as El Niño Rains Displace About 47,000</title>
-      <link>https://wireminute.com/s/ecuador-floods-babahoyo-under-water-toll-30.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ecuador-floods-babahoyo-under-water-toll-30.html</guid>
-      <description>The death toll from El Niño-linked flooding across Ecuador has risen to 34, the country&apos;s risk agency said on Friday, with about 47,000 people displaced and more than 126,000 affected in total.</description>
-      <pubDate>Fri, 27 Nov 2026 09:11:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ecuador-floods-babahoyo-under-water-toll-30.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
