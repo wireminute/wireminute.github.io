@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:02:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:25:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>International Court Rejects Argentina&apos;s Bid to Block Falklands Oil Drilling</title>
+      <link>https://wireminute.com/s/court-rejects-argentina-bid-block-falklands-oil-drilling.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/court-rejects-argentina-bid-block-falklands-oil-drilling.html</guid>
+      <description>An international court has rejected Argentina&apos;s bid to halt British-authorised oil drilling near the Falkland Islands, clearing the way for a major oil project in the disputed waters of the South Atlantic.</description>
+      <pubDate>Sat, 28 Nov 2026 20:25:57 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-court-rejects-argentina-bid-block-falklands-oil-drilling.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Myanmar Military Strikes Kill About 60 in Three Days, Hitting Wedding, School and Market</title>
       <link>https://wireminute.com/s/myanmar-airstrikes-wedding-school-market-60-killed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 10:14:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-zelenskyy-trump-putin-friend-strange-hitler-comparison.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Goyal Says India-US Trade Deal Is Nearly Done as Tariff Threat Hangs Over Talks</title>
-      <link>https://wireminute.com/s/india-us-trade-deal-close-goyal-says.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/india-us-trade-deal-close-goyal-says.html</guid>
-      <description>India&apos;s commerce minister says a long-delayed trade agreement with Washington is close to being finished, days after the United States warned it would raise tariffs on Indian goods to 25 per cent if the two sides fail to agree.</description>
-      <pubDate>Fri, 27 Nov 2026 09:53:24 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-india-us-trade-deal-close-goyal-says.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
