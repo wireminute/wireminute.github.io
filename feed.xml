@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:25:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:48:51 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paraguay&apos;s Ex-Economy Minister Arrested in Ueno Bank Collapse Fallout</title>
+      <link>https://wireminute.com/s/paraguay-ex-minister-arrested-ueno-bank-collapse.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/paraguay-ex-minister-arrested-ueno-bank-collapse.html</guid>
+      <description>Paraguay&apos;s former economy minister has turned himself in to police, becoming the latest senior official arrested over the collapse of Ueno Bank, a crisis that has already brought down the country&apos;s president and frozen the savings of about three million people.</description>
+      <pubDate>Sat, 28 Nov 2026 20:48:51 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-paraguay-ex-minister-arrested-ueno-bank-collapse.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>International Court Rejects Argentina&apos;s Bid to Block Falklands Oil Drilling</title>
       <link>https://wireminute.com/s/court-rejects-argentina-bid-block-falklands-oil-drilling.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 10:41:57 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-afp-cyberattack-forum-platform-offline.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Zelenskyy Says Calling Putin a Friend Is Like Calling Hitler a Friend</title>
-      <link>https://wireminute.com/s/zelenskyy-trump-putin-friend-strange-hitler-comparison.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/zelenskyy-trump-putin-friend-strange-hitler-comparison.html</guid>
-      <description>Volodymyr Zelenskyy has said it is strange for Donald Trump to call Vladimir Putin his friend, likening it to calling Adolf Hitler a friend during the Second World War.</description>
-      <pubDate>Fri, 27 Nov 2026 10:14:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-zelenskyy-trump-putin-friend-strange-hitler-comparison.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
