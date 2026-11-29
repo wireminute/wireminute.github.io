@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:09:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:42:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Guatemala Arrests Retired Colonel Accused in 1982 Killings of 400 Ixil Maya</title>
+      <link>https://wireminute.com/s/guatemala-ex-colonel-arrested-1982-ixil-massacre.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/guatemala-ex-colonel-arrested-1982-ixil-massacre.html</guid>
+      <description>Guatemala has arrested a 73-year-old retired army colonel accused of overseeing the killing and forced disappearance of hundreds of Ixil Maya people during the country&apos;s civil war, in a case human rights groups describe as a long-delayed step toward justice.</description>
+      <pubDate>Sun, 29 Nov 2026 20:42:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-guatemala-ex-colonel-arrested-1982-ixil-massacre.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>India Moves to Expand Parliament by Half, Raising Lok Sabha Seats to 850 as Special Session Opens</title>
       <link>https://wireminute.com/s/india-lok-sabha-seats-543-to-850-delimitation-bill.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 03:39:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-centcom-rejects-iran-claims-tankers-carrier-toll.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Saudi Coalition Strikes Yemen&apos;s Ras Isa Port as Houthis Threaten Saudi Red Sea Ports</title>
-      <link>https://wireminute.com/s/saudi-intercepts-houthi-cruise-missile-riyadh.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-intercepts-houthi-cruise-missile-riyadh.html</guid>
-      <description>The Saudi-led coalition struck Yemen&apos;s Ras Isa fuel port on Sunday after warning civilians to leave, and the Houthis answered by threatening Jeddah and every other Saudi port on the Red Sea coast.</description>
-      <pubDate>Sat, 28 Nov 2026 03:39:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-intercepts-houthi-cruise-missile-riyadh.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
