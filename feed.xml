@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:40:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:22:20 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Warns Iraq Not to Become Trump&apos;s &apos;Tool&apos; as Baghdad Tightens Border in Oil Smuggling Crackdown</title>
+      <link>https://wireminute.com/s/iran-warns-iraq-trump-tool-border-crackdown.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-warns-iraq-trump-tool-border-crackdown.html</guid>
+      <description>Iran has warned Iraq against becoming an instrument of the United States after Baghdad moved to close unofficial border crossings and bring oilfields in the Kurdish region under federal control, in a crackdown Washington has publicly praised.</description>
+      <pubDate>Sun, 29 Nov 2026 05:22:20 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-warns-iraq-trump-tool-border-crackdown.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Used Starlink to Support Attacks on US Forces, Report Says</title>
       <link>https://wireminute.com/s/iran-used-starlink-attacks-us-forces-report.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 21:09:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-venezuela-repeal-simon-bolivar-law-opposition-bans.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hamas Chief&apos;s Son Escapes Gaza Strike as Israel Kills Two Near Medical Clinic</title>
-      <link>https://wireminute.com/s/israel-kills-four-gaza-al-hayya-son-survives-strike.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israel-kills-four-gaza-al-hayya-son-survives-strike.html</guid>
-      <description>Hamas leader Khalil al-Hayya&apos;s last surviving son has escaped an Israeli air strike on his family in Gaza, as Israeli attacks killed more Palestinians across the territory on Friday, including two men near a medical clinic in Gaza City.</description>
-      <pubDate>Fri, 27 Nov 2026 20:40:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israel-kills-four-gaza-al-hayya-son-survives-strike.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
