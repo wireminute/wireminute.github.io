@@ -5,13 +5,22 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:04:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:30:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Spain&apos;s Conservatives Poised for Majority With Far Right as Sanchez Faces Defeat</title>
+      <title>Gunmen Kill 11 Coal Miners in Pakistan&apos;s Balochistan Province</title>
+      <link>https://wireminute.com/s/gunmen-kill-11-coal-miners-balochistan-kohlu.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gunmen-kill-11-coal-miners-balochistan-kohlu.html</guid>
+      <description>Gunmen have killed 11 coal miners in Pakistan&apos;s southwestern province of Balochistan after ambushing the vehicles carrying them to work, police said, in the latest deadly attack on labourers in the restive province.</description>
+      <pubDate>Sun, 29 Nov 2026 22:30:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-11-coal-miners-balochistan-kohlu.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sanchez Concedes Defeat as Spain&apos;s Conservatives Win Majority With Far Right</title>
       <link>https://wireminute.com/s/spain-right-poised-majority-sanchez-defeat.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/spain-right-poised-majority-sanchez-defeat.html</guid>
-      <description>Spain&apos;s conservative People&apos;s Party has won the most votes in Sunday&apos;s snap general election and, together with the far-right Vox party, is poised to win a majority in parliament, bringing eight years of Socialist rule under Pedro Sanchez to an end.</description>
+      <description>Pedro Sanchez has conceded defeat in Spain&apos;s snap general election after the conservative People&apos;s Party and the far-right Vox party won a combined majority in parliament, ending eight years of Socialist rule. Sanchez telephoned People&apos;s Party leader Alberto Nunez Feijoo to congratulate him, according to the state news agency.</description>
       <pubDate>Sun, 29 Nov 2026 22:04:30 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-spain-right-poised-majority-sanchez-defeat.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 05:52:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-american-airlines-jets-clip-wings-reagan-national.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Eight Killed as Peruvian Military Helicopter Crashes in Coca-Growing Valley</title>
-      <link>https://wireminute.com/s/peru-military-helicopter-crash-vraem.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/peru-military-helicopter-crash-vraem.html</guid>
-      <description>Eight Peruvian service members have been killed after an air force helicopter crashed in a remote coca-growing valley in the country&apos;s south-east, the defence ministry said, with the pilot the only survivor.</description>
-      <pubDate>Sat, 28 Nov 2026 05:04:26 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-peru-military-helicopter-crash-vraem.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
