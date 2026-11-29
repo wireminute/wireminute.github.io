@@ -1105,23 +1105,24 @@ var PLACEHOLDER = "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg
 /* Feed list: url, fixed section (or "auto" to classify), strip trailing
    " - Name" from titles where the feed appends it. */
 var GN = "https://news.google.com/rss";
+var GNS = "https://news.google.com/rss/search?q=";
 var GNP = "hl=en-PK&gl=PK&ceid=PK:en";
 var FEEDS = [
   { u: "https://feeds.bbci.co.uk/news/world/rss.xml", sec: "world", strip: 1 },
   { u: "https://www.aljazeera.com/xml/rss/all.xml", sec: "world" },
   { u: "https://feeds.bbci.co.uk/news/politics/rss.xml", sec: "politics", strip: 1 },
-  { u: GN + "/search?q=Pakistan+politics+government&" + GNP, sec: "politics", strip: 1 },
+  { u: GNS + "Pakistan+politics+government&" + GNP, sec: "politics", strip: 1 },
   { u: "https://www.dawn.com/feeds/home", sec: "auto" },
   { u: "https://www.thenews.com.pk/rss/1/1", sec: "auto" },
   { u: GN + "?" + GNP, sec: "auto", strip: 1 },
   { u: "https://feeds.bbci.co.uk/news/business/rss.xml", sec: "business", strip: 1 },
-  { u: GN + "/search?q=Pakistan+business+economy+markets&" + GNP, sec: "business", strip: 1 },
+  { u: GNS + "Pakistan+business+economy+markets&" + GNP, sec: "business", strip: 1 },
   { u: "https://feeds.bbci.co.uk/news/technology/rss.xml", sec: "technology", strip: 1 },
-  { u: GN + "/search?q=technology+AI+smartphones&" + GNP, sec: "technology", strip: 1 },
+  { u: GNS + "technology+AI+smartphones&" + GNP, sec: "technology", strip: 1 },
   { u: "https://feeds.bbci.co.uk/sport/rss.xml", sec: "sports", strip: 1 },
-  { u: GN + "/search?q=Pakistan+cricket+sport&" + GNP, sec: "sports", strip: 1 },
+  { u: GNS + "Pakistan+cricket+sport&" + GNP, sec: "sports", strip: 1 },
   { u: "https://feeds.bbci.co.uk/news/health/rss.xml", sec: "health", strip: 1 },
-  { u: GN + "/search?q=health+hospital+disease&" + GNP, sec: "health", strip: 1 }
+  { u: GNS + "health+hospital+disease&" + GNP, sec: "health", strip: 1 }
 ];
 
 var PROXIES = [
