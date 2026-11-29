@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:54:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:23:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Netanyahu Renews Offer for Eisenkot to Serve First as PM, With Talks Set for Sunday</title>
+      <link>https://wireminute.com/s/netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.html</guid>
+      <description>Benjamin Netanyahu has renewed his offer to let rival Gadi Eisenkot serve first as prime minister in a rotating unity government, and the two men have agreed to meet for talks in Herzliya on Sunday morning, as Israel&apos;s post-election deadlock enters its final days.</description>
+      <pubDate>Sun, 29 Nov 2026 00:23:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Somali Pirates Seize Cargo Ship Off Yemen, Then Leave With All 19 Crew Safe</title>
       <link>https://wireminute.com/s/somali-pirates-seize-cargo-ship-yemen-marsa-virgo.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 15:44:00 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-fury-cleared-to-fight-joshua-after-wife-retracts-claim.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Strike Kills 11 Civilians, Most of Them Children, in Yemen&apos;s Taiz</title>
-      <link>https://wireminute.com/s/saudi-strike-kills-11-civilians-taiz-yemen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-strike-kills-11-civilians-taiz-yemen.html</guid>
-      <description>An air strike has killed 11 civilians, most of them children, in Yemen&apos;s Taiz governorate, according to media linked to the Houthi movement.</description>
-      <pubDate>Fri, 27 Nov 2026 13:08:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-strike-kills-11-civilians-taiz-yemen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
