@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:19:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:19:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pakistan Sends Troops to Saudi Arabia to Strengthen Kingdom&apos;s Defences Amid Houthi Attacks</title>
+      <link>https://wireminute.com/s/pakistan-deploys-troops-saudi-arabia.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pakistan-deploys-troops-saudi-arabia.html</guid>
+      <description>Pakistan has begun sending troops to Saudi Arabia to strengthen the kingdom&apos;s defences against Houthi attacks, its military said on Sunday, the first troop movement under a trilateral defence pact that binds the three countries to defend each other.</description>
+      <pubDate>Sun, 29 Nov 2026 08:19:47 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pakistan-deploys-troops-saudi-arabia.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Says US Drone Struck Fishing Boat in Strait of Hormuz, One Missing</title>
       <link>https://wireminute.com/s/iran-says-us-drone-struck-fishing-boat-hormuz.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 22:19:49 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-sap-confirms-security-incident-github-tokens-project-granite.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UK Benefits Staff Back Online After Cyber Incident, But Public Portals Still Down</title>
-      <link>https://wireminute.com/s/uk-dwp-cyber-incident-benefits-pensions-offline.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/uk-dwp-cyber-incident-benefits-pensions-offline.html</guid>
-      <description>Millions of people in Britain are still unable to reach online benefits and pension services after a serious cyber incident, though internal systems were restarted on Friday evening so staff can help callers while the public portals stay offline.</description>
-      <pubDate>Fri, 27 Nov 2026 21:42:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-uk-dwp-cyber-incident-benefits-pensions-offline.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
