@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:22:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:12:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google Halts Belgian Data Centre Work After Authorities Call Building Illegal</title>
+      <link>https://wireminute.com/s/google-halts-belgian-data-centre-illegal-building.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/google-halts-belgian-data-centre-illegal-building.html</guid>
+      <description>Google has halted construction of a data centre building in southern Belgium after regional authorities ruled the work unlawful, in a new setback for the tech giant&apos;s artificial intelligence building spree in Europe.</description>
+      <pubDate>Sun, 29 Nov 2026 06:12:19 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-google-halts-belgian-data-centre-illegal-building.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Warns Iraq Not to Become Trump&apos;s &apos;Tool&apos; as Baghdad Tightens Border in Oil Smuggling Crackdown</title>
       <link>https://wireminute.com/s/iran-warns-iraq-trump-tool-border-crackdown.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 21:18:40 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-openai-countersues-apple-trade-secrets.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Venezuela to Repeal Law That Banned Opposition Figures From Office for Decades</title>
-      <link>https://wireminute.com/s/venezuela-repeal-simon-bolivar-law-opposition-bans.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/venezuela-repeal-simon-bolivar-law-opposition-bans.html</guid>
-      <description>Venezuela&apos;s National Assembly will move next week to repeal a 2024 law that barred opposition politicians from public office for decades if they backed foreign sanctions, the Assembly&apos;s president announced on Thursday.</description>
-      <pubDate>Fri, 27 Nov 2026 21:09:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-venezuela-repeal-simon-bolivar-law-opposition-bans.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
