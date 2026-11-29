@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:07:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:09:27 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>India Moves to Expand Parliament by Half, Raising Lok Sabha Seats to 850 as Special Session Opens</title>
+      <link>https://wireminute.com/s/india-lok-sabha-seats-543-to-850-delimitation-bill.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/india-lok-sabha-seats-543-to-850-delimitation-bill.html</guid>
+      <description>India&apos;s government has cleared a plan to expand the Lok Sabha from 543 seats to a maximum of 850, the biggest change to the size of Parliament in decades, as a special sitting opens in New Delhi on Monday to take up the constitutional amendment and a linked delimitation bill.</description>
+      <pubDate>Sun, 29 Nov 2026 20:09:27 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-india-lok-sabha-seats-543-to-850-delimitation-bill.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Zelenskyy Says Ukraine Ready for Ceasefire Along Current Front Line, Calling It a &apos;Very Big Compromise&apos;</title>
       <link>https://wireminute.com/s/zelenskyy-ready-ceasefire-along-front-line.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 03:39:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-saudi-intercepts-houthi-cruise-missile-riyadh.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russia Rejects Black Sea Grain-Ship Ceasefire as Ukraine Warns Food Exports Are at Risk</title>
-      <link>https://wireminute.com/s/ukraine-proposes-black-sea-ceasefire-russia-response.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-proposes-black-sea-ceasefire-russia-response.html</guid>
-      <description>Russia has rejected Ukraine&apos;s proposal for a ceasefire covering grain ships in the Black Sea, President Volodymyr Zelenskyy said, as Moscow linked any deal to a halt in Ukrainian strikes on its oil refineries and pipelines.</description>
-      <pubDate>Sat, 28 Nov 2026 03:02:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-proposes-black-sea-ceasefire-russia-response.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
