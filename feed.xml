@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:32:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:36:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Coalition Sweeps Victoria in Landslide, Ending 12 Years of Labor Rule</title>
+      <link>https://wireminute.com/s/victoria-labor-landslide-defeat.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/victoria-labor-landslide-defeat.html</guid>
+      <description>Australia&apos;s Liberal-National Coalition has swept to a landslide win in Victoria&apos;s state election, bringing 12 years of Labor rule in the country&apos;s second-most populous state to an end, with the governing party reduced to a handful of seats.</description>
+      <pubDate>Sun, 29 Nov 2026 02:36:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-victoria-labor-landslide-defeat.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>DPP Gains in Taiwan Local Elections as Voters Back a Return to Nuclear Power</title>
       <link>https://wireminute.com/s/taiwan-local-elections-dpp-gains-nuclear-referendum-passes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 19:40:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-kenya-cult-leader-mackenzie-convicted-123-deaths.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mexico Files Formal Complaint with US over DEA Tip Line on Alleged Drug Traffickers</title>
-      <link>https://wireminute.com/s/mexico-files-complaint-us-dea-tip-line.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/mexico-files-complaint-us-dea-tip-line.html</guid>
-      <description>Mexico has filed a formal complaint with the United States over a Drug Enforcement Administration tip line seeking information on suspected drug traffickers and allegedly corrupt Mexican officials, President Claudia Sheinbaum has said, in a fresh strain on relations between the two neighbours.</description>
-      <pubDate>Fri, 27 Nov 2026 19:09:55 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-mexico-files-complaint-us-dea-tip-line.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
