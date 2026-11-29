@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:42:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:15:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More Than 1,700 Migrants Reach Crete in 48 Hours in Greece&apos;s Hardest Influx of the Year</title>
+      <link>https://wireminute.com/s/greece-crete-migrant-rescue-1700.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/greece-crete-migrant-rescue-1700.html</guid>
+      <description>More than 1,700 refugees and migrants have been rescued or reached the Greek island of Crete in 48 hours, in what Greece&apos;s migration minister called the most difficult influx of the year, as reception facilities overflow and hundreds shelter outdoors ahead of winter storms.</description>
+      <pubDate>Sun, 29 Nov 2026 21:15:37 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-greece-crete-migrant-rescue-1700.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Guatemala Arrests Retired Colonel Accused in 1982 Killings of 400 Ixil Maya</title>
       <link>https://wireminute.com/s/guatemala-ex-colonel-arrested-1982-ixil-massacre.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 04:33:55 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-wwe-star-bronson-reed-dies-38.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two More Tankers Hit Mines in Strait of Hormuz as US Rejects Iran&apos;s Claims</title>
-      <link>https://wireminute.com/s/centcom-rejects-iran-claims-tankers-carrier-toll.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/centcom-rejects-iran-claims-tankers-carrier-toll.html</guid>
-      <description>Iran&apos;s Revolutionary Guards navy said on Saturday that two more oil tankers exploded and caught fire after striking naval mines in the Strait of Hormuz, hours after the United States rejected a series of Iranian claims about seized tankers, a strike on an aircraft carrier and a toll for crossing the waterway.</description>
-      <pubDate>Sat, 28 Nov 2026 03:39:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-centcom-rejects-iran-claims-tankers-carrier-toll.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
