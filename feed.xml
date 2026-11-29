@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:23:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:32:11 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DPP Gains in Taiwan Local Elections as Voters Back a Return to Nuclear Power</title>
+      <link>https://wireminute.com/s/taiwan-local-elections-dpp-gains-nuclear-referendum-passes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/taiwan-local-elections-dpp-gains-nuclear-referendum-passes.html</guid>
+      <description>Taiwan&apos;s ruling Democratic Progressive Party made gains in Saturday&apos;s local elections, winning 10 of the island&apos;s 22 mayor and county races, while voters in a referendum backed bringing nuclear power back, overturning the island&apos;s nuclear-free energy policy.</description>
+      <pubDate>Sun, 29 Nov 2026 01:32:11 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-taiwan-local-elections-dpp-gains-nuclear-referendum-passes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Netanyahu Renews Offer for Eisenkot to Serve First as PM, With Talks Set for Sunday</title>
       <link>https://wireminute.com/s/netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 19:09:55 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-mexico-files-complaint-us-dea-tip-line.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Fury Cleared to Fight Joshua on December 11 After Wife Withdraws Schizophrenia Claim</title>
-      <link>https://wireminute.com/s/fury-cleared-to-fight-joshua-after-wife-retracts-claim.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/fury-cleared-to-fight-joshua-after-wife-retracts-claim.html</guid>
-      <description>Tyson Fury has been cleared to fight Anthony Joshua in Cardiff on December 11, after his wife Paris withdrew her claim that the former world heavyweight champion had been diagnosed with schizophrenia.</description>
-      <pubDate>Fri, 27 Nov 2026 15:44:00 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-fury-cleared-to-fight-joshua-after-wife-retracts-claim.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
