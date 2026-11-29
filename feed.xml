@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:04:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spain&apos;s Conservatives Poised for Majority With Far Right as Sanchez Faces Defeat</title>
+      <link>https://wireminute.com/s/spain-right-poised-majority-sanchez-defeat.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/spain-right-poised-majority-sanchez-defeat.html</guid>
+      <description>Spain&apos;s conservative People&apos;s Party has won the most votes in Sunday&apos;s snap general election and, together with the far-right Vox party, is poised to win a majority in parliament, bringing eight years of Socialist rule under Pedro Sanchez to an end.</description>
+      <pubDate>Sun, 29 Nov 2026 22:04:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-spain-right-poised-majority-sanchez-defeat.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>More Than 1,700 Migrants Reach Crete in 48 Hours in Greece&apos;s Hardest Influx of the Year</title>
       <link>https://wireminute.com/s/greece-crete-migrant-rescue-1700.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 05:04:26 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-peru-military-helicopter-crash-vraem.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>WWE Star Bronson Reed Dies at 38</title>
-      <link>https://wireminute.com/s/wwe-star-bronson-reed-dies-38.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/wwe-star-bronson-reed-dies-38.html</guid>
-      <description>World Wrestling Entertainment has announced the death of Jermaine Haley, the Australian wrestler known to fans as Bronson Reed, at the age of 38, saying he died on Friday due to medical complications.</description>
-      <pubDate>Sat, 28 Nov 2026 04:33:55 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-wwe-star-bronson-reed-dies-38.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
