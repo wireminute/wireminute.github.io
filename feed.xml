@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:31:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:40:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Used Starlink to Support Attacks on US Forces, Report Says</title>
+      <link>https://wireminute.com/s/iran-used-starlink-attacks-us-forces-report.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-used-starlink-attacks-us-forces-report.html</guid>
+      <description>Iran leaned on SpaceX&apos;s Starlink satellite network to keep its attacks on American forces going after the United States and Israel opened their campaign against it, according to a report published on Saturday.</description>
+      <pubDate>Sun, 29 Nov 2026 04:40:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-used-starlink-attacks-us-forces-report.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tanker Hits Mine and Catches Fire in Strait of Hormuz, Iran&apos;s Navy Says</title>
       <link>https://wireminute.com/s/tanker-hits-mine-catches-fire-hormuz-saturday-night.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 27 Nov 2026 20:40:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israel-kills-four-gaza-al-hayya-son-survives-strike.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hackers Breach US Air Force&apos;s Main Cloud Platform, Putting Sensitive Military Data at Risk</title>
-      <link>https://wireminute.com/s/hackers-breach-us-air-force-cloud-one-platform.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hackers-breach-us-air-force-cloud-one-platform.html</guid>
-      <description>Hackers have broken into Cloud One, the cloud system the US Air Force uses to run scores of its applications, in an intrusion found in recent weeks while the platform was being upgraded.</description>
-      <pubDate>Fri, 27 Nov 2026 20:10:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-hackers-breach-us-air-force-cloud-one-platform.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
