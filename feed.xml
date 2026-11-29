@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:52:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:20:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israel Approves First Deployment of International Force Into Gaza to Disarm Hamas</title>
+      <link>https://wireminute.com/s/israel-approves-international-force-gaza-disarm-hamas.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israel-approves-international-force-gaza-disarm-hamas.html</guid>
+      <description>Israel&apos;s security cabinet has approved the first deployment of an international stabilisation force into Gaza, giving the multinational troops a single mission, to disarm Hamas, in the biggest step yet toward carrying out the ceasefire deal brokered by the United States.</description>
+      <pubDate>Sun, 29 Nov 2026 23:20:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israel-approves-international-force-gaza-disarm-hamas.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Say They Struck Jeddah Port and Saudi Gas Plants</title>
       <link>https://wireminute.com/s/houthis-claim-jeddah-port-gas-plants-strikes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 07:01:10 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iit-student-suicides-support-gaps-india.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>India Says It Killed Kashmir&apos;s Last Local Militant, but Experts Say the Rebels Have Adapted</title>
-      <link>https://wireminute.com/s/india-claims-last-local-militant-killed-kashmir-rebels-adapt.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/india-claims-last-local-militant-killed-kashmir-rebels-adapt.html</guid>
-      <description>India&apos;s home minister has declared that the last local armed fighter in Indian-administered Kashmir is dead, after security forces killed a commander in a mosque siege last week, but analysts and former police officers say the armed campaign has not ended, only changed shape.</description>
-      <pubDate>Sat, 28 Nov 2026 06:34:51 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-india-claims-last-local-militant-killed-kashmir-rebels-adapt.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
