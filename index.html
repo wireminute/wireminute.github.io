@@ -14584,13 +14584,13 @@ function scrubPublisherSentences(s){
 function cleanBodyText(raw){
   var s = cleanText(raw);
   if (!s) return "";
-  /* Watchdog fix 2026-11-30: BBC sport feed typo "the public face off
+  /* Watchdog fix 2026-11-30: BBC sport feed typo "the pubic face off
      it" (Dewi Lake story, live 2026-11-30) — the source feed itself
      carries it, so the baked snapshot and every live re-fetch render it
-     on our homepage. "public face" has no legitimate use; the idiom is
+     on our homepage. "pubic face" has no legitimate use; the idiom is
      "public face". Fix the exact two-word phrase only (never the bare
      word "pubic", which can be legitimate medical copy). */
-  s = s.replace(/\bpublic face\b/gi, "public face");
+  s = s.replace(/\bpubic face\b/gi, "public face");
   /* Watchdog fix 2026-11-28: a paragraph break at the very start/end of
      the body carries no content and would defeat the $-anchored
      attribution strips below — drop edge breaks here; inner breaks are
