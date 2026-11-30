@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:55:36 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Rejects Iran&apos;s Seven-Day Plan to Reopen Strait of Hormuz</title>
+      <link>https://wireminute.com/s/trump-rejects-iran-seven-day-hormuz-reopening-deal.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-rejects-iran-seven-day-hormuz-reopening-deal.html</guid>
+      <description>President Donald Trump has rejected Iran&apos;s proposal to reopen the Strait of Hormuz to commercial shipping within seven days, saying the terms were not acceptable and that the United States already had total control in the waterway.</description>
+      <pubDate>Mon, 30 Nov 2026 04:55:36 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-rejects-iran-seven-day-hormuz-reopening-deal.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Japan Faces &apos;State of Emergency in Cyberspace&apos; as Cyberattacks Surge 138% in a Month</title>
       <link>https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 22:19:48 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-albania-tirana-protests-independence-day-clashes.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>32 Dead as Toxic Bootleg Alcohol Poisonings Spread Across Iran</title>
-      <link>https://wireminute.com/s/iran-bootleg-alcohol-poisoning.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-bootleg-alcohol-poisoning.html</guid>
-      <description>At least 32 people have died and 865 have been taken to medical centres across Iran after drinking bootleg alcohol laced with methanol, the health ministry said on Saturday, as a poisoning wave that began in mid-November keeps spreading.</description>
-      <pubDate>Sat, 28 Nov 2026 21:10:57 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-bootleg-alcohol-poisoning.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
