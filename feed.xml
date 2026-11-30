@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:27:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:09:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Japan Faces &apos;State of Emergency in Cyberspace&apos; as Cyberattacks Surge 138% in a Month</title>
+      <link>https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</guid>
+      <description>Japan is facing a state of emergency in cyberspace, its government has warned, after a wave of cyberattacks hit hundreds of companies and exposed the personal records of millions of people.</description>
+      <pubDate>Mon, 30 Nov 2026 04:09:00 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-japan-cyberspace-emergency-cyberattacks-surge.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Destroys Iranian Sea Drone It Says Was Laying Mines in Strait of Hormuz</title>
       <link>https://wireminute.com/s/us-destroys-iranian-sea-drone-hormuz-mines.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 21:10:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-bootleg-alcohol-poisoning.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Paraguay&apos;s Ex-Economy Minister Arrested in Ueno Bank Collapse Fallout</title>
-      <link>https://wireminute.com/s/paraguay-ex-minister-arrested-ueno-bank-collapse.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/paraguay-ex-minister-arrested-ueno-bank-collapse.html</guid>
-      <description>Paraguay&apos;s former economy minister has turned himself in to police, becoming the latest senior official arrested over the collapse of Ueno Bank, a crisis that has already brought down the country&apos;s president and frozen the savings of about three million people.</description>
-      <pubDate>Sat, 28 Nov 2026 20:48:51 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-paraguay-ex-minister-arrested-ueno-bank-collapse.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
