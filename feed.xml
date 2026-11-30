@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:19:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:10:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthi Drone Hits Gas Station in Saudi City of Khamis Mushait</title>
+      <link>https://wireminute.com/s/houthi-drone-hits-khamis-mushait-gas-station.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-hits-khamis-mushait-gas-station.html</guid>
+      <description>A drone launched by Yemen&apos;s Houthis struck a private gas station in the southwestern Saudi city of Khamis Mushait on Monday evening, starting a small fire that injured no one and left the station operating, the Saudi-led coalition said.</description>
+      <pubDate>Mon, 30 Nov 2026 23:10:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-hits-khamis-mushait-gas-station.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>French MEP Rima Hassan Given Suspended Sentence Over Post Praising 1972 Airport Attacker</title>
       <link>https://wireminute.com/s/rima-hassan-convicted-glorifying-terrorism.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 19:07:49 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-zelenskyy-ready-ceasefire-along-front-line.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Navy Chief Vows Series of Operations to Drive US Forces Out of West Asia</title>
-      <link>https://wireminute.com/s/iran-navy-chief-vows-operations-drive-us-west-asia.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-navy-chief-vows-operations-drive-us-west-asia.html</guid>
-      <description>Iran&apos;s navy commander has said the country&apos;s armed forces have been ordered to carry out a series of military operations soon, with the stated goal of driving American forces out of West Asia and the Indian Ocean.</description>
-      <pubDate>Sun, 29 Nov 2026 10:21:41 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-navy-chief-vows-operations-drive-us-west-asia.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
