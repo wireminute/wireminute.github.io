@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:55:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:44:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Prabowo Says Ex-Police Chief Wanted to Kill Him in Treason Plot</title>
+      <link>https://wireminute.com/s/prabowo-accuses-ex-police-chief-treason-plot.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/prabowo-accuses-ex-police-chief-treason-plot.html</guid>
+      <description>Indonesia&apos;s President Prabowo Subianto has accused a former national police chief of leading a plot to remove him from office and kill him, in his first detailed public remarks about the treason case against six former senior officers.</description>
+      <pubDate>Mon, 30 Nov 2026 05:44:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-prabowo-accuses-ex-police-chief-treason-plot.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Rejects Iran&apos;s Seven-Day Plan to Reopen Strait of Hormuz</title>
       <link>https://wireminute.com/s/trump-rejects-iran-seven-day-hormuz-reopening-deal.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 28 Nov 2026 22:54:21 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-somali-pirates-seize-cargo-ship-yemen-marsa-virgo.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tear Gas and Petrol Bombs as Thousands Clash With Police in Tirana on Independence Day</title>
-      <link>https://wireminute.com/s/albania-tirana-protests-independence-day-clashes.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/albania-tirana-protests-independence-day-clashes.html</guid>
-      <description>Thousands of protesters clashed with police in Tirana on Saturday as an anti-government rally on Albania&apos;s Independence Day turned violent, with demonstrators throwing stones and petrol bombs and officers answering with tear gas, water cannon and rubber bullets.</description>
-      <pubDate>Sat, 28 Nov 2026 22:19:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-albania-tirana-protests-independence-day-clashes.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
