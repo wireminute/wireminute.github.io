@@ -15158,8 +15158,58 @@ function renderOrig(){
 }
 
 /* ---------- Internal article view (readers never leave WireMinute) ---------- */
+/* Leading "•" bullet lines of a wire story's full text (the Dawn summary
+   block). Returns the bullet texts, or [] when the story does not open
+   with one. Watchdog fix 2026-11-30 — see keyPoints() below. */
+function leadBullets(t){
+  var lines = String(t || "").split(/\n/), out = [], i = 0;
+  while (i < lines.length && !lines[i].trim()) i++;
+  while (i < lines.length){
+    var l = lines[i].trim();
+    if (l.indexOf("•") === 0){
+      var b = l.replace(/^•\s*/, "").trim();
+      if (b) out.push(b);
+      i++;
+    } else if (!l){
+      /* blank line inside the bullet block — keep going only if another
+         bullet follows; otherwise the block is over */
+      var j = i + 1;
+      while (j < lines.length && !lines[j].trim()) j++;
+      if (j < lines.length && lines[j].trim().indexOf("•") === 0){ i = j; continue; }
+      break;
+    } else break;
+  }
+  return out;
+}
+/* Drop that same leading bullet block from the rendered body — the bullets
+   now live in the KEY POINTS box, so keeping them would show the lead twice. */
+function stripLeadBullets(t){
+  var lines = String(t || "").split(/\n/), i = 0;
+  while (i < lines.length && !lines[i].trim()) i++;
+  while (i < lines.length){
+    var l = lines[i].trim();
+    if (l.indexOf("•") === 0){ i++; continue; }
+    if (!l){
+      var j = i + 1;
+      while (j < lines.length && !lines[j].trim()) j++;
+      if (j < lines.length && lines[j].trim().indexOf("•") === 0){ i = j; continue; }
+    }
+    break;
+  }
+  return lines.slice(i).join("\n").replace(/^\s+/, "");
+}
 function keyPoints(s){
   if (s.keyPoints && s.keyPoints.length) return s.keyPoints.slice(0, 4);
+  /* Watchdog fix 2026-11-30: Dawn wire items open with a "•" bullet block
+     (the story's own summary bullets) before the body. The sentence-split
+     below ran the whole block into one long bullet — the bullets carry no
+     terminators, so the first "." is deep in the body — and the body then
+     repeated the same bullets as paragraphs: the lead appeared twice, the
+     key-points copy truncated (live 2026-11-30: Aurangzeb story 18y2fku).
+     Leading "•" lines ARE the key points; the body drops them (see
+     stripLeadBullets in renderArticle). */
+  var bullets = leadBullets(s.full || s.summary || "");
+  if (bullets.length) return bullets.slice(0, 4).map(function(p){ return p.length > 280 ? truncate(p, 280) : p; });
   var text = (s.full || s.summary || "").replace(/\s+/g, " ").trim();
   var parts = [];
   if (text){
@@ -15343,7 +15393,7 @@ function renderArticle(id, keepScroll){
      one-sentence body twice — body paragraph + identical bullet). Hide the
      block in that case only; Originals (explicit multi-point arrays) and
      multi-sentence stories are unaffected. */
-  var bodyText = (s.original && s.body) ? "" : (s.full || s.summary || "");
+  var bodyText = (s.original && s.body) ? "" : stripLeadBullets(s.full || s.summary || ""); /* watchdog fix 2026-11-30: leading "•" bullet block lives in KEY POINTS, not the body */
   var normBody = bodyText.replace(/\s+/g, " ").trim();
   var normPt = function(p){ return p.replace(/\s+/g, " ").trim(); };
   var kpDup = pts.length === 1 && !!pts[0] && !!normBody && (normBody === normPt(pts[0]) || normBody.indexOf(normPt(pts[0])) === 0 || normPt(pts[0]).indexOf(normBody) === 0);
@@ -15358,7 +15408,7 @@ function renderArticle(id, keepScroll){
     '<span class="time" id="shareMsgTop"></span>' +
     '</div>' +
     '<img class="art-hero" loading="eager" decoding="async" src="' + esc(s.img || PLACEHOLDER) + '" alt="' + esc(s.title) + '" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER + '\'">' +
-    (s.original && s.body ? '<p class="lede">' + esc(s.lede) + '</p>' + s.body.map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("") : (s.full ? s.full.split(/\n\s*\n/).map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("") : (s.summary ? '<p class="full">' + esc(s.summary) + '</p>' : ''))) +
+    (s.original && s.body ? '<p class="lede">' + esc(s.lede) + '</p>' + s.body.map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("") : (bodyText ? bodyText.split(/\n\s*\n/).map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("") : '')) +
     kpHtml +
     '<div class="art-actions"><button type="button" id="shareBtn">Share this story</button><span class="time" id="shareMsg"></span></div>' +
     '<div class="share-row" aria-label="Share this story"><span class="share-label">Share:</span>' +
