@@ -5,17 +5,8 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:56:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:56:56 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Duterte Pleads Not Guilty as ICC Trial Opens Over Drug-War Killings</title>
-      <link>https://wireminute.com/s/duterte-icc-trial-opens.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/duterte-icc-trial-opens.html</guid>
-      <description>Former Philippine president Rodrigo Duterte pleaded not guilty to three counts of crimes against humanity on Monday as his landmark trial opened in The Hague at the International Criminal Court over killings during his war on drugs.</description>
-      <pubDate>Mon, 30 Nov 2026 08:56:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-duterte-icc-trial-opens.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Magnitude 7.4 Earthquake Strikes Off Alaska&apos;s Aleutian Islands, Tsunami Warning Lifted</title>
       <link>https://wireminute.com/s/alaska-magnitude-7-4-earthquake-tsunami-advisory.html</link>
@@ -276,6 +267,15 @@
       <pubDate>Sun, 29 Nov 2026 01:32:11 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-taiwan-local-elections-dpp-gains-nuclear-referendum-passes.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Eisenkot Ends Unity Talks With Netanyahu, Moves to Form Government on His Own Terms</title>
+      <link>https://wireminute.com/s/netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.html</guid>
+      <description>Gadi Eisenkot has broken off unity talks with Benjamin Netanyahu and will press ahead with forming a government from his own bloc, telling the caretaker prime minister that Likud can join later on the coalition&apos;s terms, as Israel&apos;s post-election deadlock enters its decisive week.</description>
+      <pubDate>Sun, 29 Nov 2026 00:23:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
