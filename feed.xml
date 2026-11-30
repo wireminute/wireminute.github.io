@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:47:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lebanon Arrests Syrian Ex-General Wanted Over 2013 Ghouta Chemical Attacks</title>
+      <link>https://wireminute.com/s/lebanon-arrests-syrian-general-ghouta-chemical-attacks.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lebanon-arrests-syrian-general-ghouta-chemical-attacks.html</guid>
+      <description>Lebanon has detained Bassam al-Hassan, a retired Syrian major general and former adviser to Bashar al-Assad, under a French warrant over the 2013 chemical attacks in Syria that killed more than 1,000 people.</description>
+      <pubDate>Mon, 30 Nov 2026 20:47:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-lebanon-arrests-syrian-general-ghouta-chemical-attacks.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Bolivia Deploys Army Nationwide as Indefinite Strike Begins Over Diesel Price Rise</title>
       <link>https://wireminute.com/s/bolivia-army-deployed-diesel-strike.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 06:12:19 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-google-halts-belgian-data-centre-illegal-building.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Warns Iraq Not to Become Trump&apos;s &apos;Tool&apos; as Baghdad Tightens Border in Oil Smuggling Crackdown</title>
-      <link>https://wireminute.com/s/iran-warns-iraq-trump-tool-border-crackdown.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-warns-iraq-trump-tool-border-crackdown.html</guid>
-      <description>Iran has warned Iraq against becoming an instrument of the United States after Baghdad moved to close unofficial border crossings and bring oilfields in the Kurdish region under federal control, in a crackdown Washington has publicly praised.</description>
-      <pubDate>Sun, 29 Nov 2026 05:22:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-warns-iraq-trump-tool-border-crackdown.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
