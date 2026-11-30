@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:56:56 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Magnitude 7.4 Earthquake Strikes Off Alaska&apos;s Aleutian Islands, Tsunami Warning Lifted</title>
+      <link>https://wireminute.com/s/alaska-magnitude-7-4-earthquake-tsunami-advisory.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/alaska-magnitude-7-4-earthquake-tsunami-advisory.html</guid>
+      <description>A magnitude 7.4 earthquake struck off Alaska&apos;s remote Aleutian Islands on Sunday evening, setting off a tsunami warning for the island chain that was later lifted, with officials saying there was no threat to the United States or Canadian coasts.</description>
+      <pubDate>Mon, 30 Nov 2026 06:56:56 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-alaska-magnitude-7-4-earthquake-tsunami-advisory.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Prabowo Says Ex-Police Chief Wanted to Kill Him in Treason Plot</title>
       <link>https://wireminute.com/s/prabowo-accuses-ex-police-chief-treason-plot.html</link>
@@ -89,10 +98,10 @@
       <enclosure url="https://wireminute.com/images/thumb-los-angeles-magnitude-5-earthquake-aftershocks.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Israel Approves First Deployment of International Force Into Gaza to Disarm Hamas</title>
+      <title>Israel Approves Pilot Deployment of International Force Into Gaza to Disarm Hamas</title>
       <link>https://wireminute.com/s/israel-approves-international-force-gaza-disarm-hamas.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/israel-approves-international-force-gaza-disarm-hamas.html</guid>
-      <description>Israel&apos;s security cabinet has approved the first deployment of an international stabilisation force into Gaza, giving the multinational troops a single mission, to disarm Hamas, in the biggest step yet toward carrying out the ceasefire deal brokered by the United States.</description>
+      <description>Israel&apos;s security cabinet has approved an initial pilot deployment of an international stabilisation force into Gaza, giving the multinational troops a single mission, to disarm Hamas, in the biggest step yet toward carrying out the ceasefire deal brokered by the United States. The first troops, from Morocco and Uganda, are expected to deploy along the ceasefire line from January.</description>
       <pubDate>Sun, 29 Nov 2026 23:20:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israel-approves-international-force-gaza-disarm-hamas.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 00:23:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-netanyahu-renews-eisenkot-first-pm-offer-sunday-talks.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Somali Pirates Seize Cargo Ship Off Yemen, Then Leave With All 19 Crew Safe</title>
-      <link>https://wireminute.com/s/somali-pirates-seize-cargo-ship-yemen-marsa-virgo.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/somali-pirates-seize-cargo-ship-yemen-marsa-virgo.html</guid>
-      <description>Six armed pirates seized a cargo ship off the southern coast of Yemen on Saturday, taking control of the vessel before leaving it hours later with all 19 crew members safe, maritime authorities said.</description>
-      <pubDate>Sat, 28 Nov 2026 22:54:21 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-somali-pirates-seize-cargo-ship-yemen-marsa-virgo.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
