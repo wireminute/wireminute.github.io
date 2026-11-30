@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:20:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bolivia Deploys Army Nationwide as Indefinite Strike Begins Over Diesel Price Rise</title>
+      <link>https://wireminute.com/s/bolivia-army-deployed-diesel-strike.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/bolivia-army-deployed-diesel-strike.html</guid>
+      <description>Bolivia&apos;s armed forces have been deployed across the country as transport unions began an indefinite nationwide strike on Monday over a rise in diesel prices, with the government saying the troops will guard critical infrastructure and keep essential services running.</description>
+      <pubDate>Mon, 30 Nov 2026 20:20:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-bolivia-army-deployed-diesel-strike.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Sarkozy Loses Appeal Against Five-Year Sentence in Libya Campaign Funding Case</title>
       <link>https://wireminute.com/s/sarkozy-appeal-rejected-libya-campaign-case.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 05:22:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-warns-iraq-trump-tool-border-crackdown.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX Denies Report That Iran Used Starlink in Attacks on US Forces, Calling It &apos;Patently False&apos;</title>
-      <link>https://wireminute.com/s/iran-used-starlink-attacks-us-forces-report.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-used-starlink-attacks-us-forces-report.html</guid>
-      <description>SpaceX has rejected a report that Iran used its Starlink satellite network in attacks on American forces, calling the claim patently false and demanding a retraction, while the Pentagon said it had no record of the classified briefing the report described.</description>
-      <pubDate>Sun, 29 Nov 2026 04:40:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-used-starlink-attacks-us-forces-report.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
