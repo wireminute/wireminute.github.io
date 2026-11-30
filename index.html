@@ -15756,7 +15756,7 @@ function saveCache(){
   try {
     /* Watchdog fix 2026-11-23: a story that flickers out of one live-feed
        tick (proxy hiccup / feed rotation) must not be erased from the
-       device cache — the old code overwrote wm_cache_v2 with the current
+       device cache — the old code overwrote wm_cache_v3 with the current
        stream only, so a transient drop made a shared #/story/ link die on
        the next reload (Thitikul wfni9h + Verstappen 1gfgcee, live
        2026-11-23 03:32-03:55 PKT). Merge the previous cache back in
@@ -15766,7 +15766,7 @@ function saveCache(){
     var merged = allStories.slice(0, 120), keep = {};
     merged.forEach(function(s){ keep[s.id] = 1; });
     try {
-      var raw = localStorage.getItem("wm_cache_v2");
+      var raw = localStorage.getItem("wm_cache_v3");
       if (raw){
         var c = JSON.parse(raw);
         if (c && c.stories){
@@ -15774,10 +15774,10 @@ function saveCache(){
         }
       }
     } catch (e2) {}
-    merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v2 (see dedupeNearDup) */
+    merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v3 (see dedupeNearDup) */
     merged.sort(function(a, b){ return b.time - a.time; });
-    localStorage.setItem("wm_cache_v2", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
-    try { localStorage.removeItem("wm_cache_v1"); } catch (e2) {}
+    localStorage.setItem("wm_cache_v3", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
+    try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); } catch (e2) {}
   } catch (e) {}
 }
 function bootData(){
@@ -15788,8 +15788,9 @@ function bootData(){
      place (stale-while-revalidate), so the page never opens blank. */
   var snapAt = Date.parse(SNAPSHOT_AT) || 0;
   var chosen = hydrateStories(INITIAL_STORIES), chosenAt = snapAt;
+  /* Watchdog fix 2026-12-01: cache key bumped v2 -> v3. A BBC Sounds radio listing ("Listen: The Monday Night Club", BBC Sport RSS, future-dated 21:00Z) poisoned wm_cache_v2 on every device that loaded the site before the /sounds/ ingest guard went live: isFreshStory passes future dates, saveCache merges the old cache back in, and clockTime clamps the future time to now, so the listing kept resurfacing as first-paint hero + in search with "just now" (live 2026-12-01 00:40-01:07 PKT; live feed itself was already clean from 01:08). The guard stops new ingestion but cannot purge existing caches, so v3 invalidates them all at once; the page falls back to the clean baked snapshot + guarded live fetch. */
   try {
-    var raw = localStorage.getItem("wm_cache_v2");
+    var raw = localStorage.getItem("wm_cache_v3");
     if (raw){
       var c = JSON.parse(raw);
       if (c && c.stories && c.stories.length && (c.at || 0) > snapAt){
