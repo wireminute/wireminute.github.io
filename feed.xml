@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:03:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More Than 100 Dead as Migrant Boat Capsizes Off Mauritania&apos;s Coast</title>
+      <link>https://wireminute.com/s/migrant-boat-capsizes-mauritania-100-dead.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/migrant-boat-capsizes-mauritania-100-dead.html</guid>
+      <description>More than 100 people are dead after a boat carrying migrants from Senegal to Europe capsized off the coast of Mauritania, officials and aid groups said on Tuesday, with the death toll expected to rise.</description>
+      <pubDate>Tue, 01 Dec 2026 15:03:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-migrant-boat-capsizes-mauritania-100-dead.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Russian Attack Hits British Ambassador&apos;s Residence in Kyiv as UK Summons Moscow&apos;s Envoy</title>
+      <link>https://wireminute.com/s/uk-ambassador-residence-hit-kyiv-russian-attack.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/uk-ambassador-residence-hit-kyiv-russian-attack.html</guid>
+      <description>Shrapnel from a Russian attack struck the British ambassador&apos;s residence in Kyiv early on Tuesday, damaging the building but injuring no one, as Britain summoned Russia&apos;s top diplomat in London in protest.</description>
+      <pubDate>Tue, 01 Dec 2026 15:02:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-uk-ambassador-residence-hit-kyiv-russian-attack.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israeli Settlers Set Fire to Two West Bank Churches in Overnight Attacks</title>
       <link>https://wireminute.com/s/settlers-set-fire-churches-west-bank-villages.html</link>
@@ -258,24 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 04:55:36 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-rejects-iran-seven-day-hormuz-reopening-deal.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Japan Faces &apos;State of Emergency in Cyberspace&apos; as Cyberattacks Surge 138% in a Month</title>
-      <link>https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</guid>
-      <description>Japan is facing a state of emergency in cyberspace, its government has warned, after a wave of cyberattacks hit hundreds of companies and exposed the personal records of millions of people.</description>
-      <pubDate>Mon, 30 Nov 2026 04:09:00 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-japan-cyberspace-emergency-cyberattacks-surge.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Destroys Iranian Sea Drone It Says Was Laying Mines in Strait of Hormuz</title>
-      <link>https://wireminute.com/s/us-destroys-iranian-sea-drone-hormuz-mines.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-destroys-iranian-sea-drone-hormuz-mines.html</guid>
-      <description>American forces have destroyed an Iranian unmanned boat that the United States says was trying to lay sea mines in the Strait of Hormuz, in the latest direct clash between the two sides in the world&apos;s most important oil shipping lane.</description>
-      <pubDate>Mon, 30 Nov 2026 03:27:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-destroys-iranian-sea-drone-hormuz-mines.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
