@@ -15311,6 +15311,14 @@ function classify(title, desc, fallback){
      not outrank the court. Only fires when the title names a court AND
      a case word, so genuine health stories (no court named) are untouched. */
   if (/\b(IHC|LHC|SHC|PHC|high court|supreme court)\b/i.test(title || "") && /\b(case|verdict|plea|petition|bail|sentenced|conviction|trial)\b/i.test(title || "")) return "politics";
+  /* Watchdog fix 2026-12-01: "Afghan students have no unconditional right
+     to stay in Pakistan, govt informs LHC" filed as HEALTH — the title
+     names a court (LHC) and the government ("govt") but no case word,
+     so the 2026-11-18 court guard did not fire and the lede's "medical
+     education" re-filed it as health. A government briefing a court is
+     a politics story, not a health story. Narrow on purpose: needs both
+     a court name AND govt/government in the title. */
+  if (/\b(IHC|LHC|SHC|PHC|high court|supreme court)\b/i.test(title || "") && /\b(govt|government)\b/i.test(title || "")) return "politics";
   /* Watchdog fix 2026-11-18: legal-institution stories (bar council,
      judiciary, chief justice) are politics, not health — "medical" in the
      title must not outrank them. Narrow on purpose: a "health minister
