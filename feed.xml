@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:02:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:03:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UN Report Says Global Human Development Progress Has Stalled at a Historic Low</title>
+      <link>https://wireminute.com/s/un-report-human-development-progress-derailed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/un-report-human-development-progress-derailed.html</guid>
+      <description>Progress in human development around the world has slowed to a historic low outside the pandemic years, the United Nations warned on Tuesday, with the poorest countries falling further behind as crises pile up.</description>
+      <pubDate>Tue, 01 Dec 2026 09:03:09 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-un-report-human-development-progress-derailed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Anthropic Says Its AI Found a Theoretical Way to Break Post-Quantum Encryption</title>
       <link>https://wireminute.com/s/anthropic-algorithm-post-quantum-encryption.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 02:00:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israel-seek-death-penalty-palestinian-first-case.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Khamenei Orders Iran&apos;s Intelligence Ministry Overhauled After Security Failures</title>
-      <link>https://wireminute.com/s/iran-supreme-leader-orders-intelligence-overhaul.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-supreme-leader-orders-intelligence-overhaul.html</guid>
-      <description>Iran&apos;s Supreme Leader, Ayatollah Mojtaba Khamenei, has ordered a sweeping overhaul of the country&apos;s intelligence system after a run of security failures that exposed serious weaknesses in Tehran&apos;s spy agencies, parliament&apos;s speaker said on Sunday.</description>
-      <pubDate>Mon, 30 Nov 2026 01:59:30 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-supreme-leader-orders-intelligence-overhaul.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
