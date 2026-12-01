@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:32:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eight Arrested Across Three States for Allegedly Helping Cop Killer Dezi Freeman Hide</title>
+      <link>https://wireminute.com/s/dezi-freeman-eight-arrested-helping-evade-police.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/dezi-freeman-eight-arrested-helping-evade-police.html</guid>
+      <description>Eight people have been arrested across three Australian states for allegedly helping cop killer Dezi Freeman evade police for seven months after he shot dead two officers in the Victorian town of Porepunkah.</description>
+      <pubDate>Tue, 01 Dec 2026 02:32:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-dezi-freeman-eight-arrested-helping-evade-police.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Woman and Two Children Found Dead in Sydney a Day After Man Drowns While Fishing</title>
       <link>https://wireminute.com/s/sydney-family-deaths-wedding-cake-rock.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 22:52:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-tanker-hits-mine-catches-fire-hormuz-saturday-night.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gunmen Kill 11 Coal Miners in Pakistan&apos;s Balochistan Province</title>
-      <link>https://wireminute.com/s/gunmen-kill-11-coal-miners-balochistan-kohlu.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gunmen-kill-11-coal-miners-balochistan-kohlu.html</guid>
-      <description>Gunmen have killed 11 coal miners in Pakistan&apos;s southwestern province of Balochistan after ambushing the vehicles carrying them to work, police said, in the latest deadly attack on labourers in the restive province.</description>
-      <pubDate>Sun, 29 Nov 2026 22:30:38 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-11-coal-miners-balochistan-kohlu.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
