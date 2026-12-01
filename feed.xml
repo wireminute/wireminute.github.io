@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:40:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:46:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Huang Tells Congress He Shared No Nvidia Secrets With Alleged China Spy</title>
+      <link>https://wireminute.com/s/jensen-huang-testifies-congress-china-spy-claims.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/jensen-huang-testifies-congress-china-spy-claims.html</guid>
+      <description>Nvidia chief executive Jensen Huang told US lawmakers on Tuesday that he never gave sensitive information to Alice Huang, a Singapore executive suspected of spying for China, as he faced closed-door questioning in Congress over an affair that has shaken the world&apos;s most valuable chipmaker.</description>
+      <pubDate>Tue, 01 Dec 2026 21:46:25 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-jensen-huang-testifies-congress.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Says Turkiye Will Give Up Russian S-400s and Get F-35 Jets</title>
       <link>https://wireminute.com/s/trump-turkiye-give-up-russian-s-400s-get-f-35s.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 19:46:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sarkozy-appeal-rejected-libya-campaign-case.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ghana Limits Bank and Mobile Money Withdrawals After Cyberattacks Hit Financial System</title>
-      <link>https://wireminute.com/s/ghana-limits-bank-withdrawals-cyberattack.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ghana-limits-bank-withdrawals-cyberattack.html</guid>
-      <description>Ghana&apos;s central bank has temporarily cut the amount customers can move each day from bank accounts and mobile money wallets after cyberattacks disrupted banking apps and digital payment services across the country.</description>
-      <pubDate>Mon, 30 Nov 2026 19:16:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ghana-limits-bank-withdrawals-cyberattack.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
