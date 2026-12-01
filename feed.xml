@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:45:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:14:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Netanyahu Stepped Back From Iran Strike This Week After Failing to Win US Backing, Officials Say</title>
+      <link>https://wireminute.com/s/netanyahu-backed-off-iran-strike-us-support.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-backed-off-iran-strike-us-support.html</guid>
+      <description>Israeli Prime Minister Benjamin Netanyahu pulled back from a planned strike on Iran this week after the Trump administration discouraged the attack, according to officials from two Middle Eastern countries.</description>
+      <pubDate>Tue, 01 Dec 2026 20:14:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-backed-off-iran-strike-us-support.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lebanese Soldier Killed as Hezbollah Supporters Protest Explosives Case Referral</title>
       <link>https://wireminute.com/s/lebanon-soldier-killed-hezbollah-case-protests.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 08:56:46 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-duterte-icc-trial-opens.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Magnitude 7.4 Earthquake Strikes Off Alaska&apos;s Aleutian Islands, Tsunami Warning Lifted</title>
-      <link>https://wireminute.com/s/alaska-magnitude-7-4-earthquake-tsunami-advisory.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/alaska-magnitude-7-4-earthquake-tsunami-advisory.html</guid>
-      <description>A magnitude 7.4 earthquake struck off Alaska&apos;s remote Aleutian Islands on Sunday evening, setting off a tsunami warning for the island chain that was later lifted, with officials saying there was no threat to the United States or Canadian coasts.</description>
-      <pubDate>Mon, 30 Nov 2026 06:56:56 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-alaska-magnitude-7-4-earthquake-tsunami-advisory.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
