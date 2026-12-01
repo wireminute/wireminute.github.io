@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:08:31 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Michael Caine, Oscar-Winning British Screen Legend, Dies at 93</title>
+      <link>https://wireminute.com/s/michael-caine-dies-93.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/michael-caine-dies-93.html</guid>
+      <description>Michael Caine, the British actor whose laconic charm and Cockney voice carried him from the slums of London to two Academy Awards and a film career spanning six decades, has died at his home in London. He was 93.</description>
+      <pubDate>Tue, 01 Dec 2026 19:08:31 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-michael-caine-dies-93.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>At Least 224 Dead as Migrant Boat Capsizes Off Mauritania&apos;s Coast</title>
       <link>https://wireminute.com/s/migrant-boat-capsizes-mauritania-100-dead.html</link>
@@ -24,6 +33,15 @@
       <pubDate>Tue, 01 Dec 2026 15:02:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-uk-ambassador-residence-hit-kyiv-russian-attack.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Israeli Settlers Set Fire to Two West Bank Churches in Overnight Attacks</title>
+      <link>https://wireminute.com/s/settlers-set-fire-churches-west-bank-villages.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/settlers-set-fire-churches-west-bank-villages.html</guid>
+      <description>Attackers set fire to two churches in Palestinian villages near Ramallah in the occupied West Bank early on Tuesday, leaving one church badly damaged and drawing condemnation from Israeli leaders and the United States ambassador, who called the attackers terrorists and demanded their arrest.</description>
+      <pubDate>Tue, 01 Dec 2026 10:15:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-settlers-set-fire-churches-west-bank-villages.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>UN Finds Israel Committed War Crimes in Lebanon, Urging Criminal Investigations</title>
@@ -258,24 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 05:44:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-prabowo-accuses-ex-police-chief-treason-plot.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Rejects Iran&apos;s Seven-Day Plan to Reopen Strait of Hormuz</title>
-      <link>https://wireminute.com/s/trump-rejects-iran-seven-day-hormuz-reopening-deal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-rejects-iran-seven-day-hormuz-reopening-deal.html</guid>
-      <description>Araghchi acknowledged the rejection and said Tehran would wait for an official response from the mediators, adding that only negotiation can end the conflict with the United States.</description>
-      <pubDate>Mon, 30 Nov 2026 04:55:36 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-rejects-iran-seven-day-hormuz-reopening-deal.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Japan Faces &apos;State of Emergency in Cyberspace&apos; as Cyberattacks Surge 138% in a Month</title>
-      <link>https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/japan-cyberspace-emergency-cyberattacks-surge.html</guid>
-      <description>Japan is facing a state of emergency in cyberspace, its government has warned, after a wave of cyberattacks hit hundreds of companies and exposed the personal records of millions of people.</description>
-      <pubDate>Mon, 30 Nov 2026 04:09:00 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-japan-cyberspace-emergency-cyberattacks-surge.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
