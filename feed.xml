@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:04:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Woman and Two Children Found Dead in Sydney a Day After Man Drowns While Fishing</title>
+      <link>https://wireminute.com/s/sydney-family-deaths-wedding-cake-rock.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/sydney-family-deaths-wedding-cake-rock.html</guid>
+      <description>Police in Sydney are investigating the deaths of a woman and two young children whose bodies were found hours apart on Monday, a day after a man drowned while fishing off the city&apos;s southern coast.</description>
+      <pubDate>Tue, 01 Dec 2026 02:04:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-sydney-family-deaths-wedding-cake-rock.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Magnitude 6.8 Earthquake Strikes Southern Mexico, Shaking the Capital</title>
       <link>https://wireminute.com/s/magnitude-6-8-earthquake-southern-mexico.html</link>
@@ -197,10 +206,10 @@
       <enclosure url="https://wireminute.com/images/thumb-pakistan-deploys-troops-saudi-arabia-defence.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Kim Jong Un to Begin Two-Day State Visit to China, Seoul&apos;s Spy Agency Says</title>
+      <title>Kim Jong Un Heads to Beijing as First State Visit to China in 44 Years Begins</title>
       <link>https://wireminute.com/s/kim-jong-un-state-visit-china-xi-invitation.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/kim-jong-un-state-visit-china-xi-invitation.html</guid>
-      <description>North Korean leader Kim Jong Un will leave Pyongyang by train on Monday afternoon for a two-day state visit to China, South Korea&apos;s spy agency told lawmakers, hours after state media in both countries announced the trip.</description>
+      <description>North Korean leader Kim Jong Un has crossed into China by armoured train for his first state visit to Beijing, with his arrival in the Chinese capital expected on Tuesday afternoon, after state media confirmed his departure from Pyongyang.</description>
       <pubDate>Mon, 30 Nov 2026 02:16:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-kim-jong-un-state-visit-china-xi-invitation.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 22:30:38 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-11-coal-miners-balochistan-kohlu.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vox Sets Out Coalition Demands as Final Results Confirm Spain&apos;s Right Majority</title>
-      <link>https://wireminute.com/s/spain-right-poised-majority-sanchez-defeat.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spain-right-poised-majority-sanchez-defeat.html</guid>
-      <description>Vox leader Santiago Abascal has laid out his party&apos;s demands for joining Spain&apos;s next government, saying coalition talks with the conservative People&apos;s Party could begin later this week. Final results confirmed the two parties hold a majority in parliament, ending eight years of Socialist rule.</description>
-      <pubDate>Sun, 29 Nov 2026 22:04:30 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-spain-right-poised-majority-sanchez-defeat.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
