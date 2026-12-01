@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:10:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:32:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>El Salvador Opens Second Mass Trial of the Year for 563 Alleged Barrio 18 Leaders</title>
+      <link>https://wireminute.com/s/el-salvador-mass-trial-barrio-18.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/el-salvador-mass-trial-barrio-18.html</guid>
+      <description>El Salvador has opened its second mass trial of the year, putting 563 alleged leaders of the Barrio 18 gang on trial over 15,000 crimes dating back to 2012, as President Nayib Bukele&apos;s hardline crackdown on gangs moves deeper into the courts.</description>
+      <pubDate>Tue, 01 Dec 2026 22:32:13 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-el-salvador-mass-trial-barrio-18.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Paraguay Arrests Former First Lady in Ueno Bank Money Laundering Probe</title>
       <link>https://wireminute.com/s/paraguay-former-first-lady-arrested-ueno-bank-scandal.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 20:47:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-lebanon-arrests-syrian-general-ghouta-chemical-attacks.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bolivia Deploys Army Nationwide as Indefinite Strike Begins Over Diesel Price Rise</title>
-      <link>https://wireminute.com/s/bolivia-army-deployed-diesel-strike.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/bolivia-army-deployed-diesel-strike.html</guid>
-      <description>Bolivia&apos;s armed forces have been deployed across the country as transport unions began an indefinite nationwide strike on Monday over a rise in diesel prices, with the government saying the troops will guard critical infrastructure and keep essential services running.</description>
-      <pubDate>Mon, 30 Nov 2026 20:20:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-bolivia-army-deployed-diesel-strike.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
