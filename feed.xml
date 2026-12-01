@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:28:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Meets Peace Board as Israel Approves First Foreign Troops for Gaza</title>
+      <link>https://wireminute.com/s/trump-meets-board-of-peace-gaza-force.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-meets-board-of-peace-gaza-force.html</guid>
+      <description>President Donald Trump met senior Board of Peace officials on Monday to hear how his Gaza plan is progressing, a day after Israel approved the first deployment of a foreign stabilization force to the territory.</description>
+      <pubDate>Tue, 01 Dec 2026 00:28:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-meets-board-of-peace-gaza-force.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Rihanna Speaks for First Time About Shooting at Her Los Angeles Home</title>
       <link>https://wireminute.com/s/rihanna-speaks-first-time-home-shooting-march.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 20:42:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-guatemala-ex-colonel-arrested-1982-ixil-massacre.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>India Moves to Expand Parliament by Half, Raising Lok Sabha Seats to 850 as Special Session Opens</title>
-      <link>https://wireminute.com/s/india-lok-sabha-seats-543-to-850-delimitation-bill.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/india-lok-sabha-seats-543-to-850-delimitation-bill.html</guid>
-      <description>India&apos;s government has cleared a plan to expand the Lok Sabha from 543 seats to a maximum of 850, the biggest change to the size of Parliament in decades, as a special sitting opens in New Delhi on Monday to take up the constitutional amendment and a linked delimitation bill.</description>
-      <pubDate>Sun, 29 Nov 2026 20:09:27 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-india-lok-sabha-seats-543-to-850-delimitation-bill.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
