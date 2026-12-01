@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:06:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:37:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Magnitude 6.8 Earthquake Strikes Southern Mexico, Shaking the Capital</title>
+      <link>https://wireminute.com/s/magnitude-6-8-earthquake-southern-mexico.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/magnitude-6-8-earthquake-southern-mexico.html</guid>
+      <description>A powerful magnitude 6.8 earthquake struck southern Mexico on Monday morning, shaking cities across Chiapas state and sending tremors as far as Mexico City and neighbouring Guatemala, with no deaths or major damage reported in the first hours.</description>
+      <pubDate>Tue, 01 Dec 2026 01:37:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-magnitude-6-8-earthquake-southern-mexico.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Judge Halts Firing Squad Execution of Fort Hood Shooter Nidal Hasan</title>
       <link>https://wireminute.com/s/us-judge-halts-fort-hood-shooter-hasan-execution.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 22:04:30 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-spain-right-poised-majority-sanchez-defeat.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>More Than 1,700 Migrants Reach Crete in 48 Hours in Greece&apos;s Hardest Influx of the Year</title>
-      <link>https://wireminute.com/s/greece-crete-migrant-rescue-1700.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/greece-crete-migrant-rescue-1700.html</guid>
-      <description>More than 1,700 refugees and migrants have been rescued or reached the Greek island of Crete in 48 hours, in what Greece&apos;s migration minister called the most difficult influx of the year, as reception facilities overflow and hundreds shelter outdoors ahead of winter storms.</description>
-      <pubDate>Sun, 29 Nov 2026 21:15:37 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-greece-crete-migrant-rescue-1700.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
