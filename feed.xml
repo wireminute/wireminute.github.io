@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:54:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Strikes Suspected Drug Boat in Caribbean, Killing Six</title>
+      <link>https://wireminute.com/s/us-strikes-suspected-drug-boat-caribbean-six-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-strikes-suspected-drug-boat-caribbean-six-killed.html</guid>
+      <description>The US military said it carried out a strike on a suspected drug-smuggling boat in the Caribbean Sea on Monday, killing six people, in the latest attack of the Trump administration&apos;s campaign against alleged traffickers in Latin America.</description>
+      <pubDate>Tue, 01 Dec 2026 02:54:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-strikes-suspected-drug-boat-caribbean-six-killed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Eight Arrested Across Three States for Allegedly Helping Cop Killer Dezi Freeman Hide</title>
       <link>https://wireminute.com/s/dezi-freeman-eight-arrested-helping-evade-police.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 29 Nov 2026 22:52:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-claim-jeddah-port-gas-plants-strikes.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Is Striking the Same Tankers Twice in the Strait of Hormuz, Shipping Data Shows</title>
-      <link>https://wireminute.com/s/tanker-hits-mine-catches-fire-hormuz-saturday-night.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tanker-hits-mine-catches-fire-hormuz-saturday-night.html</guid>
-      <description>Iran has struck at least six ships more than once in the Strait of Hormuz over the past two months, shipping data shows, in a pattern of repeat attacks that experts say is designed to maximise damage and scare crews and owners away from the vital waterway.</description>
-      <pubDate>Sun, 29 Nov 2026 22:52:57 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-tanker-hits-mine-catches-fire-hormuz-saturday-night.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
