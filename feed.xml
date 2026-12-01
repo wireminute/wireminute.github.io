@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:10:36 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paraguay Arrests Former First Lady in Ueno Bank Money Laundering Probe</title>
+      <link>https://wireminute.com/s/paraguay-former-first-lady-arrested-ueno-bank-scandal.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/paraguay-former-first-lady-arrested-ueno-bank-scandal.html</guid>
+      <description>Paraguayan police have arrested former first lady Leticia Ocampos on suspicion of money laundering and illicit enrichment, widening the corruption investigation into the collapse of Ueno Bank, a crisis that has already brought down her husband, former President Santiago Pena.</description>
+      <pubDate>Tue, 01 Dec 2026 22:10:36 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-paraguay-former-first-lady-arrested-ueno-bank-scandal.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Huang Tells Congress He Shared No Nvidia Secrets With Alleged China Spy</title>
       <link>https://wireminute.com/s/jensen-huang-testifies-congress-china-spy-claims.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 20:20:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-bolivia-army-deployed-diesel-strike.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sarkozy Loses Appeal Against Five-Year Sentence in Libya Campaign Funding Case</title>
-      <link>https://wireminute.com/s/sarkozy-appeal-rejected-libya-campaign-case.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sarkozy-appeal-rejected-libya-campaign-case.html</guid>
-      <description>A Paris appeals court has upheld former French President Nicolas Sarkozy&apos;s conviction and five-year prison sentence for criminal conspiracy over efforts to secure Libyan funding for his 2007 election campaign, but he will remain free while he challenges the ruling before France&apos;s highest court.</description>
-      <pubDate>Mon, 30 Nov 2026 19:46:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-sarkozy-appeal-rejected-libya-campaign-case.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
