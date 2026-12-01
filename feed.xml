@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:15:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israeli Settlers Set Fire to Two West Bank Churches in Overnight Attacks</title>
+      <link>https://wireminute.com/s/settlers-set-fire-churches-west-bank-villages.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/settlers-set-fire-churches-west-bank-villages.html</guid>
+      <description>Attackers set fire to two churches in Palestinian villages near Ramallah in the occupied West Bank early on Tuesday, leaving one church badly damaged and drawing condemnation from Israeli leaders and the United States ambassador, who called the attackers terrorists and demanded their arrest.</description>
+      <pubDate>Tue, 01 Dec 2026 10:15:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-settlers-set-fire-churches-west-bank-villages.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>UN Finds Israel Committed War Crimes in Lebanon, Urging Criminal Investigations</title>
+      <link>https://wireminute.com/s/un-finds-israel-committed-war-crimes-lebanon.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/un-finds-israel-committed-war-crimes-lebanon.html</guid>
+      <description>A United Nations investigation has found reasonable grounds to believe Israel committed war crimes in Lebanon during the conflict earlier this year, including the systematic destruction of whole villages and the killing of rescue workers, and says some of the violations may amount to crimes against humanity.</description>
+      <pubDate>Tue, 01 Dec 2026 09:54:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-un-finds-israel-committed-war-crimes-lebanon.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Musetti Leads Italy to Fourth Straight Davis Cup Title as Spain Fall Again in Bologna</title>
       <link>https://wireminute.com/s/italy-beat-spain-fourth-straight-davis-cup.html</link>
@@ -258,24 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 03:27:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-destroys-iranian-sea-drone-hormuz-mines.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Pakistan Sends Army Troops to Saudi Arabia to Bolster Kingdom&apos;s Defences</title>
-      <link>https://wireminute.com/s/pakistan-deploys-troops-saudi-arabia-defence.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/pakistan-deploys-troops-saudi-arabia-defence.html</guid>
-      <description>Pakistan has sent army troops to Saudi Arabia to strengthen the kingdom&apos;s defences, its military said, the first public announcement of a deployment under the two countries&apos; deepening defence ties as attacks on Saudi Arabia continue.</description>
-      <pubDate>Mon, 30 Nov 2026 03:26:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-pakistan-deploys-troops-saudi-arabia-defence.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Kim Jong Un Heads to Beijing as First State Visit to China in 44 Years Begins</title>
-      <link>https://wireminute.com/s/kim-jong-un-state-visit-china-xi-invitation.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/kim-jong-un-state-visit-china-xi-invitation.html</guid>
-      <description>North Korean leader Kim Jong Un has crossed into China by armoured train for his first state visit to Beijing, with his arrival in the Chinese capital expected on Tuesday afternoon, after state media confirmed his departure from Pyongyang.</description>
-      <pubDate>Mon, 30 Nov 2026 02:16:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-kim-jong-un-state-visit-china-xi-invitation.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
