@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:08:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:45:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lebanese Soldier Killed as Hezbollah Supporters Protest Explosives Case Referral</title>
+      <link>https://wireminute.com/s/lebanon-soldier-killed-hezbollah-case-protests.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lebanon-soldier-killed-hezbollah-case-protests.html</guid>
+      <description>A Lebanese soldier was killed in Beirut on Tuesday after being struck by a car during protests by Hezbollah supporters, as the government referred a case against 13 people accused of smuggling explosives for the group to the country&apos;s top security court.</description>
+      <pubDate>Tue, 01 Dec 2026 19:45:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-lebanon-soldier-killed-hezbollah-case-protests.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Michael Caine, Oscar-Winning British Screen Legend, Dies at 93</title>
       <link>https://wireminute.com/s/michael-caine-dies-93.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 06:56:56 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-alaska-magnitude-7-4-earthquake-tsunami-advisory.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Prabowo Says Ex-Police Chief Wanted to Kill Him in Treason Plot</title>
-      <link>https://wireminute.com/s/prabowo-accuses-ex-police-chief-treason-plot.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/prabowo-accuses-ex-police-chief-treason-plot.html</guid>
-      <description>Indonesia&apos;s President Prabowo Subianto has accused a former national police chief of leading a plot to remove him from office and kill him, in his first detailed public remarks about the treason case against six former senior officers.</description>
-      <pubDate>Mon, 30 Nov 2026 05:44:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-prabowo-accuses-ex-police-chief-treason-plot.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
