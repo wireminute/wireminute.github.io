@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:11:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:33:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Saudi Arabia and Qatar Sign Defence Cooperation Agreement as Regional Tensions Rise</title>
+      <link>https://wireminute.com/s/saudi-arabia-qatar-sign-defence-cooperation-agreement.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/saudi-arabia-qatar-sign-defence-cooperation-agreement.html</guid>
+      <description>Saudi Arabia and Qatar have signed an agreement to deepen defence cooperation, the Saudi defence minister said, as the two Gulf neighbours draw closer while Houthi attacks on the kingdom continue and regional tensions stay high.</description>
+      <pubDate>Wed, 02 Dec 2026 00:33:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-saudi-arabia-qatar-sign-defence-cooperation-agreement.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Yemeni Government Forces Report 576 Strikes on Houthi Positions as Battles Spread</title>
       <link>https://wireminute.com/s/yemen-government-forces-576-strikes-houthi-dawn-of-yemen.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 21:53:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-myanmar-school-bus-ravine-24-killed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nine Nations Sign Charter for World&apos;s First Global Defence Bank</title>
-      <link>https://wireminute.com/s/nine-nations-global-defence-bank-charter.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nine-nations-global-defence-bank-charter.html</guid>
-      <description>Nine nations have signed the founding charter for the world&apos;s first global defence bank, a Canada-led institution that aims to raise about 100 billion euros to lend cheaply for defence projects.</description>
-      <pubDate>Mon, 30 Nov 2026 21:32:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-nine-nations-global-defence-bank-charter.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
