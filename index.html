@@ -1220,8 +1220,8 @@ function normSec(sec){
 }
 function secName(sec){ return SECNAMES[sec] || ""; }
 var KEYWORDS = [
-  /* Watchdog fix 2026-12-02: "In Moscow to negotiate modern steel plant for PSM site, Shehbaz tells businessmen" filed as TECHNOLOGY — the title names no beat keyword, so the lede's "advanced technology" decided it. A steel-plant negotiation is business, not tech. */
-  ["business", /\b(business|econom\w*|market|stock|trade|bank|rupee|dollar|inflation|budget|finance|oil prices?|exports?|imports?|investor|investments?|shares|petrol price|fiscal|revenues?|mining|steel plants?)\b/i],
+  /* Watchdog fix 2026-12-02: "In Moscow to negotiate modern steel plant for PSM site, Shehbaz tells businessmen" filed as TECHNOLOGY — the title names no beat keyword, so the lede's "advanced technology" decided it. A steel-plant negotiation is business, not tech. Extended same run (live check 16:49 PKT): Dawn re-issued the story reworded as "modern plant for Pakistan Steel Mills site" (new id p96342) — "steel plant" no longer in the title, so the PM guard filed it POLITICS. "Steel Mills" is the same unambiguous industrial subject. */
+  ["business", /\b(business|econom\w*|market|stock|trade|bank|rupee|dollar|inflation|budget|finance|oil prices?|exports?|imports?|investor|investments?|shares|petrol price|fiscal|revenues?|mining|steel plants?|steel mills?)\b/i],
   ["sports", /\b(cricket|football|hockey|tennis|sport|match|tournament|world cup|asia cup|league|player|wicket|goal|olympic|athlete|racing|test match|test series|first test|second test|third test|fourth test|fifth test|bowler|batsman|wicketkeeper|goalkeeper|championship|semi-final|cricketer|footballer)\b/i],
   ["technology", /\b(technology|tech|smartphone|mobile phone|internet|software|app|artificial intelligence|\bAI\b|gadget|cyber|digital|5G|robot)\b/i],
   ["health", /\b(health|hospital|doctor|disease|virus|vaccine|medical|patients?|cancer|diabetes|dengue|polio|clinic|surgery)\b/i],
@@ -1253,7 +1253,7 @@ var KEYWORDS = [
 var STRICT_SECTION = [
   ["sports", /\b(cricket|football|tennis|hockey|wicket|world cup|nations league|premier league|champions league|olympic|olympics|test match|test series|asia cup|grand slam|formula 1|grand prix|bowler|batsman|wicketkeeper|goalkeeper|championship|semi-final|cricketer|footballer)\b/i],
   ["health", /\b(measles|polio|dengue|cancer|vaccines?|diabetes|hospital|disease|clinic|surgery|patients?|medical|doctors?|health emergency|health ministry)\b/i],
-  ["business", /\b(stock markets?|stock exchange|share prices?|interest rates?|central bank|inflation|economy|economic|gross domestic product|\bGDP\b|recession|market debut|initial public offering|\bIPO\b|steel plants?)\b/i], /* Watchdog fix 2026-12-02: "steel plant" — same story as the KEYWORDS fix above, for fixed-section feeds. */
+  ["business", /\b(stock markets?|stock exchange|share prices?|interest rates?|central bank|inflation|economy|economic|gross domestic product|\bGDP\b|recession|market debut|initial public offering|\bIPO\b|steel plants?|steel mills?)\b/i], /* Watchdog fix 2026-12-02: "steel plant" / "steel mills" — same story as the KEYWORDS fix above, for fixed-section feeds. Reworded headline "modern plant for Pakistan Steel Mills site" needs the "steel mills" form. */
   ["technology", /\b(artificial intelligence|AI chips?|AI data centres?|AI data centers?|data centres?|data centers?|semiconductor|microchip|Nvidia|Anthropic|OpenAI|ChatGPT|quantum computing|spacecraft|satellite|\bNASA\b|Voyager|space mission)\b/i]
 ];
 function refileSec(title){
