@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:15:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:44:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UN Migration Agency Halts Help for US Deportees in Cameroon, Citing Unmet Rights Conditions</title>
+      <link>https://wireminute.com/s/un-migration-agency-ends-aid-us-deportees-cameroon.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/un-migration-agency-ends-aid-us-deportees-cameroon.html</guid>
+      <description>The UN migration agency says it is ending support for people deported from the United States to Cameroon, saying the government there failed to meet conditions meant to protect their rights.</description>
+      <pubDate>Wed, 02 Dec 2026 01:44:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-un-migration-agency-ends-aid-us-deportees-cameroon.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>House Passes Second Epstein Files Bill by 419-4, Sending It to the Senate</title>
       <link>https://wireminute.com/s/house-passes-second-epstein-files-bill.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 23:10:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthi-drone-hits-khamis-mushait-gas-station.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>French MEP Rima Hassan Given Suspended Sentence Over Post Praising 1972 Airport Attacker</title>
-      <link>https://wireminute.com/s/rima-hassan-convicted-glorifying-terrorism.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rima-hassan-convicted-glorifying-terrorism.html</guid>
-      <description>A Paris court has given French member of the European Parliament Rima Hassan a six-month suspended prison sentence, ruling that a social media post she shared amounted to public support for an act of terrorism.</description>
-      <pubDate>Mon, 30 Nov 2026 22:19:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-rima-hassan-convicted-glorifying-terrorism.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
