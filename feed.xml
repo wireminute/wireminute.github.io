@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:33:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:15:39 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>House Passes Second Epstein Files Bill by 419-4, Sending It to the Senate</title>
+      <link>https://wireminute.com/s/house-passes-second-epstein-files-bill.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/house-passes-second-epstein-files-bill.html</guid>
+      <description>The US House of Representatives has voted overwhelmingly to force the Justice Department to release more files related to the late convicted sex offender Jeffrey Epstein, passing a second transparency bill by 419 votes to 4 and sending it to the Senate.</description>
+      <pubDate>Wed, 02 Dec 2026 01:15:39 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-house-passes-second-epstein-files-bill.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Saudi Arabia and Qatar Sign Defence Cooperation Agreement as Regional Tensions Rise</title>
       <link>https://wireminute.com/s/saudi-arabia-qatar-sign-defence-cooperation-agreement.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 30 Nov 2026 22:19:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rima-hassan-convicted-glorifying-terrorism.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>School Bus Plunges Into Ravine in Myanmar, Killing 24 on the Way Home</title>
-      <link>https://wireminute.com/s/myanmar-school-bus-ravine-24-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/myanmar-school-bus-ravine-24-killed.html</guid>
-      <description>A bus carrying high school students and school staff plunged into a ravine in central Myanmar on Sunday evening, killing at least 24 people and injuring 14 others.</description>
-      <pubDate>Mon, 30 Nov 2026 21:53:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-myanmar-school-bus-ravine-24-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
