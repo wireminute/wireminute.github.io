@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:44:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:10:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thousands Flee to Burundi as Kabila-Led Rebels Seize Two Towns Near Uvira</title>
+      <link>https://wireminute.com/s/dr-congo-kabila-rebels-seize-towns-thousands-flee-burundi.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/dr-congo-kabila-rebels-seize-towns-thousands-flee-burundi.html</guid>
+      <description>Thousands of civilians have fled eastern DR Congo into Burundi after rebels led by former president Joseph Kabila captured two towns on the road to the strategic city of Uvira.</description>
+      <pubDate>Wed, 02 Dec 2026 02:10:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-dr-congo-kabila-rebels-seize-towns-thousands-flee-burundi.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UN Migration Agency Halts Help for US Deportees in Cameroon, Citing Unmet Rights Conditions</title>
       <link>https://wireminute.com/s/un-migration-agency-ends-aid-us-deportees-cameroon.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 00:02:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rihanna-speaks-first-time-home-shooting-march.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Drone Hits Gas Station in Saudi City of Khamis Mushait</title>
-      <link>https://wireminute.com/s/houthi-drone-hits-khamis-mushait-gas-station.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-hits-khamis-mushait-gas-station.html</guid>
-      <description>A drone launched by Yemen&apos;s Houthis struck a private gas station in the southwestern Saudi city of Khamis Mushait on Monday evening, starting a small fire that injured no one and left the station operating, the Saudi-led coalition said.</description>
-      <pubDate>Mon, 30 Nov 2026 23:10:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-hits-khamis-mushait-gas-station.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
