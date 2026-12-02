@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:56:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:46:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Supreme Court Appears Split on Bans for AR-15-Style Rifles in Major Gun Case</title>
+      <link>https://wireminute.com/s/supreme-court-divided-assault-weapons-bans.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/supreme-court-divided-assault-weapons-bans.html</guid>
+      <description>The US Supreme Court appeared divided on Wednesday after more than two hours of arguments over whether states can ban AR-15-style rifles, in a case that could wipe out assault-weapons bans in about a dozen states and the District of Columbia.</description>
+      <pubDate>Wed, 02 Dec 2026 23:46:09 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-supreme-court-divided-assault-weapons-bans.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Senate Vote Looms on Bid to Block Trump&apos;s Nuclear Deal With Saudi Arabia</title>
       <link>https://wireminute.com/s/senate-vote-block-trump-saudi-nuclear-deal.html</link>
@@ -233,6 +242,15 @@
       <enclosure url="https://wireminute.com/images/thumb-paraguay-former-first-lady-arrested-ueno-bank-scandal.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Lawmakers Accuse Huang of &apos;Willful Blindness&apos; After Marathon Congress Grilling</title>
+      <link>https://wireminute.com/s/jensen-huang-testifies-congress-china-spy-claims.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/jensen-huang-testifies-congress-china-spy-claims.html</guid>
+      <description>Nvidia chief executive Jensen Huang left a marathon closed-door hearing in Congress on Tuesday night facing accusations of &apos;willful blindness&apos; from lawmakers of both parties, who said his repeated &apos;I don&apos;t know&apos; and &apos;I don&apos;t recall&apos; answers left the biggest questions in the China chip scandal unanswered.</description>
+      <pubDate>Tue, 01 Dec 2026 21:46:25 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-jensen-huang-testifies-congress.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Trump Says Turkiye Will Give Up Russian S-400s and Get F-35 Jets</title>
       <link>https://wireminute.com/s/trump-turkiye-give-up-russian-s-400s-get-f-35s.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/trump-turkiye-give-up-russian-s-400s-get-f-35s.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 19:45:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-lebanon-soldier-killed-hezbollah-case-protests.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Michael Caine, Oscar-Winning British Screen Legend, Dies at 93</title>
-      <link>https://wireminute.com/s/michael-caine-dies-93.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/michael-caine-dies-93.html</guid>
-      <description>Michael Caine, the British actor whose laconic charm and Cockney voice carried him from the slums of London to two Academy Awards and a film career spanning six decades, has died at his home in London. He was 93.</description>
-      <pubDate>Tue, 01 Dec 2026 19:08:31 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-michael-caine-dies-93.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>At Least 224 Dead as Migrant Boat Capsizes Off Mauritania&apos;s Coast</title>
-      <link>https://wireminute.com/s/migrant-boat-capsizes-mauritania-100-dead.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/migrant-boat-capsizes-mauritania-100-dead.html</guid>
-      <description>At least 224 people are dead after a boat carrying migrants from Senegal to Spain capsized off the coast of Mauritania, a Senegalese official said on Tuesday, in a sharply higher toll than first reported. Of the 395 people on board, only 171 survived.</description>
-      <pubDate>Tue, 01 Dec 2026 15:03:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-migrant-boat-capsizes-mauritania-100-dead.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
