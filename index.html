@@ -16691,7 +16691,16 @@ function refreshOpenArticle(){
 
 /* ---------- Instant first paint: localStorage cache / snapshot ---------- */
 function hydrateStories(list){
-  return (list || []).map(function(s){
+  /* Watchdog fix 2026-12-02 (09:28 PKT run): a cached story whose RAW title
+     names a publisher must never survive hydration. cleanTitleText runs
+     first and strips the " - <publisher>" tail, so the post-clean
+     isSpamTitle below could no longer see the outlet name — a poisoned
+     cache entry ("AI in Shoulder Rehabilitation - The Nation (Pakistan )",
+     snapshot id 1xe8cc, live 2026-12-02) stayed searchable with a clean
+     title and an empty body even after the snapshot was fixed and the
+     file redeployed, because bootData/saveCache re-hydrate the device
+     cache on every load. Test the raw title too, before cleaning. */
+  return (list || []).filter(function(s){ return !isSpamTitle(s.title || ""); }).map(function(s){
     return { id: s.id, title: cleanTitleText(s.title) || s.title || "", time: new Date(s.time), summary: cleanBodyText(s.summary), full: cleanBodyText(s.full), img: s.img || "", sec: normSec(s.sec), credit: s.credit || "" };
   }).filter(isFreshStory).filter(function(s){ return !isSpamTitle(s.title); }); /* watchdog fix 2026-11-14: aggregator-bait title, never surfaces */
 }
