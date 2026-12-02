@@ -16909,7 +16909,7 @@ function saveCache(){
     var merged = allStories.slice(0, 120), keep = {};
     merged.forEach(function(s){ keep[s.id] = 1; });
     try {
-      var raw = localStorage.getItem("wm_cache_v3");
+      var raw = localStorage.getItem("wm_cache_v4");
       if (raw){
         var c = JSON.parse(raw);
         if (c && c.stories){
@@ -16917,10 +16917,10 @@ function saveCache(){
         }
       }
     } catch (e2) {}
-    merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v3 (see dedupeNearDup) */
+    merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v4 (see dedupeNearDup) */
     merged.sort(function(a, b){ return b.time - a.time; });
-    localStorage.setItem("wm_cache_v3", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
-    try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); } catch (e2) {}
+    localStorage.setItem("wm_cache_v4", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
+    try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); localStorage.removeItem("wm_cache_v3"); } catch (e2) {}
   } catch (e) {}
 }
 function bootData(){
@@ -16932,8 +16932,9 @@ function bootData(){
   var snapAt = Date.parse(SNAPSHOT_AT) || 0;
   var chosen = hydrateStories(INITIAL_STORIES), chosenAt = snapAt;
   /* Watchdog fix 2026-12-01: cache key bumped v2 -> v3. A BBC Sounds radio listing ("Listen: The Monday Night Club", BBC Sport RSS, future-dated 21:00Z) poisoned wm_cache_v2 on every device that loaded the site before the /sounds/ ingest guard went live: isFreshStory passes future dates, saveCache merges the old cache back in, and clockTime clamps the future time to now, so the listing kept resurfacing as first-paint hero + in search with "just now" (live 2026-12-01 00:40-01:07 PKT; live feed itself was already clean from 01:08). The guard stops new ingestion but cannot purge existing caches, so v3 invalidates them all at once; the page falls back to the clean baked snapshot + guarded live fetch. */
+  /* Watchdog fix 2026-12-03: cache key bumped v3 -> v4. A one-sentence BBC wire story ("At least six killed in Russian strike on Ukraine's Kharkiv", id tohzoz, 2:08 PM 2026-12-02) with NO image poisoned wm_cache_v3 on every device that loaded the site while the feeds carried it: it duplicates the fuller Kharkiv Original, its hero is the red brand placeholder, and saveCache merges the old cache back in, so it kept resurfacing in search + as an openable article (live 2026-12-03 01:22-01:28 PKT) even though it is in NO live feed and NOT in the baked snapshot. Same pattern as the 2026-12-01 v3 bump: v4 invalidates the poisoned caches at once; the page falls back to the clean baked snapshot + guarded live fetch, and the story cannot re-enter because no feed carries it. */
   try {
-    var raw = localStorage.getItem("wm_cache_v3");
+    var raw = localStorage.getItem("wm_cache_v4");
     if (raw){
       var c = JSON.parse(raw);
       if (c && c.stories && c.stories.length && (c.at || 0) > snapAt){
