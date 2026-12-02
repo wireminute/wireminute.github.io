@@ -17366,10 +17366,14 @@ function runSearch(){
     /* Watchdog fix 2026-11-27: the haystack was title + summary + lede +
        section only, so "Kololo" returned "No results" for a same-day
        original whose name appears only in its body/keyPoints. Include
-       body + keyPoints so any word in the article is findable. */
+       body + keyPoints so any word in the article is findable.
+       Watchdog fix 2026-12-03: "PSO" returned "No results" for the live
+       petrol-price story whose only "PSO" is in its photo credit/caption
+       ("A PSO petrol station in Hyderabad, Pakistan"). Include s.credit
+       in the haystack so caption words are findable too. */
     var titleHay = (s.title || "").toLowerCase();
     var sumHay = ((s.summary || "") + " " + (s.lede || "")).toLowerCase();
-    var bodyHay = (((s.body || []).join(" ")) + " " + ((s.keyPoints || []).join(" ")) + " " + (secName(s.sec) || "")).toLowerCase();
+    var bodyHay = (((s.body || []).join(" ")) + " " + ((s.keyPoints || []).join(" ")) + " " + (s.credit || "") + " " + (secName(s.sec) || "")).toLowerCase();
     var fullHay = titleHay + " " + sumHay + " " + bodyHay;
     if (!words.every(function(w){ return wordHit(fullHay, w); })) return null;
     /* Watchdog fix 2026-11-28: time-only sorting let a body-only match
