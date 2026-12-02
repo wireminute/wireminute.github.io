@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:22:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:18:17 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russian Missile Hits Kharkiv Bus Station, Killing Six and Wounding 13</title>
+      <link>https://wireminute.com/s/russian-strike-kharkiv-bus-station-six-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russian-strike-kharkiv-bus-station-six-killed.html</guid>
+      <description>A Russian missile strike on the central bus station in Kharkiv killed at least six people and injured 13 others on Wednesday morning, as a wave of attacks across Ukraine left at least 17 people dead in a single day.</description>
+      <pubDate>Wed, 02 Dec 2026 19:18:17 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-kharkiv-bus-station-strike.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ford to Stop Building Cars in Germany After Nearly 100 Years</title>
       <link>https://wireminute.com/s/ford-ends-car-production-germany-2028.html</link>
@@ -96,6 +105,15 @@
       <pubDate>Wed, 02 Dec 2026 01:44:38 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-migration-agency-ends-aid-us-deportees-cameroon.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Senate Passes Second Epstein Files Bill Unanimously, Sending It to Trump to Sign</title>
+      <link>https://wireminute.com/s/house-passes-second-epstein-files-bill.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/house-passes-second-epstein-files-bill.html</guid>
+      <description>The US Senate has unanimously passed a second bill forcing the Justice Department to release more files related to the late convicted sex offender Jeffrey Epstein, sending the measure to President Donald Trump for his signature.</description>
+      <pubDate>Wed, 02 Dec 2026 01:15:39 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-house-passes-second-epstein-files-bill.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Saudi Arabia and Qatar Sign Defence Cooperation Agreement as Regional Tensions Rise</title>
@@ -258,24 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 05:02:29 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-anthropic-algorithm-post-quantum-encryption.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Missiles Kill 60 Yemeni Soldiers Near Saudi Border as Riyadh Attacks Escalate</title>
-      <link>https://wireminute.com/s/saudi-air-defences-intercept-houthi-missiles-riyadh.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-air-defences-intercept-houthi-missiles-riyadh.html</guid>
-      <description>Houthi missiles killed 60 Yemeni soldiers and wounded more than 150 others in a strike on a military unit near Saudi Arabia&apos;s southern border, as the same campaign saw Saudi air defences destroy two cruise missiles aimed at Riyadh and six drones over the Eastern Province on Tuesday.</description>
-      <pubDate>Tue, 01 Dec 2026 04:27:49 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-air-defences-intercept-houthi-missiles-riyadh.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ravens Super Bowl Champion Haloti Ngata Dies at 42</title>
-      <link>https://wireminute.com/s/haloti-ngata-ravens-super-bowl-champion-dies-42.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/haloti-ngata-ravens-super-bowl-champion-dies-42.html</guid>
-      <description>Haloti Ngata, the five-time Pro Bowl defensive tackle who anchored the Baltimore Ravens&apos; Super Bowl-winning defence, has died at the age of 42.</description>
-      <pubDate>Tue, 01 Dec 2026 03:15:00 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-haloti-ngata-ravens-super-bowl-champion-dies-42.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
