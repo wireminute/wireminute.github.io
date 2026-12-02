@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:34:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:55:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hackers Steal 125,000 Files From Canada&apos;s Military Export Permit System</title>
+      <link>https://wireminute.com/s/canada-global-affairs-cyberattack-nexcol-breach.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/canada-global-affairs-cyberattack-nexcol-breach.html</guid>
+      <description>Hackers using artificial intelligence tools stole at least 125,000 files from the Canadian government&apos;s military export permit system, Prime Minister Mark Carney confirmed on Tuesday, in a breach officials say reached across federal networks.</description>
+      <pubDate>Wed, 02 Dec 2026 02:55:47 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-canada-global-affairs-cyberattack-nexcol-breach.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Ends 34-Year US Aid Ban on Azerbaijan in White House Deal With Aliyev</title>
       <link>https://wireminute.com/s/trump-lifts-azerbaijan-sanctions-section-907.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 01:37:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-magnitude-6-8-earthquake-southern-mexico.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Judge Halts Firing Squad Execution of Fort Hood Shooter Nidal Hasan</title>
-      <link>https://wireminute.com/s/us-judge-halts-fort-hood-shooter-hasan-execution.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-judge-halts-fort-hood-shooter-hasan-execution.html</guid>
-      <description>A federal judge has temporarily halted the firing squad execution of Nidal Hasan, the former Army major convicted of killing 13 people at Fort Hood in 2009, three days before he was due to die.</description>
-      <pubDate>Tue, 01 Dec 2026 01:06:15 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-judge-halts-fort-hood-shooter-hasan-execution.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
