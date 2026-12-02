@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:43:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:00:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two Texas Mosques Torched in Suspected Arson Attacks as $10,000 Reward Is Offered</title>
+      <link>https://wireminute.com/s/texas-mosques-arson-attacks-edinburg-weslaco.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/texas-mosques-arson-attacks-edinburg-weslaco.html</guid>
+      <description>Two mosques in South Texas were set on fire hours apart on Tuesday, destroying one and badly damaging the other, in attacks investigators suspect were arson.</description>
+      <pubDate>Wed, 02 Dec 2026 21:00:47 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-texas-mosques-arson-attacks-edinburg-weslaco.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Sanders calls AI a national emergency and demands a pause on advanced systems</title>
       <link>https://wireminute.com/s/sanders-ai-national-emergency-pause-superintelligence-ban.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 09:54:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-finds-israel-committed-war-crimes-lebanon.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Musetti Leads Italy to Fourth Straight Davis Cup Title as Spain Fall Again in Bologna</title>
-      <link>https://wireminute.com/s/italy-beat-spain-fourth-straight-davis-cup.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/italy-beat-spain-fourth-straight-davis-cup.html</guid>
-      <description>Lorenzo Musetti won two matches in a day as Italy beat Spain 2-1 in Bologna on Sunday to win a fourth consecutive Davis Cup, a streak no nation has managed in more than half a century.</description>
-      <pubDate>Tue, 01 Dec 2026 09:45:00 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-musetti-cincinnati-open-2026.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
