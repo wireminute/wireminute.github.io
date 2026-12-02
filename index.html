@@ -16702,7 +16702,17 @@ function hydrateStories(list){
      cache on every load. Test the raw title too, before cleaning. */
   return (list || []).filter(function(s){ return !isSpamTitle(s.title || ""); }).map(function(s){
     return { id: s.id, title: cleanTitleText(s.title) || s.title || "", time: new Date(s.time), summary: cleanBodyText(s.summary), full: cleanBodyText(s.full), img: s.img || "", sec: normSec(s.sec), credit: s.credit || "" };
-  }).filter(isFreshStory).filter(function(s){ return !isSpamTitle(s.title); }); /* watchdog fix 2026-11-14: aggregator-bait title, never surfaces */
+  }).filter(isFreshStory).filter(function(s){ return !isSpamTitle(s.title); }).filter(function(s){ return s.summary || s.full; }); /* watchdog fix 2026-11-14: aggregator-bait title, never surfaces */
+  /* Watchdog fix 2026-12-02 (09:40 PKT run): a cached story whose whole
+     body scrubs away to nothing must not stay searchable or openable.
+     The poisoned 1xe8cc cache entry reached the device with a non-empty
+     body ("AI in Shoulder Rehabilitation The Nation (Pakistan )"); the
+     fixed publisher scrub now empties that body at hydration, but the
+     item itself survived with a clean title and an empty body, so search
+     still found it and #/story/1xe8cc still opened a headline-only
+     article. parseFeed already refuses body-less items at ingest, so
+     dropping them here only removes poisoned cache entries — no snapshot
+     item has an empty body (verified 2026-12-02). */
 }
 function serializeStories(list){
   return list.map(function(s){
