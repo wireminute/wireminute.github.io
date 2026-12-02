@@ -5,17 +5,8 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:00:51 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Storm Floods Tents Across Gaza as Displaced Families Brace for More Rain</title>
-      <link>https://wireminute.com/s/gaza-storm-floods-tents-displaced-families.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-storm-floods-tents-displaced-families.html</guid>
-      <description>Heavy rain has flooded tents across Gaza, leaving displaced families without shelter as a winter storm intensifies, with aid groups warning around 1,000 camps and shelter sites are at risk.</description>
-      <pubDate>Wed, 02 Dec 2026 09:38:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-storm-floods-tents-december.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Papua New Guinea Parliament Votes Down Bougainville&apos;s Independence Bid</title>
       <link>https://wireminute.com/s/papua-new-guinea-rejects-bougainville-s-bid-for-independence.html</link>
@@ -276,6 +267,15 @@
       <pubDate>Tue, 01 Dec 2026 03:15:00 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-haloti-ngata-ravens-super-bowl-champion-dies-42.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>US Strikes Suspected Drug Boat in Caribbean, Killing Six</title>
+      <link>https://wireminute.com/s/us-strikes-suspected-drug-boat-caribbean-six-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-strikes-suspected-drug-boat-caribbean-six-killed.html</guid>
+      <description>The US military said it carried out a strike on a suspected drug-smuggling boat in the Caribbean Sea on Monday, killing six people, in the latest attack of the Trump administration&apos;s campaign against alleged traffickers in Latin America.</description>
+      <pubDate>Tue, 01 Dec 2026 02:54:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-strikes-suspected-drug-boat-caribbean-six-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
