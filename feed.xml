@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:18:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:42:54 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Leaves IMF and World Bank Chiefs Off G20 Guest List in Break With Tradition</title>
+      <link>https://wireminute.com/s/us-snubs-imf-world-bank-chiefs-trump-g20-summit.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-snubs-imf-world-bank-chiefs-trump-g20-summit.html</guid>
+      <description>The Trump administration has left the heads of the International Monetary Fund and the World Bank off the guest list for the G20 leaders&apos; summit in Florida next week, ending a longstanding practice of seating the two global lenders at the table.</description>
+      <pubDate>Thu, 03 Dec 2026 04:42:54 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-snubs-imf-world-bank-chiefs-trump-g20-summit.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>World Crosses 2°C Warming Mark for the First Time as November Shatters Heat Record</title>
       <link>https://wireminute.com/s/world-crosses-2c-warming-threshold-november-record.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 01:15:39 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-house-passes-second-epstein-files-bill.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Saudi Arabia and Qatar Sign Defence Cooperation Agreement as Regional Tensions Rise</title>
-      <link>https://wireminute.com/s/saudi-arabia-qatar-sign-defence-cooperation-agreement.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-arabia-qatar-sign-defence-cooperation-agreement.html</guid>
-      <description>Saudi Arabia and Qatar have signed an agreement to deepen defence cooperation, the Saudi defence minister said, as the two Gulf neighbours draw closer while Houthi attacks on the kingdom continue and regional tensions stay high.</description>
-      <pubDate>Wed, 02 Dec 2026 00:33:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-arabia-qatar-sign-defence-cooperation-agreement.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
