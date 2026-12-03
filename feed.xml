@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:48:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:28:46 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthis Claim Strikes on Riyadh Airport, Saudi Oil Pipeline and Power Plant</title>
+      <link>https://wireminute.com/s/houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.html</guid>
+      <description>Yemen&apos;s Houthis said on Thursday they carried out four attacks inside Saudi Arabia, including on Riyadh&apos;s main airport, a pumping station on the kingdom&apos;s main oil pipeline and a power plant, in a sharp escalation of the conflict. Saudi Arabia has not confirmed the claims.</description>
+      <pubDate>Thu, 03 Dec 2026 21:28:46 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Cheers Ouster of Nobel Peace Prize Chief in First Such Move in 125 Years</title>
       <link>https://wireminute.com/s/nobel-peace-chair-ousted-trump-cheers.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 21:15:12 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-german-embassy-kyiv-damaged-russian-drone-attack.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two Texas Mosques Torched in Suspected Arson Attacks as $10,000 Reward Is Offered</title>
-      <link>https://wireminute.com/s/texas-mosques-arson-attacks-edinburg-weslaco.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/texas-mosques-arson-attacks-edinburg-weslaco.html</guid>
-      <description>Two mosques in South Texas were set on fire hours apart on Tuesday, destroying one and badly damaging the other, in attacks investigators suspect were arson.</description>
-      <pubDate>Wed, 02 Dec 2026 21:00:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-texas-mosques-arson-attacks-edinburg-weslaco.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
