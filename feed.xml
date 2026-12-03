@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:27:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:48:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Cheers Ouster of Nobel Peace Prize Chief in First Such Move in 125 Years</title>
+      <link>https://wireminute.com/s/nobel-peace-chair-ousted-trump-cheers.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nobel-peace-chair-ousted-trump-cheers.html</guid>
+      <description>US President Donald Trump has cheered the removal of the head of the Nobel Peace Prize committee, calling it proof the award is politically controlled, after Norway&apos;s governing party refused to give Jorgen Watne Frydnes a second term.</description>
+      <pubDate>Thu, 03 Dec 2026 20:48:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-nobel-peace-chair-ousted-trump-cheers.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>China Moves to Stop People Falling in Love With Humanoid Robots</title>
       <link>https://wireminute.com/s/china-humanoid-robot-love-rules.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 21:00:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-texas-mosques-arson-attacks-edinburg-weslaco.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sanders calls AI a national emergency and demands a pause on advanced systems</title>
-      <link>https://wireminute.com/s/sanders-ai-national-emergency-pause-superintelligence-ban.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sanders-ai-national-emergency-pause-superintelligence-ban.html</guid>
-      <description>US Senator Bernie Sanders has called artificial intelligence a national emergency, using a speech on the Senate floor to demand an immediate pause on advanced AI development and a permanent ban on superintelligence.</description>
-      <pubDate>Wed, 02 Dec 2026 20:43:51 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-sanders-ai-national-emergency.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
