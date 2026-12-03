@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:45:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:07:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Edmundo Gonzalez Returns to Venezuela After More Than Two Years in Exile</title>
+      <link>https://wireminute.com/s/edmundo-gonzalez-returns-venezuela-exile.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/edmundo-gonzalez-returns-venezuela-exile.html</guid>
+      <description>Venezuela&apos;s opposition leader Edmundo Gonzalez is flying home after more than two years in exile, leaving Madrid on Thursday for Caracas in the latest homecoming for the opposition since Nicolas Maduro was seized by US forces in January.</description>
+      <pubDate>Thu, 03 Dec 2026 20:07:58 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-edmundo-gonzalez-returns-venezuela-exile.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Syria&apos;s Navy Chief Among Four Officers Killed at Saudi Base, Cause Disputed</title>
       <link>https://wireminute.com/s/syria-navy-chief-killed-saudi-naval-base-houthi-claim.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 20:24:15 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-indonesia-papua-unrest-17-killed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Missile Hits Kharkiv Bus Station, Killing Six and Wounding 13</title>
-      <link>https://wireminute.com/s/russian-strike-kharkiv-bus-station-six-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-strike-kharkiv-bus-station-six-killed.html</guid>
-      <description>A Russian missile strike on the central bus station in Kharkiv killed at least six people and injured 13 others on Wednesday morning, as a wave of attacks across Ukraine left at least 17 people dead in a single day.</description>
-      <pubDate>Wed, 02 Dec 2026 19:18:17 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-kharkiv-bus-station-strike.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
