@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:11:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:27:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Strongest El Nino on Record Will Persist Into 2027, UN Weather Agency Warns</title>
+      <link>https://wireminute.com/s/strongest-el-nino-record-persists-into-2027.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/strongest-el-nino-record-persists-into-2027.html</guid>
+      <description>The strongest El Nino since modern records began in 1950 is almost certain to last through March 2027, prolonging extreme heat, floods and droughts around the world, the World Meteorological Organization said on Thursday.</description>
+      <pubDate>Thu, 03 Dec 2026 11:27:06 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-strongest-el-nino-record-persists-into-2027.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nepal Declares 3,915 Missing People Dead After August Floods</title>
       <link>https://wireminute.com/s/nepal-declares-3915-missing-dead-august-floods.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 02:34:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-mexico-car-bombs-zacatecas-cartel-turf-war.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Fighting Resumes Near Uvira After One-Night Pause as Hospitals Overflow</title>
-      <link>https://wireminute.com/s/dr-congo-kabila-rebels-seize-towns-thousands-flee-burundi.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/dr-congo-kabila-rebels-seize-towns-thousands-flee-burundi.html</guid>
-      <description>Fighting flared again on Wednesday morning around towns north of Uvira, ending a pause in the rebel advance that lasted a single night, as hospitals in the region warned they were overwhelmed by the wounded and thousands of families fled their homes.</description>
-      <pubDate>Wed, 02 Dec 2026 02:10:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-dr-congo-kabila-rebels-seize-towns-thousands-flee-burundi.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
