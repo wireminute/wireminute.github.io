@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://api.allorigins.win" crossorigin>
 <link rel="preconnect" href="https://ichef.bbci.co.uk">
 <link rel="preconnect" href="https://i.dawn.com">
-<!--WM_LEAD_PRELOAD--><link rel="preload" as="image" fetchpriority="high" href="images/thumb-us-treasury-ubl-uae-branches-iran-sanctions.jpg">
+<!--WM_LEAD_PRELOAD--><link rel="preload" as="image" fetchpriority="high" href="images/thumb-trump-urges-congress-1-5-trillion-defense-budget.jpg">
 <link rel="dns-prefetch" href="https://api.codetabs.com">
 <link rel="dns-prefetch" href="https://api.cors.lol">
 <link rel="dns-prefetch" href="https://proxy.corsfix.com">
@@ -481,6 +481,7 @@ footer .topstories a:hover span{text-decoration:underline}
       <!--SECTIONSNAV:END-->
       <!--TOPSTORIES:START-->
       <ul>
+        <li><a href="https://wireminute.com/s/trump-urges-congress-1-5-trillion-defense-budget.html"><img src="images/thumb-trump-urges-congress-1-5-trillion-defense-budget.jpg" alt="Trump Urges Congress to Pass $1.5 Trillion Defence Budget in Warning Over China" loading="lazy" decoding="async" width="96" height="54"><span>Trump Urges Congress to Pass $1.5 Trillion Defence Budget in Warning Over China</span></a></li>
         <li><a href="https://wireminute.com/s/us-treasury-ubl-uae-branches-iran-sanctions.html"><img src="images/thumb-us-treasury-ubl-uae-branches-iran-sanctions.jpg" alt="US Moves to Cut Dollar Access for Pakistani Bank's UAE Branches Over Alleged Iran Sanctions Evasion" loading="lazy" decoding="async" width="96" height="54"><span>US Moves to Cut Dollar Access for Pakistani Bank's UAE Branches Over Alleged Iran Sanctions Evasion</span></a></li>
         <li><a href="https://wireminute.com/s/houthi-missile-debris-hits-riyadh-office-tower-four-injured.html"><img src="images/thumb-houthi-missile-debris-riyadh-office-tower.jpg" alt="Houthi Missile Debris Hits Riyadh Office Tower, Injuring Four After Saudi Defences Intercept Strike" loading="lazy" decoding="async" width="96" height="54"><span>Houthi Missile Debris Hits Riyadh Office Tower, Injuring Four After Saudi Defences Intercept Strike</span></a></li>
         <li><a href="https://wireminute.com/s/lng-tanker-glasgow-hit-projectile-strait-hormuz.html"><img src="images/thumb-lng-tanker-glasgow-hormuz.jpg" alt="LNG Tanker Glasgow Hit by Projectile in Strait of Hormuz as Shipping Attacks Continue" loading="lazy" decoding="async" width="96" height="54"><span>LNG Tanker Glasgow Hit by Projectile in Strait of Hormuz as Shipping Attacks Continue</span></a></li>
@@ -1312,6 +1313,27 @@ var PUBLISHER_NAME_RE = new RegExp("\\b(?:" + PUBLISHER_ALT + ")(?!\\w)", "i");
 /* WireMinute original reporting: our own articles, written in-house.
    They lead the site; the live feed below them is only a headline stream. */
 var ORIGINALS = [
+ {
+  "slug": "trump-urges-congress-1-5-trillion-defense-budget",
+  "publishedAt": "2026-12-03T02:53:39Z",
+  "lede": "President Donald Trump has urged Congress to approve a record $1.5 trillion military budget, warning that failure to fund it in full would leave the United States in a precarious position as China expands its armed forces.",
+  "body": [
+   "In a post on Truth Social on Wednesday, Trump said the House and Senate must approve the $1.5 trillion requested by the military for more than a year, adding that the figure must not be cut. He said the spending was needed to keep the country safe and to preserve its military edge, and warned that without it the United States would be left exposed. The appeal is for the fiscal 2027 budget, covering October 2026 through September 2027.",
+   "Trump argued that China is spending more than $4 trillion on its armed forces once subsidies are counted, a figure far above Beijing's own published numbers. China announced a defence budget of about $277 billion for 2026, up from roughly $249 billion the year before, according to its defence ministry. Independent estimates also put Beijing's real military spending well below the level Trump cited, though analysts note that official figures do not capture all defence-related outlays.",
+   "The $1.5 trillion plan, outlined by the Pentagon in April, would be the largest proposed increase in American military spending since the Second World War, rising by about 40 percent from the current year. It includes $53.6 billion for drones and counter-drone systems, $52.9 billion for munitions and $58.5 billion for artificial intelligence and next-generation battlefield command systems. The plan also funds a new class of battleships, a missile defence shield known as Golden Dome, expanded munitions stockpiles and pay rises for troops.",
+   "The request still faces a difficult path through Congress. The House approved the annual defence authorisation bill in July, but the Senate blocked it the same month when Democrats voted against opening debate, citing the administration's stance toward a possible war with Iran. The bill has been stalled since, with lawmakers negotiating funding ahead of a December 11 deadline. Democrats made gains in the recent midterm elections, and the new Congress takes office in January, leaving the $1.5 trillion target facing steep odds. The push comes as the wars in Iran and Ukraine have exposed gaps in American weapons stockpiles and manufacturing capacity, and months after US defence spending passed $1 trillion a year for the first time."
+  ],
+  "keyPoints": [
+   "Trump urged Congress to approve the $1.5 trillion fiscal 2027 defence budget, warning that cuts would leave the United States in a precarious position.",
+   "He claimed China spends more than $4 trillion on its military including subsidies, far above Beijing's announced budget of about $277 billion for 2026.",
+   "The plan would be the largest US defence increase since the Second World War, with $53.6 billion for drones, $52.9 billion for munitions and $58.5 billion for AI.",
+   "The bill has been stalled in the Senate since July, with funding talks running toward a December 11 deadline and the target facing steep odds."
+  ],
+  "img": "images/thumb-trump-urges-congress-1-5-trillion-defense-budget.jpg",
+  "credit": "",
+  "title": "Trump Urges Congress to Pass $1.5 Trillion Defence Budget in Warning Over China",
+  "sec": "politics"
+ },
  {
   "slug": "us-treasury-ubl-uae-branches-iran-sanctions",
   "publishedAt": "2026-12-03T02:11:28Z",
@@ -16245,6 +16267,8 @@ function dedupeNearDup(list){
 function classify(title, desc, fallback){
   /* Watchdog fix 2026-12-02: "UN chief calls attack on Iran 'miscalculation'" filed as BUSINESS — its title names no beat keyword, so the lede decided it, and the lede's first sentence ("a possible trade-off ...") hit the business "trade" row. A UN chief calling an attack a miscalculation is world news, not markets. Narrow on purpose: needs "UN chief" in the title plus an attack/war word. */
   if (/\bUN chief\b/i.test(title || "") && /\b(attack|war|strike|invasion|bombing|miscalculation)\b/i.test(title || "")) return "world";
+  /* Watchdog fix 2026-12-03: "Shehbaz to reach Iran as ECO summit opens" filed as BUSINESS — its title names no beat keyword, so the lede decided it, and the lede's "Economic Cooperation Organization" hit the business "economic" row. An ECO summit opening is diplomacy, not markets. Narrow on purpose: only the literal "ECO summit" phrase fires. */
+  if (/\bECO summit\b/i.test(title || "")) return "world";
   /* Title first: the headline states the topic. The body only breaks ties,
      and only its lede (first sentence) counts — incidental mentions deeper
      in the text (e.g. "health care services" in a flight-grounding story,

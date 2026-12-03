@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:53:39 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Urges Congress to Pass $1.5 Trillion Defence Budget in Warning Over China</title>
+      <link>https://wireminute.com/s/trump-urges-congress-1-5-trillion-defense-budget.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-urges-congress-1-5-trillion-defense-budget.html</guid>
+      <description>President Donald Trump has urged Congress to approve a record $1.5 trillion military budget, warning that failure to fund it in full would leave the United States in a precarious position as China expands its armed forces.</description>
+      <pubDate>Thu, 03 Dec 2026 02:53:39 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-urges-congress-1-5-trillion-defense-budget.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Moves to Cut Dollar Access for Pakistani Bank&apos;s UAE Branches Over Alleged Iran Sanctions Evasion</title>
       <link>https://wireminute.com/s/us-treasury-ubl-uae-branches-iran-sanctions.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 23:45:49 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-warren-buffett-dies-96-berkshire-hathaway.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>China Tested a Space Weapon in Orbit in October, Pentagon Confirms</title>
-      <link>https://wireminute.com/s/china-tested-space-weapon-orbit-pentagon-confirms.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/china-tested-space-weapon-orbit-pentagon-confirms.html</guid>
-      <description>China tested a weapon in orbit in late October that alarmed officials in Washington, the Pentagon has confirmed, in the latest sign that the contest between the world&apos;s biggest powers is extending into space.</description>
-      <pubDate>Tue, 01 Dec 2026 23:45:49 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-china-tested-space-weapon-orbit-pentagon-confirms.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
