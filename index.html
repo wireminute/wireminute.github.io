@@ -16605,7 +16605,9 @@ function parseFeed(xmlText, feed){
       var _tail = /[-\u2013\u2014]\s*([^-\u2013\u2014()]+?)\s*$/.exec(_cap0) || /\(\s*([^()]+?)\s*\)\s*$/.exec(_cap0);
       if (_tail && _tail[1]){
         var _tt = _tail[1].trim();
-        credit = /^photo\b/i.test(_tt) ? _tt : "Photo: " + _tt;
+        /* Watchdog fix 2026-12-03: a tail naming the figure's MEDIUM ("Screengrab via IQAir") describes that figure's own image, not the hero — the Punjab air-quality story showed "Photo: Screengrab via IQAir" under a Dawn horse-in-fog photo (live 2026-12-03 14:47 PKT). Skip medium tails here; the full-caption branch above still credits a screengrab hero correctly when the figure IS the hero. Mirrors tools/regen_snapshot.mjs. */
+        if (!/^(screengrab|screenshot|screen\s*grab|screen\s*shot|video\s*grab|still|graphic|map|chart)\b/i.test(_tt))
+          credit = /^photo\b/i.test(_tt) ? _tt : "Photo: " + _tt;
       }
     }
     descRaw = descRaw.replace(/<figure[\s\S]*?<\/figure>/gi, " ");
