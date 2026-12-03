@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:28:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:05:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gaza Hospitals Face Shutdown as Fuel Runs Out, With Days of Reserves Left</title>
+      <link>https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</guid>
+      <description>Gaza&apos;s hospitals are days away from shutting down life-saving care after fuel deliveries stopped, leaving dialysis patients, babies in incubators and intensive care units at risk.</description>
+      <pubDate>Thu, 03 Dec 2026 22:05:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gaza-hospitals-fuel-crisis.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Claim Strikes on Riyadh Airport, Saudi Oil Pipeline and Power Plant</title>
       <link>https://wireminute.com/s/houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 21:32:52 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-clears-syria-military-assistance.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Drone Damages German Embassy in Kyiv as Strikes Kill 24 Across Ukraine</title>
-      <link>https://wireminute.com/s/german-embassy-kyiv-damaged-russian-drone-attack.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/german-embassy-kyiv-damaged-russian-drone-attack.html</guid>
-      <description>A Russian drone damaged the German embassy in Kyiv on Wednesday as a wave of strikes across Ukraine killed at least 24 people, Ukrainian officials said, in the second attack on a foreign diplomatic building in the capital in two days.</description>
-      <pubDate>Wed, 02 Dec 2026 21:15:12 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-german-embassy-kyiv-damaged-russian-drone-attack.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
