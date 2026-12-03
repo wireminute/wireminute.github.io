@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:59:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:11:28 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Moves to Cut Dollar Access for Pakistani Bank&apos;s UAE Branches Over Alleged Iran Sanctions Evasion</title>
+      <link>https://wireminute.com/s/us-treasury-ubl-uae-branches-iran-sanctions.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-treasury-ubl-uae-branches-iran-sanctions.html</guid>
+      <description>The US Treasury has moved to cut the United Arab Emirates branches of Pakistan&apos;s United Bank Limited off from dollar banking, accusing them of processing more than $775 million for networks that help Iran evade sanctions.</description>
+      <pubDate>Thu, 03 Dec 2026 02:11:28 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-treasury-ubl-uae-branches-iran-sanctions.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthi Missile Debris Hits Riyadh Office Tower, Injuring Four After Saudi Defences Intercept Strike</title>
       <link>https://wireminute.com/s/houthi-missile-debris-hits-riyadh-office-tower-four-injured.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 23:45:49 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-china-tested-space-weapon-orbit-pentagon-confirms.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El Salvador Opens Second Mass Trial of the Year for 563 Alleged Barrio 18 Leaders</title>
-      <link>https://wireminute.com/s/el-salvador-mass-trial-barrio-18.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/el-salvador-mass-trial-barrio-18.html</guid>
-      <description>El Salvador has opened its second mass trial of the year, putting 563 alleged leaders of the Barrio 18 gang on trial over 15,000 crimes dating back to 2012, as President Nayib Bukele&apos;s hardline crackdown on gangs moves deeper into the courts.</description>
-      <pubDate>Tue, 01 Dec 2026 22:32:13 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-el-salvador-mass-trial-barrio-18.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
