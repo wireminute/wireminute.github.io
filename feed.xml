@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:48:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:18:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>World Crosses 2°C Warming Mark for the First Time as November Shatters Heat Record</title>
+      <link>https://wireminute.com/s/world-crosses-2c-warming-threshold-november-record.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/world-crosses-2c-warming-threshold-november-record.html</guid>
+      <description>November was the first month on record in which the planet averaged more than 2 degrees Celsius above pre-industrial levels, according to data from Europe&apos;s Copernicus climate service, shattering the previous monthly heat record by a wide margin.</description>
+      <pubDate>Thu, 03 Dec 2026 04:18:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-world-crosses-2c-warming-threshold-november-record.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthi Drone Strike on Tent Kills Four Children of Displaced Family in Yemen&apos;s Lahj</title>
       <link>https://wireminute.com/s/houthi-drone-kills-four-children-tent-lahj-yemen.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 00:33:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-saudi-arabia-qatar-sign-defence-cooperation-agreement.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Missile Kills 60 Yemeni Troops Across Saudi Border as Coalition Destroys Launchers</title>
-      <link>https://wireminute.com/s/yemen-government-forces-576-strikes-houthi-dawn-of-yemen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/yemen-government-forces-576-strikes-houthi-dawn-of-yemen.html</guid>
-      <description>A Houthi missile strike killed 60 Yemeni government troops on Saudi soil, three Yemeni military sources said, as fighting spread across several fronts and the Saudi-led coalition said it had destroyed two ballistic missile launchers in Yemen.</description>
-      <pubDate>Wed, 02 Dec 2026 00:11:58 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-yemen-government-forces-576-strikes-houthi-dawn-of-yemen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
