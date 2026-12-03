@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:21:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tech Giants and US Spy Agency Sound Urgent Alarm Over AI Threat to Encryption</title>
+      <link>https://wireminute.com/s/tech-giants-nsa-urgent-call-post-quantum-encryption.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/tech-giants-nsa-urgent-call-post-quantum-encryption.html</guid>
+      <description>Eight of the world&apos;s biggest technology companies have joined the United States&apos; signals intelligence agency in an urgent call for organisations to switch to a new generation of encryption, warning that recent advances in artificial intelligence threaten the codes protecting online life.</description>
+      <pubDate>Thu, 03 Dec 2026 23:21:44 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-tech-giants-nsa-urgent-call-post-quantum-encryption.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump&apos;s Former Adviser John Bolton Faces Sentencing Today in Classified Documents Case</title>
       <link>https://wireminute.com/s/john-bolton-sentencing-trump-adviser-classified-case.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 23:46:09 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-supreme-court-divided-assault-weapons-bans.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Senate Vote Looms on Bid to Block Trump&apos;s Nuclear Deal With Saudi Arabia</title>
-      <link>https://wireminute.com/s/senate-vote-block-trump-saudi-nuclear-deal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/senate-vote-block-trump-saudi-nuclear-deal.html</guid>
-      <description>Two Democratic senators say the US Senate will vote within days on a resolution to block President Donald Trump&apos;s civilian nuclear agreement with Saudi Arabia, warning the pact could bring the kingdom closer to a nuclear weapon and fuel a regional arms race.</description>
-      <pubDate>Wed, 02 Dec 2026 22:56:33 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-senate-vote-block-trump-saudi-nuclear-deal.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
