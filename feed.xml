@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:04:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:20:22 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>122 Bodies Found in Cape Town Funeral Fraud Probe as Families Were Given Fake Ashes</title>
+      <link>https://wireminute.com/s/cape-town-funeral-fraud-122-bodies-found.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/cape-town-funeral-fraud-122-bodies-found.html</guid>
+      <description>Police in South Africa have recovered 122 bodies as part of an investigation into alleged fraud by funeral parlours in Cape Town, after families were given ashes and cremation certificates that investigators say were fake.</description>
+      <pubDate>Thu, 03 Dec 2026 00:20:22 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-cape-town-funeral-fraud-122-bodies-found.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Judge Signs Off on $35 Million Epstein Estate Payout for Victims</title>
       <link>https://wireminute.com/s/epstein-estate-35m-settlement-approved.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 20:40:52 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-turkiye-give-up-russian-s-400s-get-f-35s.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Netanyahu Stepped Back From Iran Strike This Week After Failing to Win US Backing, Officials Say</title>
-      <link>https://wireminute.com/s/netanyahu-backed-off-iran-strike-us-support.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-backed-off-iran-strike-us-support.html</guid>
-      <description>Israeli Prime Minister Benjamin Netanyahu pulled back from a planned strike on Iran this week after the Trump administration discouraged the attack, according to officials from two Middle Eastern countries.</description>
-      <pubDate>Tue, 01 Dec 2026 20:14:38 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-netanyahu-backed-off-iran-strike-us-support.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
