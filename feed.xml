@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:50:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump&apos;s Former Adviser John Bolton Faces Sentencing Today in Classified Documents Case</title>
+      <link>https://wireminute.com/s/john-bolton-sentencing-trump-adviser-classified-case.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/john-bolton-sentencing-trump-adviser-classified-case.html</guid>
+      <description>John Bolton, Donald Trump&apos;s former national security adviser turned fierce critic, is due to be sentenced on Friday after pleading guilty to mishandling classified information, with prosecutors seeking five years in prison.</description>
+      <pubDate>Thu, 03 Dec 2026 22:50:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-john-bolton-sentencing-trump-adviser-classified-case.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Twelve Injured as 50 Vehicles Pile Up in Fog on Italian Highway Near Verona</title>
       <link>https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 22:56:33 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-senate-vote-block-trump-saudi-nuclear-deal.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rubio Warns Russia-Ukraine War Could Spread to Other Countries, Posing &apos;Unimaginable&apos; Dangers</title>
-      <link>https://wireminute.com/s/rubio-warns-ukraine-war-could-spread.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rubio-warns-ukraine-war-could-spread.html</guid>
-      <description>US Secretary of State Marco Rubio has warned that the war in Ukraine threatens to spread beyond its borders into a wider conflict, telling NATO allies in Brussels that the danger has grown in recent weeks and must be addressed.</description>
-      <pubDate>Wed, 02 Dec 2026 21:55:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-rubio-warns-ukraine-war-could-spread.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
