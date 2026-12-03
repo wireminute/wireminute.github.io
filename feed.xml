@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:53:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:48:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthi Drone Strike on Tent Kills Four Children of Displaced Family in Yemen&apos;s Lahj</title>
+      <link>https://wireminute.com/s/houthi-drone-kills-four-children-tent-lahj-yemen.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-kills-four-children-tent-lahj-yemen.html</guid>
+      <description>Four children have been killed and six members of their family wounded after a Houthi drone struck the tent sheltering a displaced family in Yemen&apos;s southern Lahj governorate, Yemen&apos;s military said.</description>
+      <pubDate>Thu, 03 Dec 2026 03:48:03 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-kills-four-children-tent-lahj-yemen.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Urges Congress to Pass $1.5 Trillion Defence Budget in Warning Over China</title>
       <link>https://wireminute.com/s/trump-urges-congress-1-5-trillion-defense-budget.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 00:11:58 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-yemen-government-forces-576-strikes-houthi-dawn-of-yemen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Warren Buffett Dies at 96, Ending Six Decades Leading Berkshire Hathaway</title>
-      <link>https://wireminute.com/s/warren-buffett-dies-96-berkshire-hathaway.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/warren-buffett-dies-96-berkshire-hathaway.html</guid>
-      <description>Warren Buffett, the investor known as the Oracle of Omaha who turned a struggling New England textile mill into one of the largest companies in the world, has died at the age of 96, Berkshire Hathaway said on Tuesday.</description>
-      <pubDate>Tue, 01 Dec 2026 23:45:49 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-warren-buffett-dies-96-berkshire-hathaway.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
