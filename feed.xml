@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:07:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:32:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ethiopia Approves Switch to Presidential System, Abiy to Become President</title>
+      <link>https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</guid>
+      <description>Ethiopia&apos;s parliament has backed constitutional changes that scrap the country&apos;s parliamentary model in favour of a presidency, a change that puts Prime Minister Abiy Ahmed himself in the top job next April.</description>
+      <pubDate>Thu, 03 Dec 2026 19:32:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ethiopia-abiy-president-constitutional-change.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>First 500 Foreign Troops to Enter Gaza Within 60 Days, Force Commander Says</title>
       <link>https://wireminute.com/s/international-force-gaza-500-troops-60-days.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 10:22:17 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-ford-ends-car-production-germany-2028.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Five-Year-Old Boy Drowns as Gaza Storm Floods Tents and Hospitals Run Out of Fuel</title>
-      <link>https://wireminute.com/s/gaza-storm-floods-tents-displaced-families.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-storm-floods-tents-displaced-families.html</guid>
-      <description>A five-year-old boy has drowned in floodwater in southern Gaza as a winter storm floods more than 20,000 tents, damages 67 displacement camps and leaves hospitals running on their last fuel, Gaza&apos;s emergency committee said on Thursday.</description>
-      <pubDate>Wed, 02 Dec 2026 09:38:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-storm-floods-tents-december.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
