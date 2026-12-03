@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:34:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Twelve Injured as 50 Vehicles Pile Up in Fog on Italian Highway Near Verona</title>
+      <link>https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</guid>
+      <description>At least 12 people were injured, one of them seriously, when about 50 vehicles crashed into each other in thick fog and icy conditions on a highway near Verona in northern Italy on Thursday.</description>
+      <pubDate>Thu, 03 Dec 2026 22:34:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-italy-50-vehicle-pileup-verona-fog.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Gaza Hospitals Face Shutdown as Fuel Runs Out, With Days of Reserves Left</title>
       <link>https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 21:55:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rubio-warns-ukraine-war-could-spread.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Declares Syria Eligible for US Military Assistance as Ties With Damascus Thaw</title>
-      <link>https://wireminute.com/s/trump-clears-syria-military-assistance.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-clears-syria-military-assistance.html</guid>
-      <description>President Donald Trump has declared Syria eligible to receive American military assistance, in the latest step toward normalising defence ties with Damascus nearly two years after the fall of Bashar al-Assad.</description>
-      <pubDate>Wed, 02 Dec 2026 21:32:52 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-clears-syria-military-assistance.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
