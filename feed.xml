@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:20:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:59:05 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthi Missile Debris Hits Riyadh Office Tower, Injuring Four After Saudi Defences Intercept Strike</title>
+      <link>https://wireminute.com/s/houthi-missile-debris-hits-riyadh-office-tower-four-injured.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthi-missile-debris-hits-riyadh-office-tower-four-injured.html</guid>
+      <description>Debris from a Houthi cruise missile destroyed by Saudi air defences struck an office tower in central Riyadh early on Thursday, injuring four people, Saudi Civil Defense said.</description>
+      <pubDate>Thu, 03 Dec 2026 01:59:05 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthi-missile-debris-riyadh-office-tower.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>LNG Tanker Glasgow Hit by Projectile in Strait of Hormuz as Shipping Attacks Continue</title>
       <link>https://wireminute.com/s/lng-tanker-glasgow-hit-projectile-strait-hormuz.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 22:32:13 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-el-salvador-mass-trial-barrio-18.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Paraguay Charges Former First Lady Ocampos With Money Laundering in Ueno Bank Case</title>
-      <link>https://wireminute.com/s/paraguay-former-first-lady-arrested-ueno-bank-scandal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/paraguay-former-first-lady-arrested-ueno-bank-scandal.html</guid>
-      <description>Paraguayan prosecutors have charged former first lady Leticia Ocampos with money laundering and illicit enrichment in the investigation into the collapse of Ueno Bank, a day after police arrested her, alleging she helped funnel $350,000 in cash payments to furnish the couple&apos;s summer home.</description>
-      <pubDate>Tue, 01 Dec 2026 22:10:36 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-paraguay-former-first-lady-arrested-ueno-bank-scandal.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
