@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:11:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:27:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Huge Fire Sweeps Petrochemical Plant in Southern Argentina; Every Worker Gets Out Safe</title>
+      <link>https://wireminute.com/s/argentina-pecom-petrochemical-plant-fire-chubut.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/argentina-pecom-petrochemical-plant-fire-chubut.html</guid>
+      <description>A huge fire tore through a petrochemical plant in southern Argentina overnight, covering an area the size of a city block before firefighters contained it by daybreak, with every worker getting out safely.</description>
+      <pubDate>Thu, 03 Dec 2026 16:27:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-argentina-pecom-petrochemical-plant-fire-chubut.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Bitcoin Plunges to Two-Year Low as Crypto Market Falls Below $2 Trillion</title>
       <link>https://wireminute.com/s/crypto-market-below-2-trillion-bitcoin-two-year-low.html</link>
@@ -188,6 +197,15 @@
       <enclosure url="https://wireminute.com/images/thumb-trump-clears-syria-military-assistance.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Russian Drone Damages German Embassy in Kyiv as Strikes Kill 24 Across Ukraine</title>
+      <link>https://wireminute.com/s/german-embassy-kyiv-damaged-russian-drone-attack.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/german-embassy-kyiv-damaged-russian-drone-attack.html</guid>
+      <description>A Russian drone damaged the German embassy in Kyiv on Wednesday as a wave of strikes across Ukraine killed at least 24 people, Ukrainian officials said, in the second attack on a foreign diplomatic building in the capital in two days.</description>
+      <pubDate>Wed, 02 Dec 2026 21:15:12 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-german-embassy-kyiv-damaged-russian-drone-attack.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Two Texas Mosques Torched in Suspected Arson Attacks as $10,000 Reward Is Offered</title>
       <link>https://wireminute.com/s/texas-mosques-arson-attacks-edinburg-weslaco.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/texas-mosques-arson-attacks-edinburg-weslaco.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Wed, 02 Dec 2026 06:00:51 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-openai-models-beat-uk-toughest-cybersecurity-test.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hundreds Missing as Gangs Kill More Than 50 in Central Nigeria Attacks</title>
-      <link>https://wireminute.com/s/nigeria-gangs-kill-50-coordinated-attacks-borgu.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nigeria-gangs-kill-50-coordinated-attacks-borgu.html</guid>
-      <description>Hundreds of people are reported missing and about 200 houses were destroyed after gunmen killed more than 50 people in coordinated attacks on three villages in central Nigeria&apos;s Niger State, in raids that ran from Monday night into early Wednesday.</description>
-      <pubDate>Wed, 02 Dec 2026 03:44:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-nigeria-soldiers-borgu-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hackers Steal 125,000 Files From Canada&apos;s Military Export Permit System</title>
-      <link>https://wireminute.com/s/canada-global-affairs-cyberattack-nexcol-breach.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/canada-global-affairs-cyberattack-nexcol-breach.html</guid>
-      <description>Hackers using artificial intelligence tools stole at least 125,000 files from the Canadian government&apos;s military export permit system, Prime Minister Mark Carney confirmed on Tuesday, in a breach officials say reached across federal networks.</description>
-      <pubDate>Wed, 02 Dec 2026 02:55:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-canada-global-affairs-cyberattack-nexcol-breach.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
