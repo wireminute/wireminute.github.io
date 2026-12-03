@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:04:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Judge Signs Off on $35 Million Epstein Estate Payout for Victims</title>
+      <link>https://wireminute.com/s/epstein-estate-35m-settlement-approved.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/epstein-estate-35m-settlement-approved.html</guid>
+      <description>A US judge has given final approval to a $35 million payout from Jeffrey Epstein&apos;s estate to his victims, ending a class-action case that accused two of Epstein&apos;s closest advisers of helping him run his sex-trafficking operation.</description>
+      <pubDate>Thu, 03 Dec 2026 00:04:44 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-epstein-estate-35m-settlement-approved.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Supreme Court Appears Split on Bans for AR-15-Style Rifles in Major Gun Case</title>
       <link>https://wireminute.com/s/supreme-court-divided-assault-weapons-bans.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 01 Dec 2026 20:14:38 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-netanyahu-backed-off-iran-strike-us-support.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hezbollah Supporters Protest for Second Night in Beirut After Soldier Killed in Unrest</title>
-      <link>https://wireminute.com/s/lebanon-soldier-killed-hezbollah-case-protests.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lebanon-soldier-killed-hezbollah-case-protests.html</guid>
-      <description>Hezbollah supporters have protested in Beirut for a second evening against the government&apos;s decision to refer an explosives case against the group to the country&apos;s top security court, a day after a Lebanese soldier was killed during the unrest.</description>
-      <pubDate>Tue, 01 Dec 2026 19:45:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-lebanon-soldier-killed-hezbollah-case-protests.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
