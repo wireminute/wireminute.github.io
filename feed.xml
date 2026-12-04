@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:40:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:33:54 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>France Summons Russian Diplomat as Row Over &apos;Fake&apos; Macron-Burnham Call Transcript Deepens</title>
+      <link>https://wireminute.com/s/macron-burnham-transcript-row-france-summons-russia-envoy.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/macron-burnham-transcript-row-france-summons-russia-envoy.html</guid>
+      <description>France said on Friday it would summon Russia&apos;s top diplomat in Paris, deepening a diplomatic row over a purported transcript of a call between President Emmanuel Macron and British Prime Minister Andy Burnham that both governments say was forged.</description>
+      <pubDate>Fri, 04 Dec 2026 11:33:54 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-macron-burnham-transcript-row-france-summons-russia-envoy.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Anthropic Shares Hit Record High as Nasdaq-100 Inclusion Nears</title>
       <link>https://wireminute.com/s/anthropic-record-high-nasdaq-100.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 10:27:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russian-drone-hits-oasis-mall-kyiv-four-killed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Leaves IMF and World Bank Chiefs Off G20 Guest List in Break With Tradition</title>
-      <link>https://wireminute.com/s/us-snubs-imf-world-bank-chiefs-trump-g20-summit.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-snubs-imf-world-bank-chiefs-trump-g20-summit.html</guid>
-      <description>The Trump administration has left the heads of the International Monetary Fund and the World Bank off the guest list for the G20 leaders&apos; summit in Florida next week, ending a longstanding practice of seating the two global lenders at the table.</description>
-      <pubDate>Thu, 03 Dec 2026 04:42:54 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-snubs-imf-world-bank-chiefs-trump-g20-summit.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
