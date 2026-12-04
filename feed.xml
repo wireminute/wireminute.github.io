@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:21:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:42:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Top Paramount Executives Held Secret Talks With Moscow-Based Mercenary During Warner Bros. Bid</title>
+      <link>https://wireminute.com/s/skydance-mercenary-warner-bid.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/skydance-mercenary-warner-bid.html</guid>
+      <description>Senior executives at Paramount Skydance held secret meetings with a Moscow-based mercenary who admitted running a targeted assassination programme in Yemen, while the company was fighting a $108 billion bidding war for Warner Bros., according to an investigation published on 2 December.</description>
+      <pubDate>Thu, 03 Dec 2026 23:42:44 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-skydance-mercenary-warner-bid.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tech Giants and US Spy Agency Sound Urgent Alarm Over AI Threat to Encryption</title>
       <link>https://wireminute.com/s/tech-giants-nsa-urgent-call-post-quantum-encryption.html</link>
@@ -35,10 +44,10 @@
       <enclosure url="https://wireminute.com/images/thumb-italy-50-vehicle-pileup-verona-fog.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Gaza Hospitals Face Shutdown as Fuel Runs Out, With Days of Reserves Left</title>
+      <title>Gaza&apos;s Central Oxygen Station Stops as Fuel Crisis Shuts Down Medical Transport</title>
       <link>https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</guid>
-      <description>Gaza&apos;s hospitals are days away from shutting down life-saving care after fuel deliveries stopped, leaving dialysis patients, babies in incubators and intensive care units at risk.</description>
+      <description>Gaza&apos;s central oxygen station has stopped producing oxygen and the territory&apos;s medical transport services have been suspended, as a fuel crisis that began when deliveries stopped on Tuesday deepens across the health system.</description>
       <pubDate>Thu, 03 Dec 2026 22:05:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gaza-hospitals-fuel-crisis.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 00:04:44 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-epstein-estate-35m-settlement-approved.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Supreme Court Appears Split on Bans for AR-15-Style Rifles in Major Gun Case</title>
-      <link>https://wireminute.com/s/supreme-court-divided-assault-weapons-bans.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/supreme-court-divided-assault-weapons-bans.html</guid>
-      <description>The US Supreme Court appeared divided on Wednesday after more than two hours of arguments over whether states can ban AR-15-style rifles, in a case that could wipe out assault-weapons bans in about a dozen states and the District of Columbia.</description>
-      <pubDate>Wed, 02 Dec 2026 23:46:09 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-supreme-court-divided-assault-weapons-bans.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
