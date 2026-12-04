@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:01:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:36:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Putin to Skip Trump-Hosted G20 Summit in Florida as Lavrov Leads Russian Delegation</title>
+      <link>https://wireminute.com/s/putin-skips-trump-g20-summit-florida.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/putin-skips-trump-g20-summit-florida.html</guid>
+      <description>Vladimir Putin will not travel to Florida for this month&apos;s G20 summit, with the Kremlin confirming that Foreign Minister Sergey Lavrov will lead Russia&apos;s delegation at the gathering hosted by Donald Trump.</description>
+      <pubDate>Fri, 04 Dec 2026 23:36:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-putin-skips-trump-g20-summit-florida.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Four Children Among 23 Migrants Killed as Boat Sinks Off Tunisia</title>
+      <link>https://wireminute.com/s/migrant-boat-sinks-tunisia-23-dead.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/migrant-boat-sinks-tunisia-23-dead.html</guid>
+      <description>At least 23 migrants from sub-Saharan Africa, including four children, died when their boat sank off Tunisia&apos;s eastern coast on Friday, as rescuers searched through the night for anyone still missing.</description>
+      <pubDate>Fri, 04 Dec 2026 23:35:44 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-migrant-boat-sinks-tunisia-23-dead.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Three Arrested in Colombia Over Bomb Attacks on Major Media Outlets</title>
       <link>https://wireminute.com/s/colombia-arrests-three-linked-to-media-bombings.html</link>
@@ -258,24 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 00:20:24 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-claims-more-tankers-hit-mines-hormuz.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Top Paramount Executives Held Secret Talks With Moscow-Based Mercenary During Warner Bros. Bid</title>
-      <link>https://wireminute.com/s/skydance-mercenary-warner-bid.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/skydance-mercenary-warner-bid.html</guid>
-      <description>Senior executives at Paramount Skydance held secret meetings with a Moscow-based mercenary who admitted running a targeted assassination programme in Yemen, while the company was fighting a $108 billion bidding war for Warner Bros., according to an investigation published on 2 December.</description>
-      <pubDate>Thu, 03 Dec 2026 23:42:44 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-skydance-mercenary-warner-bid.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tech Giants and US Spy Agency Sound Urgent Alarm Over AI Threat to Encryption</title>
-      <link>https://wireminute.com/s/tech-giants-nsa-urgent-call-post-quantum-encryption.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tech-giants-nsa-urgent-call-post-quantum-encryption.html</guid>
-      <description>Eight of the world&apos;s biggest technology companies have joined the United States&apos; signals intelligence agency in an urgent call for organisations to switch to a new generation of encryption, warning that recent advances in artificial intelligence threaten the codes protecting online life.</description>
-      <pubDate>Thu, 03 Dec 2026 23:21:44 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-tech-giants-nsa-urgent-call-post-quantum-encryption.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
