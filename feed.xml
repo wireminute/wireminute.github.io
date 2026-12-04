@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:43:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:06:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grenade Attack Wounds Three Lebanese Soldiers as Hezbollah Protests Enter Fourth Day</title>
+      <link>https://wireminute.com/s/grenade-attack-wounds-three-lebanese-soldiers-beirut-protests.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/grenade-attack-wounds-three-lebanese-soldiers-beirut-protests.html</guid>
+      <description>Three Lebanese soldiers were wounded on Friday when a hand grenade was thrown and shots were fired at their patrol on the road to Beirut airport, as Hezbollah supporters staged a fourth day of protests in the capital.</description>
+      <pubDate>Fri, 04 Dec 2026 16:06:24 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-grenade-attack-wounds-three-lebanese-soldiers-beirut-protests.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>China Warns US Against a &apos;Technological Iron Curtain&apos; Over Chip Curbs</title>
       <link>https://wireminute.com/s/china-warns-technological-iron-curtain-export-controls.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 19:07:14 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-international-force-gaza-500-troops-60-days.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>One in Three Americans Skipped Needed Health Care Over Cost, Survey Finds</title>
-      <link>https://wireminute.com/s/one-in-three-americans-skip-healthcare-cost.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/one-in-three-americans-skip-healthcare-cost.html</guid>
-      <description>One in three Americans went without medical care they needed in the past three months because they could not afford it, and nearly half made financial sacrifices to pay for treatment, a major new survey has found.</description>
-      <pubDate>Thu, 03 Dec 2026 19:07:14 GMT</pubDate>
-      <category>Health</category>
-      <enclosure url="https://wireminute.com/images/thumb-one-in-three-americans-skip-healthcare-cost.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
