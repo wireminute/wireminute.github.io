@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:43:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:40:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anthropic Shares Hit Record High as Nasdaq-100 Inclusion Nears</title>
+      <link>https://wireminute.com/s/anthropic-record-high-nasdaq-100.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/anthropic-record-high-nasdaq-100.html</guid>
+      <description>Shares in Anthropic jumped to a record high on Thursday, extending a six-day rally that has erased the steep losses from the AI company&apos;s rocky first week as a public company and added about $140 billion to its value in a single day.</description>
+      <pubDate>Fri, 04 Dec 2026 10:40:19 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-anthropic-record-high-nasdaq-100.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Five Dead After Fire at Russia&apos;s Secretive Sarov Nuclear Weapons Centre</title>
+      <link>https://wireminute.com/s/five-killed-fire-russian-nuclear-centre-sarov.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/five-killed-fire-russian-nuclear-centre-sarov.html</guid>
+      <description>Five people have been killed in a fire at Russia&apos;s secretive Sarov nuclear weapons research centre, officials said on Friday, in an incident at a non-nuclear production site that authorities insist poses no radiation risk.</description>
+      <pubDate>Fri, 04 Dec 2026 10:40:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-five-killed-fire-russian-nuclear-centre-sarov.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Canada Will Miss Its 2030 Climate Target, Carney Admits, as Commons Passes Major Projects Bill</title>
       <link>https://wireminute.com/s/carney-abandons-2030-climate-target.html</link>
@@ -258,24 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 04:42:54 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-snubs-imf-world-bank-chiefs-trump-g20-summit.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>World Crosses 2°C Warming Mark for the First Time as November Shatters Heat Record</title>
-      <link>https://wireminute.com/s/world-crosses-2c-warming-threshold-november-record.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/world-crosses-2c-warming-threshold-november-record.html</guid>
-      <description>November was the first month on record in which the planet averaged more than 2 degrees Celsius above pre-industrial levels, according to data from Europe&apos;s Copernicus climate service, shattering the previous monthly heat record by a wide margin.</description>
-      <pubDate>Thu, 03 Dec 2026 04:18:50 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-world-crosses-2c-warming-threshold-november-record.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Drone Strike on Tent Kills Four Children of Displaced Family in Yemen&apos;s Lahj</title>
-      <link>https://wireminute.com/s/houthi-drone-kills-four-children-tent-lahj-yemen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-kills-four-children-tent-lahj-yemen.html</guid>
-      <description>Four children have been killed and six members of their family wounded after a Houthi drone struck the tent sheltering a displaced family in Yemen&apos;s southern Lahj governorate, Yemen&apos;s military said.</description>
-      <pubDate>Thu, 03 Dec 2026 03:48:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-kills-four-children-tent-lahj-yemen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
