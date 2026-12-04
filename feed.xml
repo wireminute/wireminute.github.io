@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:32:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:22:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russia Lost 68,000 Soldiers in November to Gain 20 Square Kilometres of Ukraine</title>
+      <link>https://wireminute.com/s/russia-lost-68000-soldiers-november-20sq-km-ukraine.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russia-lost-68000-soldiers-november-20sq-km-ukraine.html</guid>
+      <description>Russia suffered its worst month of the war for casualties in November, losing 68,104 soldiers killed or seriously wounded, while gaining a net of less than 20 square kilometres of Ukrainian ground, according to Ukrainian figures and United States war monitors.</description>
+      <pubDate>Fri, 04 Dec 2026 15:22:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russia-lost-68000-soldiers-november-20sq-km-ukraine.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Economy Sheds 6,000 Jobs in Surprise November Drop as FTSE 100 Tops 11,000</title>
       <link>https://wireminute.com/s/us-economy-sheds-6000-jobs-november-ftse-11000.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 15:11:46 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-crypto-market-below-2-trillion-bitcoin-two-year-low.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vatican Report Finds Many Nuns and Friars Abused by Superiors as Complaints Surge</title>
-      <link>https://wireminute.com/s/vatican-report-nuns-friars-abused-superiors.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/vatican-report-nuns-friars-abused-superiors.html</guid>
-      <description>A Vatican commission has found clear evidence of widespread sexual and spiritual abuse of nuns and friars by their superiors, warning that complaints are surging and demanding legal action to end impunity.</description>
-      <pubDate>Thu, 03 Dec 2026 15:11:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-vatican-report-nuns-friars-abused-superiors.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
