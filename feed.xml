@@ -5,13 +5,22 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:05:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Israeli Strikes Kill at Least Four Near Southern Syria Buffer Zone</title>
+      <title>Ukraine’s Allies Vow Tougher Clampdown on Russia’s Shadow Fleet of Oil Tankers</title>
+      <link>https://wireminute.com/s/ukraine-allies-tougher-clampdown-russia-shadow-fleet.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-allies-tougher-clampdown-russia-shadow-fleet.html</guid>
+      <description>Ukraine’s Western allies have agreed to step up interceptions of the ageing tankers Russia uses to move its oil around the world, after a meeting of about 40 countries in Paris on Friday aimed at cutting off the money funding Moscow’s war.</description>
+      <pubDate>Fri, 04 Dec 2026 20:05:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-allies-tougher-clampdown-russia-shadow-fleet.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Israel Says All Six Killed Near Southern Syria Buffer Zone as Damascus Vows to Uphold Truce</title>
       <link>https://wireminute.com/s/israeli-army-kills-four-near-southern-syria-buffer-zone.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/israeli-army-kills-four-near-southern-syria-buffer-zone.html</guid>
-      <description>Israeli helicopters and tanks struck a group of armed suspects near the buffer zone in southern Syria on Friday, killing at least four of them, after the group fired at an Israeli military drone, the Israeli military said.</description>
+      <description>Israel’s military said late on Friday that its forces had killed all six armed suspects near the buffer zone in southern Syria, after helicopters, tanks and artillery struck the group when it fired at an Israeli drone.</description>
       <pubDate>Fri, 04 Dec 2026 19:41:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israeli-army-kills-four-near-southern-syria-buffer-zone.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 20:27:33 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-unitree-g1-japan-mobility-2025.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Edmundo Gonzalez Lands in Venezuela After More Than Two Years in Exile</title>
-      <link>https://wireminute.com/s/edmundo-gonzalez-returns-venezuela-exile.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/edmundo-gonzalez-returns-venezuela-exile.html</guid>
-      <description>Edmundo Gonzalez landed late on Thursday at the airport outside Caracas, ending more than two years in exile, and was greeted by opposition leader Maria Corina Machado and a crowd of supporters chanting for freedom.</description>
-      <pubDate>Thu, 03 Dec 2026 20:07:58 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-edmundo-gonzalez-returns-venezuela-exile.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
