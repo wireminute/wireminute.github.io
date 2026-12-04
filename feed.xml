@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:04:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:31:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia Shares Plunge 8% as AI Spending Doubts and Filing Delay Rattle Markets</title>
+      <link>https://wireminute.com/s/nvidia-shares-plunge-ai-doubts-wall-street.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nvidia-shares-plunge-ai-doubts-wall-street.html</guid>
+      <description>Nvidia shares fell about 8% on Friday, wiping roughly $330 billion from the chipmaker&apos;s value, as doubts over the returns from artificial intelligence spending and a delayed regulatory filing rattled investors.</description>
+      <pubDate>Fri, 04 Dec 2026 17:31:25 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-nvidia-shares-plunge-ai-doubts-wall-street.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Remains of 21 More Infants Found at Tuam Mother and Baby Home, Taking Total to 130</title>
       <link>https://wireminute.com/s/tuam-babies-remains-130-recovered.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 19:45:46 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-syria-navy-chief-killed-saudi-naval-base-houthi-claim.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ethiopia Approves Switch to Presidential System, Abiy to Become President</title>
-      <link>https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</guid>
-      <description>Ethiopia&apos;s parliament has backed constitutional changes that scrap the country&apos;s parliamentary model in favour of a presidency, a change that puts Prime Minister Abiy Ahmed himself in the top job next April.</description>
-      <pubDate>Thu, 03 Dec 2026 19:32:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ethiopia-abiy-president-constitutional-change.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
