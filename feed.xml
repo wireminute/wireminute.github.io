@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:31:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:41:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israeli Strikes Kill at Least Four Near Southern Syria Buffer Zone</title>
+      <link>https://wireminute.com/s/israeli-army-kills-four-near-southern-syria-buffer-zone.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israeli-army-kills-four-near-southern-syria-buffer-zone.html</guid>
+      <description>Israeli helicopters and tanks struck a group of armed suspects near the buffer zone in southern Syria on Friday, killing at least four of them, after the group fired at an Israeli military drone, the Israeli military said.</description>
+      <pubDate>Fri, 04 Dec 2026 19:41:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israeli-army-kills-four-near-southern-syria-buffer-zone.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nvidia Shares Plunge 8% as AI Spending Doubts and Filing Delay Rattle Markets</title>
       <link>https://wireminute.com/s/nvidia-shares-plunge-ai-doubts-wall-street.html</link>
@@ -206,6 +215,15 @@
       <enclosure url="https://wireminute.com/images/thumb-tech-giants-nsa-urgent-call-post-quantum-encryption.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Trump&apos;s Former Adviser John Bolton Jailed for Six Months in Classified Documents Case</title>
+      <link>https://wireminute.com/s/john-bolton-sentencing-trump-adviser-classified-case.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/john-bolton-sentencing-trump-adviser-classified-case.html</guid>
+      <description>John Bolton, Donald Trump&apos;s former national security adviser turned fierce critic, has been sentenced to six months in prison for mishandling classified information, after a judge rejected his plea for probation.</description>
+      <pubDate>Thu, 03 Dec 2026 22:50:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-john-bolton-sentencing-trump-adviser-classified-case.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Twelve Injured as 50 Vehicles Pile Up in Fog on Italian Highway Near Verona</title>
       <link>https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 20:07:58 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-edmundo-gonzalez-returns-venezuela-exile.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bodies of Syrian Officers Killed in Saudi Arabia Return Home as Funerals Held</title>
-      <link>https://wireminute.com/s/syria-navy-chief-killed-saudi-naval-base-houthi-claim.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/syria-navy-chief-killed-saudi-naval-base-houthi-claim.html</guid>
-      <description>The bodies of four Syrian officers, including the navy&apos;s commander, have returned to Damascus after they were killed at a Saudi military camp, as funerals were held in Homs and Hama and Syria suspended its Liberation Day celebrations.</description>
-      <pubDate>Thu, 03 Dec 2026 19:45:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-syria-navy-chief-killed-saudi-naval-base-houthi-claim.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ethiopia Approves Switch to Presidential System, Abiy to Become President</title>
-      <link>https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</guid>
-      <description>Ethiopia&apos;s parliament has backed constitutional changes that scrap the country&apos;s parliamentary model in favour of a presidency, a change that puts Prime Minister Abiy Ahmed himself in the top job next April.</description>
-      <pubDate>Thu, 03 Dec 2026 19:32:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ethiopia-abiy-president-constitutional-change.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
