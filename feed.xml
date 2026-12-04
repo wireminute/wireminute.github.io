@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:24:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:43:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Canada Will Miss Its 2030 Climate Target, Carney Admits, as Commons Passes Major Projects Bill</title>
+      <link>https://wireminute.com/s/carney-abandons-2030-climate-target.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/carney-abandons-2030-climate-target.html</guid>
+      <description>Canadian Prime Minister Mark Carney conceded on Thursday that Canada will miss its 2030 emissions target, unveiling a new climate plan built around investment rather than regulation, hours before the House of Commons passed his bill to fast-track major energy and infrastructure projects.</description>
+      <pubDate>Fri, 04 Dec 2026 03:43:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-carney-abandons-2030-climate-target.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Salvadoran Troops Help Haiti Retake Gang-Held Sites in First Major Win</title>
       <link>https://wireminute.com/s/salvadoran-troops-haiti-retake-carrefour-gang-sites.html</link>
@@ -143,6 +152,15 @@
       <enclosure url="https://wireminute.com/images/thumb-edmundo-gonzalez-returns-venezuela-exile.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Houthis Claim Strike That Killed Syria&apos;s Navy Chief at Saudi Camp</title>
+      <link>https://wireminute.com/s/syria-navy-chief-killed-saudi-naval-base-houthi-claim.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/syria-navy-chief-killed-saudi-naval-base-houthi-claim.html</guid>
+      <description>Yemen&apos;s Houthis have claimed the strike that killed Syria&apos;s navy commander and three other Syrian officers at a Saudi military camp, contradicting Damascus and Riyadh, who say the four men died in a training accident.</description>
+      <pubDate>Thu, 03 Dec 2026 19:45:46 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-syria-navy-chief-killed-saudi-naval-base-houthi-claim.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Ethiopia Approves Switch to Presidential System, Abiy to Become President</title>
       <link>https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/ethiopia-abiy-president-constitutional-change.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 03:48:03 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthi-drone-kills-four-children-tent-lahj-yemen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Urges Congress to Pass $1.5 Trillion Defence Budget in Warning Over China</title>
-      <link>https://wireminute.com/s/trump-urges-congress-1-5-trillion-defense-budget.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-urges-congress-1-5-trillion-defense-budget.html</guid>
-      <description>President Donald Trump has urged Congress to approve a record $1.5 trillion military budget, warning that failure to fund it in full would leave the United States in a precarious position as China expands its armed forces.</description>
-      <pubDate>Thu, 03 Dec 2026 02:53:39 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-urges-congress-1-5-trillion-defense-budget.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Moves to Cut Dollar Access for Pakistani Bank&apos;s UAE Branches Over Alleged Iran Sanctions Evasion</title>
-      <link>https://wireminute.com/s/us-treasury-ubl-uae-branches-iran-sanctions.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-treasury-ubl-uae-branches-iran-sanctions.html</guid>
-      <description>The US Treasury has moved to cut the United Arab Emirates branches of Pakistan&apos;s United Bank Limited off from dollar banking, accusing them of processing more than $775 million for networks that help Iran evade sanctions.</description>
-      <pubDate>Thu, 03 Dec 2026 02:11:28 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-treasury-ubl-uae-branches-iran-sanctions.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
