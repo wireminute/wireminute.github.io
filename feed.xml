@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:57:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Grants Clemency to 63 People in Biggest Pardons Batch of His Second Term</title>
+      <link>https://wireminute.com/s/trump-signs-63-pardons-commutations-dec3.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-signs-63-pardons-commutations-dec3.html</guid>
+      <description>President Donald Trump has signed 63 pardons and commutations in a single day, the largest clemency batch of his second term, covering people convicted of drug offences and violations of clean-air laws.</description>
+      <pubDate>Fri, 04 Dec 2026 01:57:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-63-pardons-dec3.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Rubio Told NATO Allies Russia Is Not Serious About a Ukraine Peace Deal</title>
       <link>https://wireminute.com/s/rubio-told-nato-russia-not-serious-ukraine-peace.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 02:11:28 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-treasury-ubl-uae-branches-iran-sanctions.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Syrian Officers Killed at Saudi Naval Base in Disputed Incident, Hours After Riyadh Tower Strike</title>
-      <link>https://wireminute.com/s/houthi-missile-debris-hits-riyadh-office-tower-four-injured.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-missile-debris-hits-riyadh-office-tower-four-injured.html</guid>
-      <description>At least four Syrian military officers were killed at a Saudi naval base on Thursday, hours after Houthi missile debris struck an office tower in central Riyadh, as the war between the Houthis and the Saudi-led coalition widens.</description>
-      <pubDate>Thu, 03 Dec 2026 01:59:05 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-missile-debris-riyadh-office-tower.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
