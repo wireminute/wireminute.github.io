@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:54:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lagarde Chosen to Lead World Economic Forum After ECB Departure</title>
+      <link>https://wireminute.com/s/lagarde-named-world-economic-forum-chief.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lagarde-named-world-economic-forum-chief.html</guid>
+      <description>Christine Lagarde is to become the next chair of the World Economic Forum, the organisation behind the annual Davos gathering, after its board voted unanimously to offer her the role as she prepares to leave the European Central Bank.</description>
+      <pubDate>Fri, 04 Dec 2026 20:54:00 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-lagarde-named-world-economic-forum-chief.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Judge Clears Two-Year Closure of Kennedy Center in Win for Trump</title>
       <link>https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 21:28:46 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Cheers Ouster of Nobel Peace Prize Chief in First Such Move in 125 Years</title>
-      <link>https://wireminute.com/s/nobel-peace-chair-ousted-trump-cheers.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nobel-peace-chair-ousted-trump-cheers.html</guid>
-      <description>US President Donald Trump has cheered the removal of the head of the Nobel Peace Prize committee, calling it proof the award is politically controlled, after Norway&apos;s governing party refused to give Jorgen Watne Frydnes a second term.</description>
-      <pubDate>Thu, 03 Dec 2026 20:48:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-nobel-peace-chair-ousted-trump-cheers.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
