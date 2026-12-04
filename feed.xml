@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:25:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:47:04 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Second Child Dies of Measles in New York as US Death Toll Reaches 16</title>
+      <link>https://wireminute.com/s/second-child-dies-measles-new-york-us-death-toll-16.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/second-child-dies-measles-new-york-us-death-toll-16.html</guid>
+      <description>A second child in New York has died after contracting measles, health officials said on Friday, as the worst outbreak of the disease in the United States in decades pushed the nationwide death toll to 16.</description>
+      <pubDate>Fri, 04 Dec 2026 21:47:04 GMT</pubDate>
+      <category>Health</category>
+      <enclosure url="https://wireminute.com/images/thumb-second-child-dies-measles-new-york-us-death-toll-16.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Sindarov Keeps Two-Point Lead Over Gukesh After Game 9 Draw in Chess Final</title>
       <link>https://wireminute.com/s/sindarov-keeps-two-point-lead-gukesh-game-9-draw.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 22:34:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-italy-50-vehicle-pileup-verona-fog.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Meningitis Surges in Gaza as Fuel Crisis Leaves 40 Hospitals Close to Running Dry</title>
-      <link>https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-hospitals-fuel-crisis.html</guid>
-      <description>The World Health Organization said on Friday that more than 570 suspected cases of meningitis have been reported in Gaza since mid-October, four times the figure for the same period last year, as a fuel crisis leaves about 40 hospitals close to running out of diesel.</description>
-      <pubDate>Thu, 03 Dec 2026 22:05:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-hospitals-fuel-crisis.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
