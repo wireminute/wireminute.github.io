@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:43:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>China Warns US Against a &apos;Technological Iron Curtain&apos; Over Chip Curbs</title>
+      <link>https://wireminute.com/s/china-warns-technological-iron-curtain-export-controls.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/china-warns-technological-iron-curtain-export-controls.html</guid>
+      <description>China warned on Friday against creating a &apos;technological iron curtain&apos; through export controls, as Beijing hit back at Washington&apos;s widening restrictions on the advanced chips that power artificial intelligence.</description>
+      <pubDate>Fri, 04 Dec 2026 15:43:00 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-china-warns-technological-iron-curtain-export-controls.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Thousands March in Myanmar Against UN Court&apos;s Genocide Ruling</title>
+      <link>https://wireminute.com/s/thousands-protest-myanmar-icj-genocide-ruling.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/thousands-protest-myanmar-icj-genocide-ruling.html</guid>
+      <description>Thousands of nationalist protesters marched through Myanmar&apos;s two largest cities on Friday, rallying against a ruling by the United Nations&apos; top court that the state committed genocide against its Rohingya Muslim minority.</description>
+      <pubDate>Fri, 04 Dec 2026 15:42:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-thousands-protest-myanmar-icj-genocide-ruling.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russia Lost 68,000 Soldiers in November to Gain 20 Square Kilometres of Ukraine</title>
       <link>https://wireminute.com/s/russia-lost-68000-soldiers-november-20sq-km-ukraine.html</link>
@@ -258,24 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 19:07:14 GMT</pubDate>
       <category>Health</category>
       <enclosure url="https://wireminute.com/images/thumb-one-in-three-americans-skip-healthcare-cost.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Huge Fire Sweeps Petrochemical Plant in Southern Argentina; Every Worker Gets Out Safe</title>
-      <link>https://wireminute.com/s/argentina-pecom-petrochemical-plant-fire-chubut.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/argentina-pecom-petrochemical-plant-fire-chubut.html</guid>
-      <description>A huge fire tore through a petrochemical plant in southern Argentina overnight, covering an area the size of a city block before firefighters contained it by daybreak, with every worker getting out safely.</description>
-      <pubDate>Thu, 03 Dec 2026 16:27:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-argentina-pecom-petrochemical-plant-fire-chubut.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bitcoin Plunges to Two-Year Low as Crypto Market Falls Below $2 Trillion</title>
-      <link>https://wireminute.com/s/crypto-market-below-2-trillion-bitcoin-two-year-low.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/crypto-market-below-2-trillion-bitcoin-two-year-low.html</guid>
-      <description>Bitcoin has plunged to its lowest level in more than two years, dragging the total value of the crypto market below $2 trillion after a United States warning about advances in cryptography rattled investors.</description>
-      <pubDate>Thu, 03 Dec 2026 15:11:46 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-crypto-market-below-2-trillion-bitcoin-two-year-low.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
