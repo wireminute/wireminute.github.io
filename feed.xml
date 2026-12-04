@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:47:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:17:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lewis Hamilton Urges World to Act as Gaza Floods Swamp Tents</title>
+      <link>https://wireminute.com/s/lewis-hamilton-urges-gaza-flood-relief-rescue-mission.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lewis-hamilton-urges-gaza-flood-relief-rescue-mission.html</guid>
+      <description>Seven-time Formula One world champion Lewis Hamilton has called for a huge humanitarian rescue mission in Gaza, urging world leaders to move beyond talk and act as winter storms flood the tents sheltering displaced families across the territory.</description>
+      <pubDate>Fri, 04 Dec 2026 22:17:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-lewis-hamilton-urges-gaza-flood-relief-rescue-mission.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Second Child Dies of Measles in New York as US Death Toll Reaches 16</title>
       <link>https://wireminute.com/s/second-child-dies-measles-new-york-us-death-toll-16.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 22:50:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-john-bolton-sentencing-trump-adviser-classified-case.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Twelve Injured as 50 Vehicles Pile Up in Fog on Italian Highway Near Verona</title>
-      <link>https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/italy-50-vehicle-pileup-verona-fog.html</guid>
-      <description>At least 12 people were injured, one of them seriously, when about 50 vehicles crashed into each other in thick fog and icy conditions on a highway near Verona in northern Italy on Thursday.</description>
-      <pubDate>Thu, 03 Dec 2026 22:34:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-italy-50-vehicle-pileup-verona-fog.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
