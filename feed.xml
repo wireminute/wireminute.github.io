@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:20:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:48:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Investigates 28 Universities Over Race-Based Student Housing</title>
+      <link>https://wireminute.com/s/hud-investigates-28-colleges-affinity-housing.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/hud-investigates-28-colleges-affinity-housing.html</guid>
+      <description>The US housing department has opened investigations into 28 colleges and universities, including Stanford and Cornell, over student housing programmes it says may unlawfully separate students by race.</description>
+      <pubDate>Fri, 04 Dec 2026 00:48:19 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-hud-investigates-28-colleges-affinity-housing.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tehran Says Another Tanker Hit a Mine in Hormuz as Oil Prices Climb</title>
       <link>https://wireminute.com/s/iran-claims-more-tankers-hit-mines-hormuz.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 00:56:40 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-threatens-regional-energy-infrastructure-abdollahi.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>122 Bodies Found in Cape Town Funeral Fraud Probe as Families Were Given Fake Ashes</title>
-      <link>https://wireminute.com/s/cape-town-funeral-fraud-122-bodies-found.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cape-town-funeral-fraud-122-bodies-found.html</guid>
-      <description>Police in South Africa have recovered 122 bodies as part of an investigation into alleged fraud by funeral parlours in Cape Town, after families were given ashes and cremation certificates that investigators say were fake.</description>
-      <pubDate>Thu, 03 Dec 2026 00:20:22 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-cape-town-funeral-fraud-122-bodies-found.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
