@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:25:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Judge Clears Two-Year Closure of Kennedy Center in Win for Trump</title>
+      <link>https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</guid>
+      <description>A federal judge in Washington has cleared the way for the Kennedy Center to close its main building for two years of renovations, handing President Donald Trump a partial victory in the year-long court battle over the future of the arts centre.</description>
+      <pubDate>Fri, 04 Dec 2026 20:25:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-kennedy-center-judge-allows-two-year-closure.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ukraine’s Allies Vow Tougher Clampdown on Russia’s Shadow Fleet of Oil Tankers</title>
       <link>https://wireminute.com/s/ukraine-allies-tougher-clampdown-russia-shadow-fleet.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 20:48:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-nobel-peace-chair-ousted-trump-cheers.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>China Moves to Stop People Falling in Love With Humanoid Robots</title>
-      <link>https://wireminute.com/s/china-humanoid-robot-love-rules.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/china-humanoid-robot-love-rules.html</guid>
-      <description>China has proposed strict new rules for humanoid robots, including a one-click switch to turn off their emotions, in a bid to stop people from falling in love with their machines.</description>
-      <pubDate>Thu, 03 Dec 2026 20:27:33 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-unitree-g1-japan-mobility-2025.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
