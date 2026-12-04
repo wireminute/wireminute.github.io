@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:54:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:25:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sindarov Keeps Two-Point Lead Over Gukesh After Game 9 Draw in Chess Final</title>
+      <link>https://wireminute.com/s/sindarov-keeps-two-point-lead-gukesh-game-9-draw.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/sindarov-keeps-two-point-lead-gukesh-game-9-draw.html</guid>
+      <description>Challenger Javokhir Sindarov held defending champion Gukesh Dommaraju to a draw in Game 9 of the World Chess Championship in Geneva on Friday, keeping his two-point lead with five games left in the 14-game match.</description>
+      <pubDate>Fri, 04 Dec 2026 21:25:21 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-sindarov-keeps-two-point-lead-gukesh-game-9-draw.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lagarde Chosen to Lead World Economic Forum After ECB Departure</title>
       <link>https://wireminute.com/s/lagarde-named-world-economic-forum-chief.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 22:05:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gaza-hospitals-fuel-crisis.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Attacks on Riyadh Ground Flights as Airlines Extend Cancellations</title>
-      <link>https://wireminute.com/s/houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.html</guid>
-      <description>Saudi air defences intercepted a cruise missile aimed at Riyadh early on Friday, the second night in a row, as Yemen&apos;s Houthis pressed a campaign of strikes on Saudi targets that they say hit an airport, an oil pipeline pumping station and a power plant.</description>
-      <pubDate>Thu, 03 Dec 2026 21:28:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthis-claim-strikes-riyadh-airport-oil-pipeline-power-plant.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
