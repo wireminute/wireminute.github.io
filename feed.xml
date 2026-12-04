@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:33:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:55:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hong Kong Court Jails Abby Choi&apos;s Ex-Husband and In-Laws for Life Over Her Murder</title>
+      <link>https://wireminute.com/s/abby-choi-murder-verdict-ex-husband-in-laws-life.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/abby-choi-murder-verdict-ex-husband-in-laws-life.html</guid>
+      <description>A Hong Kong court has jailed the ex-husband and two former in-laws of model and influencer Abby Choi for life after a jury found them guilty of her murder, closing a trial that gripped the city for ten weeks.</description>
+      <pubDate>Fri, 04 Dec 2026 11:55:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-abby-choi-murder-verdict.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>France Summons Russian Diplomat as Row Over &apos;Fake&apos; Macron-Burnham Call Transcript Deepens</title>
       <link>https://wireminute.com/s/macron-burnham-transcript-row-france-summons-russia-envoy.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 03 Dec 2026 11:11:25 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-nepal-declares-3915-missing-dead-august-floods.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Drone Hits Kyiv Shopping Centre, Killing Five</title>
-      <link>https://wireminute.com/s/russian-drone-hits-oasis-mall-kyiv-four-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-drone-hits-oasis-mall-kyiv-four-killed.html</guid>
-      <description>A Russian drone struck the roof of a shopping centre in Kyiv&apos;s Obolon district on Thursday morning, killing five people and injuring 31, the city&apos;s mayor said, in the latest deadly attack on the Ukrainian capital.</description>
-      <pubDate>Thu, 03 Dec 2026 10:27:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-drone-hits-oasis-mall-kyiv-four-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
