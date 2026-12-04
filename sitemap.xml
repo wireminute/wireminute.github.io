@@ -67,6 +67,18 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://wireminute.com/s/anthropic-record-high-nasdaq-100.html</loc>
+    <lastmod>2026-12-04T10:40:19Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wireminute.com/s/five-killed-fire-russian-nuclear-centre-sarov.html</loc>
+    <lastmod>2026-12-04T10:40:19Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://wireminute.com/s/carney-abandons-2030-climate-target.html</loc>
     <lastmod>2026-12-04T03:43:53Z</lastmod>
     <changefreq>monthly</changefreq>
