@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:06:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:46:27 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US F-16 Goes Down Near Strait of Hormuz, Pilot Rescued by Drone Boat</title>
+      <link>https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</guid>
+      <description>On Friday, a United States F-16 fighter jet came down in the waters near the Strait of Hormuz, and the pilot was rescued after ejecting, as an investigation began into whether the aircraft was hit or suffered a mechanical failure.</description>
+      <pubDate>Sat, 05 Dec 2026 02:46:27 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-f-16-crashes-strait-hormuz-pilot-rescued.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nvidia Delays Quarterly Filing After Probe Finds &apos;Material Weaknesses&apos; in Financial Controls</title>
       <link>https://wireminute.com/s/nvidia-delays-10q-filing-huang-probe.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 01:28:00 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-democrats-260-house-seats.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Investigates 28 Universities Over Race-Based Student Housing</title>
-      <link>https://wireminute.com/s/hud-investigates-28-colleges-affinity-housing.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hud-investigates-28-colleges-affinity-housing.html</guid>
-      <description>The US housing department has opened investigations into 28 colleges and universities, including Stanford and Cornell, over student housing programmes it says may unlawfully separate students by race.</description>
-      <pubDate>Fri, 04 Dec 2026 00:48:19 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-hud-investigates-28-colleges-affinity-housing.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
