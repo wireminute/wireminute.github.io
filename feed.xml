@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:36:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:06:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia Delays Quarterly Filing After Probe Finds &apos;Material Weaknesses&apos; in Financial Controls</title>
+      <link>https://wireminute.com/s/nvidia-delays-10q-filing-huang-probe.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nvidia-delays-10q-filing-huang-probe.html</guid>
+      <description>Nvidia said on Friday it cannot file its quarterly financial report on time, after an investigation into chief executive Jensen Huang found serious weaknesses in the company&apos;s financial controls.</description>
+      <pubDate>Sat, 05 Dec 2026 00:06:06 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-nvidia-delays-10q-filing-huang-probe.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Putin to Skip Trump-Hosted G20 Summit in Florida as Lavrov Leads Russian Delegation</title>
       <link>https://wireminute.com/s/putin-skips-trump-g20-summit-florida.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 00:48:19 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-hud-investigates-28-colleges-affinity-housing.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran-Linked Ship Tests US Blockade in Hormuz After Fresh Mine Claim</title>
-      <link>https://wireminute.com/s/iran-claims-more-tankers-hit-mines-hormuz.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-claims-more-tankers-hit-mines-hormuz.html</guid>
-      <description>An Iran-linked bulk carrier is sailing through the Gulf of Oman in an apparent test of the American naval blockade, hours after Iran&apos;s Revolutionary Guards said another oil tanker exploded and caught fire after striking a sea mine in the Strait of Hormuz.</description>
-      <pubDate>Fri, 04 Dec 2026 00:20:24 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-claims-more-tankers-hit-mines-hormuz.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
