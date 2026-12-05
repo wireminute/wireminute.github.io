@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:16:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:50:51 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Truck Fire Traps Dozens in Fujian Highway Tunnel, Killing 26</title>
+      <link>https://wireminute.com/s/fujian-highway-tunnel-fire-26-dead.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fujian-highway-tunnel-fire-26-dead.html</guid>
+      <description>A truck fire inside a highway tunnel in south-eastern China has killed 26 people after thick smoke trapped vehicles and motorists behind it, state media reported on Saturday.</description>
+      <pubDate>Sat, 05 Dec 2026 04:50:51 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-fujian-highway-tunnel-fire-26-dead.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>King Charles and Tech Giants Agree Ten Rules to Keep AI Human-Centred</title>
       <link>https://wireminute.com/s/king-charles-tech-giants-agree-ten-ai-principles.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 10:40:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-five-killed-fire-russian-nuclear-centre-sarov.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Canada Will Miss Its 2030 Climate Target, Carney Admits, as Commons Passes Major Projects Bill</title>
-      <link>https://wireminute.com/s/carney-abandons-2030-climate-target.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/carney-abandons-2030-climate-target.html</guid>
-      <description>Canadian Prime Minister Mark Carney conceded on Thursday that Canada will miss its 2030 emissions target, unveiling a new climate plan built around investment rather than regulation, hours before the House of Commons passed his bill to fast-track major energy and infrastructure projects.</description>
-      <pubDate>Fri, 04 Dec 2026 03:43:53 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-carney-abandons-2030-climate-target.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
