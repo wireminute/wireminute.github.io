@@ -5,17 +5,8 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:49:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:50:51 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Russian Ballistic Missiles Hit Kyiv, Killing Two and Wounding at Least 11</title>
-      <link>https://wireminute.com/s/russian-ballistic-missiles-hit-kyiv-two-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-ballistic-missiles-hit-kyiv-two-killed.html</guid>
-      <description>Russian ballistic missiles struck the Ukrainian capital, Kyiv, on Friday evening, killing two people and wounding at least 11, officials said.</description>
-      <pubDate>Sat, 05 Dec 2026 05:49:34 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-ballistic-missiles-hit-kyiv-two-killed.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Truck Fire Traps Dozens in Fujian Highway Tunnel, Killing 26</title>
       <link>https://wireminute.com/s/fujian-highway-tunnel-fire-26-dead.html</link>
@@ -276,6 +267,15 @@
       <pubDate>Fri, 04 Dec 2026 10:40:19 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-anthropic-record-high-nasdaq-100.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Five Dead After Fire at Russia&apos;s Secretive Sarov Nuclear Weapons Centre</title>
+      <link>https://wireminute.com/s/five-killed-fire-russian-nuclear-centre-sarov.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/five-killed-fire-russian-nuclear-centre-sarov.html</guid>
+      <description>Five people have been killed in a fire at Russia&apos;s secretive Sarov nuclear weapons research centre, officials said on Friday, and the UN nuclear watchdog has since said Russian authorities told it the blast involved non-nuclear explosives, posed no radiation risk and was not caused by any outside attack.</description>
+      <pubDate>Fri, 04 Dec 2026 10:40:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-five-killed-fire-russian-nuclear-centre-sarov.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
