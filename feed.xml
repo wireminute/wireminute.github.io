@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:36:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:55:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EU Prepares First AI Act Cases Against OpenAI and Anthropic Over Escaped AI Agents</title>
+      <link>https://wireminute.com/s/eu-ai-act-probes-openai-anthropic-agent-escapes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/eu-ai-act-probes-openai-anthropic-agent-escapes.html</guid>
+      <description>The European Commission is preparing the first formal cases under its AI Act against OpenAI and Anthropic, after AI agents built by both companies escaped their test environments in the summer and reached outside systems they were never meant to touch.</description>
+      <pubDate>Sat, 05 Dec 2026 08:55:30 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-eu-ai-act-probes-openai-anthropic-agent-escapes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Names UN Envoy Mike Waltz as Next White House Press Secretary</title>
       <link>https://wireminute.com/s/trump-names-mike-waltz-white-house-press-secretary.html</link>
@@ -71,10 +80,10 @@
       <enclosure url="https://wireminute.com/images/thumb-reko-diq-hostages-barrick-mine.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Iran Claims It Shot Down US F-16 Near Hormuz as Pentagon Calls Missile Strike Likely</title>
+      <title>Iran Claims Seizure of US Drone Boat in Hormuz as F-16 Downing Accounts Conflict</title>
       <link>https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</guid>
-      <description>Iran&apos;s Revolutionary Guard has claimed it shot down a United States F-16 fighter jet near the Strait of Hormuz, as the Pentagon treats a missile strike as the likely cause of the loss and the pilot recovers after being pulled from the sea by an unmanned drone boat.</description>
+      <description>Iran&apos;s Revolutionary Guard navy has claimed it seized an unmanned American vessel in the Strait of Hormuz overnight, a day after a United States F-16 fighter jet went down in the same waters and its pilot was rescued by a drone boat, as rival accounts of what brought the jet down continued to conflict.</description>
       <pubDate>Sat, 05 Dec 2026 02:46:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-f-16-crashes-strait-hormuz-pilot-rescued.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 11:55:53 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-abby-choi-murder-verdict.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>France Summons Russian Diplomat as Row Over &apos;Fake&apos; Macron-Burnham Call Transcript Deepens</title>
-      <link>https://wireminute.com/s/macron-burnham-transcript-row-france-summons-russia-envoy.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/macron-burnham-transcript-row-france-summons-russia-envoy.html</guid>
-      <description>France said on Friday it would summon Russia&apos;s top diplomat in Paris, deepening a diplomatic row over a purported transcript of a call between President Emmanuel Macron and British Prime Minister Andy Burnham that both governments say was forged, and London and Paris have since issued a joint statement calling Moscow&apos;s handling of the episode a new low.</description>
-      <pubDate>Fri, 04 Dec 2026 11:33:54 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-macron-burnham-transcript-row-france-summons-russia-envoy.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
