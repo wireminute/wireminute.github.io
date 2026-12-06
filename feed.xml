@@ -5,13 +5,22 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:45:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:06:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Floods Sweep Cars Through Streets in Portugal&apos;s Azores, at Least Five Injured</title>
+      <title>Saudi Coalition Begins Decisive Military Response Against Houthis After Riyadh Missile Intercepted</title>
+      <link>https://wireminute.com/s/saudi-coalition-decisive-response-houthis.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/saudi-coalition-decisive-response-houthis.html</guid>
+      <description>The Saudi-led coalition fighting in Yemen says it has begun what it calls a &apos;decisive military response&apos; to the Houthis, after its defences stopped a ballistic missile fired towards the Riyadh region.</description>
+      <pubDate>Sun, 06 Dec 2026 01:06:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-saudi-coalition-decisive-response-houthis.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Floods in Portugal&apos;s Azores Leave 13 Injured and 23 Homeless as Damage Passes €2 Million</title>
       <link>https://wireminute.com/s/azores-floods-sweep-cars-sao-miguel.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/azores-floods-sweep-cars-sao-miguel.html</guid>
-      <description>Heavy rain lashed São Miguel in Portugal&apos;s Azores on Saturday, flooding homes, sweeping cars through the streets of Lagoa and leaving at least five people injured.</description>
+      <description>Torrential rain on São Miguel in Portugal&apos;s Azores has left 13 people lightly injured and 23 homeless after floodwaters swept cars through the streets of Lagoa, with damage to regional infrastructure already past €2 million.</description>
       <pubDate>Sun, 06 Dec 2026 00:45:17 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-azores-floods-sweep-cars-sao-miguel.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 16:06:24 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-grenade-attack-wounds-three-lebanese-soldiers-beirut-protests.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>China Warns US Against a &apos;Technological Iron Curtain&apos; Over Chip Curbs</title>
-      <link>https://wireminute.com/s/china-warns-technological-iron-curtain-export-controls.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/china-warns-technological-iron-curtain-export-controls.html</guid>
-      <description>China warned on Friday against creating a &apos;technological iron curtain&apos; through export controls, as Beijing hit back at Washington&apos;s widening restrictions on the advanced chips that power artificial intelligence.</description>
-      <pubDate>Fri, 04 Dec 2026 15:43:00 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-china-warns-technological-iron-curtain-export-controls.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
