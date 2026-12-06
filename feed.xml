@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:12:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:42:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Report Says China-Linked Hackers Used AI Tool to Breach FBI and CIA Networks</title>
+      <link>https://wireminute.com/s/china-linked-hackers-breach-fbi-cia-artex.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/china-linked-hackers-breach-fbi-cia-artex.html</guid>
+      <description>Hackers linked to China are suspected of using an artificial intelligence tool to break into computer systems used by the CIA, the FBI and the US Agriculture Department, according to a report citing American officials.</description>
+      <pubDate>Sun, 06 Dec 2026 07:42:07 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-china-linked-hackers-breach-fbi-cia-artex.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israel Says It Killed Hamas Military Chief Nafez Sabih in Gaza City Strike</title>
       <link>https://wireminute.com/s/israel-kills-hamas-commander-nafez-sabih-gaza.html</link>
@@ -51,6 +60,15 @@
       <pubDate>Sun, 06 Dec 2026 01:49:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ryan-cornelius-freed-dubai.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Coalition Intercepts More Houthi Drones Aimed at Riyadh as Yemen Strikes Go On</title>
+      <link>https://wireminute.com/s/saudi-coalition-decisive-response-houthis.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/saudi-coalition-decisive-response-houthis.html</guid>
+      <description>Saudi air defences intercepted and destroyed two more Houthi drones launched towards the Riyadh region early on Sunday, the Saudi-led coalition said, as its strikes on Yemen continued a day after it announced what it calls a decisive military response.</description>
+      <pubDate>Sun, 06 Dec 2026 01:06:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-saudi-coalition-decisive-response-houthis.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Floods in Portugal&apos;s Azores Leave 13 Injured and 23 Homeless as Damage Passes €2 Million</title>
@@ -258,24 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 20:54:00 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-lagarde-named-world-economic-forum-chief.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Judge Clears Two-Year Closure of Kennedy Center in Win for Trump</title>
-      <link>https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</guid>
-      <description>A federal judge in Washington has cleared the way for the Kennedy Center to close its main building for two years of renovations, handing President Donald Trump a partial victory in the year-long court battle over the future of the arts centre.</description>
-      <pubDate>Fri, 04 Dec 2026 20:25:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-kennedy-center-judge-allows-two-year-closure.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine’s Allies Vow Tougher Clampdown on Russia’s Shadow Fleet of Oil Tankers</title>
-      <link>https://wireminute.com/s/ukraine-allies-tougher-clampdown-russia-shadow-fleet.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-allies-tougher-clampdown-russia-shadow-fleet.html</guid>
-      <description>Ukraine’s Western allies have agreed to step up interceptions of the ageing tankers Russia uses to move its oil around the world, after a meeting of about 40 countries in Paris on Friday aimed at cutting off the money funding Moscow’s war.</description>
-      <pubDate>Fri, 04 Dec 2026 20:05:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-allies-tougher-clampdown-russia-shadow-fleet.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
