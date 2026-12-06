@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:01:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:54:56 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran&apos;s Top Diplomat Says Nuclear Doctrine Is Now Being Debated at Home After Strikes on Its Facilities</title>
+      <link>https://wireminute.com/s/araghchi-iran-nuclear-doctrine-debate-doha-forum.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/araghchi-iran-nuclear-doctrine-debate-doha-forum.html</guid>
+      <description>Iran&apos;s foreign minister has said his country is now debating whether to change its nuclear doctrine after attacks on its nuclear facilities, while insisting no change has been made and Iran remains a member of the non-proliferation treaty.</description>
+      <pubDate>Sun, 06 Dec 2026 10:54:56 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-araghchi-iran-nuclear-doctrine-debate-doha-forum.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Five Killed and 40 Wounded as Russia Pounds Zaporizhzhia Region With 724 Strikes in a Day</title>
       <link>https://wireminute.com/s/russian-strikes-zaporizhzhia-five-killed-40-injured.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 21:47:04 GMT</pubDate>
       <category>Health</category>
       <enclosure url="https://wireminute.com/images/thumb-second-child-dies-measles-new-york-us-death-toll-16.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sindarov Keeps Two-Point Lead Over Gukesh After Game 9 Draw in Chess Final</title>
-      <link>https://wireminute.com/s/sindarov-keeps-two-point-lead-gukesh-game-9-draw.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sindarov-keeps-two-point-lead-gukesh-game-9-draw.html</guid>
-      <description>Challenger Javokhir Sindarov held defending champion Gukesh Dommaraju to a draw in Game 9 of the World Chess Championship in Geneva on Friday, keeping his two-point lead with five games left in the 14-game match.</description>
-      <pubDate>Fri, 04 Dec 2026 21:25:21 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-sindarov-keeps-two-point-lead-gukesh-game-9-draw.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
