@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:43:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:24:28 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rebels Close In on Strategic Congo Town of Uvira as Families Flee and World Powers Demand a Halt</title>
+      <link>https://wireminute.com/s/drc-rebels-near-uvira-families-flee.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/drc-rebels-near-uvira-families-flee.html</guid>
+      <description>Rebel fighters are closing in on the strategic eastern Congolese town of Uvira, driving families from their homes and across the border into Burundi, as the United States, France and their allies demand an immediate halt to the advance.</description>
+      <pubDate>Sun, 06 Dec 2026 13:24:28 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-drc-rebels-near-uvira-families-flee.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Search for Missing Flight MH370 Resumes After More Than 12 Years, Families Say</title>
       <link>https://wireminute.com/s/mh370-search-resumes-indian-ocean.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 23:35:44 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-migrant-boat-sinks-tunisia-23-dead.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Three Arrested in Colombia Over Bomb Attacks on Major Media Outlets</title>
-      <link>https://wireminute.com/s/colombia-arrests-three-linked-to-media-bombings.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/colombia-arrests-three-linked-to-media-bombings.html</guid>
-      <description>Colombian police have arrested three people accused of bombing the offices of two of the country&apos;s biggest media networks, saying the suspects belonged to a rebel splinter group and that six further attacks were stopped before they could happen.</description>
-      <pubDate>Fri, 04 Dec 2026 23:01:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-colombia-arrests-three-linked-to-media-bombings.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
