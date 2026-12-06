@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:37:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:45:17 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Floods Sweep Cars Through Streets in Portugal&apos;s Azores, at Least Five Injured</title>
+      <link>https://wireminute.com/s/azores-floods-sweep-cars-sao-miguel.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/azores-floods-sweep-cars-sao-miguel.html</guid>
+      <description>Heavy rain lashed São Miguel in Portugal&apos;s Azores on Saturday, flooding homes, sweeping cars through the streets of Lagoa and leaving at least five people injured.</description>
+      <pubDate>Sun, 06 Dec 2026 00:45:17 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-azores-floods-sweep-cars-sao-miguel.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Death Toll in Plateau State Attacks Rises to 62 as Political Activities Are Suspended</title>
       <link>https://wireminute.com/s/plateau-state-attacks-30-killed-1000-homes-burned.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 15:43:00 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-china-warns-technological-iron-curtain-export-controls.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Thousands March in Myanmar Against UN Court&apos;s Genocide Ruling</title>
-      <link>https://wireminute.com/s/thousands-protest-myanmar-icj-genocide-ruling.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/thousands-protest-myanmar-icj-genocide-ruling.html</guid>
-      <description>Thousands of nationalist protesters marched through Myanmar&apos;s two largest cities on Friday, rallying against a ruling by the United Nations&apos; top court that the state committed genocide against its Rohingya Muslim minority.</description>
-      <pubDate>Fri, 04 Dec 2026 15:42:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-thousands-protest-myanmar-icj-genocide-ruling.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
