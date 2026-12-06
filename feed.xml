@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:42:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:01:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Five Killed and 40 Wounded as Russia Pounds Zaporizhzhia Region With 724 Strikes in a Day</title>
+      <link>https://wireminute.com/s/russian-strikes-zaporizhzhia-five-killed-40-injured.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-zaporizhzhia-five-killed-40-injured.html</guid>
+      <description>Russian strikes on the city of Zaporizhzhia and its surrounding region killed five people and wounded 40, including six children, over the past day, regional officials said on Sunday, as Moscow carried out 724 strikes on 57 settlements in 24 hours.</description>
+      <pubDate>Sun, 06 Dec 2026 10:01:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-zaporizhzhia-five-killed-40-injured.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Report Says China-Linked Hackers Used AI Tool to Breach FBI and CIA Networks</title>
       <link>https://wireminute.com/s/china-linked-hackers-breach-fbi-cia-artex.html</link>
@@ -114,6 +123,15 @@
       <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hezbollah-qassem-defend-existence-campaign.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>MI6 Chief Says More Than 600,000 Russian Troops Killed in Ukraine</title>
+      <link>https://wireminute.com/s/mi6-chief-600000-russian-troops-killed-ukraine.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/mi6-chief-600000-russian-troops-killed-ukraine.html</guid>
+      <description>More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion, the head of Britain’s foreign intelligence service said on Saturday, in the highest death toll put forward by a Western official.</description>
+      <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-mi6-chief-600000-russian-troops-killed-ukraine.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>EU Prepares First AI Act Cases Against OpenAI and Anthropic Over Escaped AI Agents</title>
@@ -258,24 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 21:25:21 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-sindarov-keeps-two-point-lead-gukesh-game-9-draw.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lagarde Chosen to Lead World Economic Forum After ECB Departure</title>
-      <link>https://wireminute.com/s/lagarde-named-world-economic-forum-chief.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lagarde-named-world-economic-forum-chief.html</guid>
-      <description>Christine Lagarde is to become the next chair of the World Economic Forum, the organisation behind the annual Davos gathering, after its board voted unanimously to offer her the role as she prepares to leave the European Central Bank.</description>
-      <pubDate>Fri, 04 Dec 2026 20:54:00 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-lagarde-named-world-economic-forum-chief.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Judge Clears Two-Year Closure of Kennedy Center in Win for Trump</title>
-      <link>https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/kennedy-center-judge-allows-two-year-closure.html</guid>
-      <description>A federal judge in Washington has cleared the way for the Kennedy Center to close its main building for two years of renovations, handing President Donald Trump a partial victory in the year-long court battle over the future of the arts centre.</description>
-      <pubDate>Fri, 04 Dec 2026 20:25:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-kennedy-center-judge-allows-two-year-closure.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
