@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:54:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:24:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Schumer Says He Will Retire in 2028, Ending Nearly 50 Years in Congress</title>
+      <link>https://wireminute.com/s/chuck-schumer-retire-2028-senate-career-ends.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/chuck-schumer-retire-2028-senate-career-ends.html</guid>
+      <description>Senate Democratic leader Chuck Schumer has said he will not seek re-election in 2028, bringing an end to a political career that began when he was first elected to Congress in 1980.</description>
+      <pubDate>Sun, 06 Dec 2026 11:24:00 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-chuck-schumer-retire-2028-senate-career-ends.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran&apos;s Top Diplomat Says Nuclear Doctrine Is Now Being Debated at Home After Strikes on Its Facilities</title>
       <link>https://wireminute.com/s/araghchi-iran-nuclear-doctrine-debate-doha-forum.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 22:17:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-lewis-hamilton-urges-gaza-flood-relief-rescue-mission.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Second Child Dies of Measles in New York as US Death Toll Reaches 16</title>
-      <link>https://wireminute.com/s/second-child-dies-measles-new-york-us-death-toll-16.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/second-child-dies-measles-new-york-us-death-toll-16.html</guid>
-      <description>A second child in New York has died after contracting measles, health officials said on Friday, as the worst outbreak of the disease in the United States in decades pushed the nationwide death toll to 16.</description>
-      <pubDate>Fri, 04 Dec 2026 21:47:04 GMT</pubDate>
-      <category>Health</category>
-      <enclosure url="https://wireminute.com/images/thumb-second-child-dies-measles-new-york-us-death-toll-16.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
