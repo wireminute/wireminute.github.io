@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:43:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Search for Missing Flight MH370 Resumes After More Than 12 Years, Families Say</title>
+      <link>https://wireminute.com/s/mh370-search-resumes-indian-ocean.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/mh370-search-resumes-indian-ocean.html</guid>
+      <description>Families of the victims say the hunt for the wreckage of Malaysia Airlines flight MH370 is starting again on Sunday, more than 12 years after the plane vanished with 239 people on board.</description>
+      <pubDate>Sun, 06 Dec 2026 11:43:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-mh370-search-resumes-indian-ocean.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Schumer Says He Will Retire in 2028, Ending Nearly 50 Years in Congress</title>
       <link>https://wireminute.com/s/chuck-schumer-retire-2028-senate-career-ends.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 23:01:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-colombia-arrests-three-linked-to-media-bombings.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lewis Hamilton Urges World to Act as Gaza Floods Swamp Tents</title>
-      <link>https://wireminute.com/s/lewis-hamilton-urges-gaza-flood-relief-rescue-mission.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lewis-hamilton-urges-gaza-flood-relief-rescue-mission.html</guid>
-      <description>Seven-time Formula One world champion Lewis Hamilton has called for a huge humanitarian rescue mission in Gaza, urging world leaders to move beyond talk and act as winter storms flood the tents sheltering displaced families across the territory.</description>
-      <pubDate>Fri, 04 Dec 2026 22:17:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-lewis-hamilton-urges-gaza-flood-relief-rescue-mission.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
