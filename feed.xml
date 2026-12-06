@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:09:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:32:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eisenkot Says He Has Formed a Government in Israel, Paving the Way for Netanyahu to Leave Office</title>
+      <link>https://wireminute.com/s/eisenkot-forms-government-israel.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/eisenkot-forms-government-israel.html</guid>
+      <description>Gadi Eisenkot has told Israel&apos;s president he succeeded in forming a new government, a minority coalition that would bring Benjamin Netanyahu&apos;s long run as prime minister to an end, with parliament due to vote on it within a week.</description>
+      <pubDate>Sun, 06 Dec 2026 20:32:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-eisenkot-forms-government-israel.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Fighting Erupts Again Over Control of Baidoa in Southern Somalia</title>
       <link>https://wireminute.com/s/fighting-flares-baidoa-somalia.html</link>
@@ -15,6 +24,15 @@
       <pubDate>Sun, 06 Dec 2026 15:09:25 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-fighting-flares-baidoa-somalia.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Iran Says Another Tanker Hit a Mine in Strait of Hormuz, the Sixth Ship Reported Ablaze Since Saturday</title>
+      <link>https://wireminute.com/s/five-tankers-fire-hormuz.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/five-tankers-fire-hormuz.html</guid>
+      <description>Iran said on Sunday that another oil tanker struck a naval mine and caught fire east of the Strait of Hormuz, the sixth vessel it has reported ablaze since Saturday, as attacks on shipping through the world&apos;s most important oil waterway continue.</description>
+      <pubDate>Sun, 06 Dec 2026 14:25:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-five-tankers-fire-hormuz.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Rebels Close In on Strategic Congo Town of Uvira as Families Flee and World Powers Demand a Halt</title>
@@ -251,31 +269,13 @@
       <enclosure url="https://wireminute.com/images/thumb-reko-diq-hostages-barrick-mine.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>US Investigating F-16 Loss Near Hormuz as Possible Friendly Fire</title>
+      <title>US Says Another American Aircraft Brought Down F-16 Near Hormuz</title>
       <link>https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</guid>
-      <description>The United States military is now investigating the loss of an F-16 fighter jet near the Strait of Hormuz as a possible friendly-fire incident, after early signs pointed away from Iranian fire, American officials said on Saturday.</description>
+      <description>The United States military said on Sunday that a preliminary assessment indicates an F-16 fighter jet went down near the Strait of Hormuz after incorrect targeting by another American aircraft, forcing the pilot to eject on Friday.</description>
       <pubDate>Sat, 05 Dec 2026 02:46:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-f-16-crashes-strait-hormuz-pilot-rescued.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nvidia Delays Quarterly Filing After Probe Finds &apos;Material Weaknesses&apos; in Financial Controls</title>
-      <link>https://wireminute.com/s/nvidia-delays-10q-filing-huang-probe.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nvidia-delays-10q-filing-huang-probe.html</guid>
-      <description>Nvidia said on Friday it cannot file its quarterly financial report on time, after an investigation into chief executive Jensen Huang found serious weaknesses in the company&apos;s financial controls.</description>
-      <pubDate>Sat, 05 Dec 2026 00:06:06 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-nvidia-delays-10q-filing-huang-probe.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Putin to Skip Trump-Hosted G20 Summit in Florida as Lavrov Leads Russian Delegation</title>
-      <link>https://wireminute.com/s/putin-skips-trump-g20-summit-florida.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/putin-skips-trump-g20-summit-florida.html</guid>
-      <description>Vladimir Putin will not travel to Florida for this month&apos;s G20 summit, with the Kremlin confirming that Foreign Minister Sergey Lavrov will lead Russia&apos;s delegation at the gathering hosted by Donald Trump.</description>
-      <pubDate>Fri, 04 Dec 2026 23:36:29 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-putin-skips-trump-g20-summit-florida.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
