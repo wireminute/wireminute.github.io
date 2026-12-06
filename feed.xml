@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:21:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:47:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zelenskyy Arrives in Britain for Talks With Burnham and Crimea Summit</title>
+      <link>https://wireminute.com/s/zelenskyy-arrives-britain-burnham-crimea-summit.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/zelenskyy-arrives-britain-burnham-crimea-summit.html</guid>
+      <description>Ukrainian President Volodymyr Zelenskyy arrived in Britain on Sunday for talks with Prime Minister Andy Burnham and a meeting of the Crimea Platform, as Kyiv seeks to keep international support behind it in the war with Russia.</description>
+      <pubDate>Sun, 06 Dec 2026 23:47:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-zelenskyy-arrives-britain-burnham-crimea-summit.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Meta Says It Has Removed 1.5 Million Teen Accounts Under Australia&apos;s Under-16 Social Media Ban</title>
       <link>https://wireminute.com/s/meta-australia-teen-ban.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 05 Dec 2026 04:16:32 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-king-charles-tech-giants-ai-principles.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Calls Iran War&apos;s Political Toll a &apos;Small Price to Pay&apos; and Hints at New Strikes</title>
-      <link>https://wireminute.com/s/trump-iran-war-small-price-pay-hints-strikes.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-iran-war-small-price-pay-hints-strikes.html</guid>
-      <description>President Donald Trump has said the Republican Party&apos;s losses in the midterm elections were a small price to pay for taking on Iran, and signalled the United States could restart large-scale strikes against Iran at any time.</description>
-      <pubDate>Sat, 05 Dec 2026 03:45:30 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-iran-war-small-price-pay.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
