@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:32:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:39:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Brazil&apos;s Supreme Court Backs Law That Could Cut Bolsonaro&apos;s 27-Year Coup Sentence</title>
+      <link>https://wireminute.com/s/brazil-supreme-court-backs-law-cut-bolsonaro-sentence.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/brazil-supreme-court-backs-law-cut-bolsonaro-sentence.html</guid>
+      <description>A majority of Brazil&apos;s Supreme Court has voted to uphold a law that could substantially cut former President Jair Bolsonaro&apos;s 27-year prison sentence for plotting a coup, with the decisive vote cast on Sunday.</description>
+      <pubDate>Sun, 06 Dec 2026 21:39:06 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-brazil-supreme-court-backs-law-cut-bolsonaro-sentence.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Eisenkot Says He Has Formed a Government in Israel, Paving the Way for Netanyahu to Leave Office</title>
       <link>https://wireminute.com/s/eisenkot-forms-government-israel.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 05 Dec 2026 03:45:10 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-reko-diq-hostages-barrick-mine.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Says Another American Aircraft Brought Down F-16 Near Hormuz</title>
-      <link>https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-f-16-crashes-strait-hormuz-pilot-rescued.html</guid>
-      <description>The United States military said on Sunday that a preliminary assessment indicates an F-16 fighter jet went down near the Strait of Hormuz after incorrect targeting by another American aircraft, forcing the pilot to eject on Friday.</description>
-      <pubDate>Sat, 05 Dec 2026 02:46:27 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-f-16-crashes-strait-hormuz-pilot-rescued.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
