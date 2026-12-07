@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:17:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:08:08 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wall Street Switches On 23-Hour Trading as US Shares Open Almost Around the Clock</title>
+      <link>https://wireminute.com/s/us-stocks-begin-23-hour-trading.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-stocks-begin-23-hour-trading.html</guid>
+      <description>Trading in American shares now runs for 23 hours a day, five days a week, after the New York Stock Exchange, Nasdaq and three other exchanges switched on near round-the-clock sessions on Monday.</description>
+      <pubDate>Mon, 07 Dec 2026 08:08:08 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-stocks-begin-23-hour-trading.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Billionaire Skype Co-Founder Says AI Could Wipe Out Humanity Within Years Without a Training Pause</title>
       <link>https://wireminute.com/s/tallinn-warns-ai-extinction-risk.html</link>
@@ -33,6 +42,15 @@
       <pubDate>Mon, 07 Dec 2026 05:40:32 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-thomas-begay-code-talker-dies.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Iran Claims It Seized US Drone Intact Over Strait of Hormuz</title>
+      <link>https://wireminute.com/s/iran-claims-us-drone-captured-hormuz.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-claims-us-drone-captured-hormuz.html</guid>
+      <description>Iran&apos;s Revolutionary Guards say they took control of an American reconnaissance drone over the Strait of Hormuz and brought it down intact, and the army says it destroyed another one nearby, in the latest confrontation between the two sides in the waterway.</description>
+      <pubDate>Mon, 07 Dec 2026 05:27:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-claims-us-drone-captured-hormuz.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Altman Says US Government Will Set the Rules for AI Cryptography Research</title>
@@ -258,24 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 01:49:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ryan-cornelius-freed-dubai.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Drone Strikes Riyadh&apos;s Landmark Faisaliah Tower, Group Claims Responsibility</title>
-      <link>https://wireminute.com/s/saudi-coalition-decisive-response-houthis.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-coalition-decisive-response-houthis.html</guid>
-      <description>A drone struck Riyadh&apos;s landmark Faisaliah Tower on Sunday, hours after Yemen&apos;s Houthi rebels threatened to hit the skyscraper, with the group claiming responsibility and Saudi officials reporting no injuries and only limited damage.</description>
-      <pubDate>Sun, 06 Dec 2026 01:06:38 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-coalition-decisive-response-houthis.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Floods in Portugal&apos;s Azores Leave 13 Injured and 23 Homeless as Damage Passes €2 Million</title>
-      <link>https://wireminute.com/s/azores-floods-sweep-cars-sao-miguel.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/azores-floods-sweep-cars-sao-miguel.html</guid>
-      <description>Torrential rain on São Miguel in Portugal&apos;s Azores has left 13 people lightly injured and 23 homeless after floodwaters swept cars through the streets of Lagoa, with damage to regional infrastructure already past €2 million.</description>
-      <pubDate>Sun, 06 Dec 2026 00:45:17 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-azores-floods-sweep-cars-sao-miguel.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
