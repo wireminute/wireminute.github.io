@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:52:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:19:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rights Group Says UAE Trained and Directed Colombian Fighters for Sudan&apos;s RSF</title>
+      <link>https://wireminute.com/s/hrw-uae-trained-colombian-fighters-sudan-rsf.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/hrw-uae-trained-colombian-fighters-sudan-rsf.html</guid>
+      <description>The United Arab Emirates trained Colombian military contractors to fight alongside Sudan&apos;s paramilitary Rapid Support Forces and gave them instructions, according to a new report by Human Rights Watch, which says Abu Dhabi&apos;s role in the war runs far deeper than previously understood.</description>
+      <pubDate>Mon, 07 Dec 2026 09:19:40 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-hrw-uae-trained-colombian-fighters-sudan-rsf.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>FBI Investigating Alice Huang Over Possible Foreign Agent Law Breach, Reports Say</title>
       <link>https://wireminute.com/s/fbi-investigating-alice-huang-foreign-agent-law.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 06:33:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-machado-nobel-presser-2025.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ratcliffe Says US Blockade Will Leave Iran With No Oil Income by Year End</title>
-      <link>https://wireminute.com/s/cia-director-iran-no-oil-revenue-year-end.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cia-director-iran-no-oil-revenue-year-end.html</guid>
-      <description>CIA Director John Ratcliffe has said Iran will have no income from oil by the end of December, the first time in 47 years, as a United States naval blockade shuts down the country&apos;s crude exports.</description>
-      <pubDate>Sun, 06 Dec 2026 03:51:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-cia-director-iran-no-oil-revenue-year-end.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
