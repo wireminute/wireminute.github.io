@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:40:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:48:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Warns Civilian Planes Near Hormuz Could Be Misidentified as Military Jets</title>
+      <link>https://wireminute.com/s/iran-warns-civilian-planes-hormuz-paveh-missile.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-warns-civilian-planes-hormuz-paveh-missile.html</guid>
+      <description>Iran has warned civilian aircraft flying near the Strait of Hormuz that they could be misidentified as military planes, as its Revolutionary Guards unveiled an upgraded cruise missile it says can coordinate swarm attacks.</description>
+      <pubDate>Mon, 07 Dec 2026 06:48:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-warns-civilian-planes-hormuz-paveh-missile.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Thomas Begay, One of the Last Navajo Code Talkers, Dies at 101</title>
       <link>https://wireminute.com/s/thomas-begay-navajo-code-talker-dies-101.html</link>
@@ -87,6 +96,15 @@
       <pubDate>Mon, 07 Dec 2026 00:23:03 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-disables-fogas-tanker-gulf-oman-v2.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Zelenskyy Warns Britain That Russia Hates the UK and Will Target Its Financial Markets</title>
+      <link>https://wireminute.com/s/zelenskyy-arrives-britain-burnham-crimea-summit.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/zelenskyy-arrives-britain-burnham-crimea-summit.html</guid>
+      <description>Ukrainian President Volodymyr Zelenskyy has warned Britain that Russia hates the United Kingdom and is preparing hybrid attacks aimed at destroying its financial markets, in an interview given during his visit to London for talks with Prime Minister Andy Burnham and the Crimea Platform summit.</description>
+      <pubDate>Sun, 06 Dec 2026 23:47:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-zelenskyy-arrives-britain-burnham-crimea-summit.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Meta Says It Has Removed 1.5 Million Teen Accounts Under Australia&apos;s Under-16 Social Media Ban</title>
@@ -258,24 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 00:45:17 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-azores-floods-sweep-cars-sao-miguel.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tinubu Orders Military Offensive After Plateau Attacks Kill 98</title>
-      <link>https://wireminute.com/s/plateau-state-attacks-30-killed-1000-homes-burned.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/plateau-state-attacks-30-killed-1000-homes-burned.html</guid>
-      <description>President Bola Tinubu has ordered an immediate military offensive in Nigeria&apos;s Plateau State after coordinated attacks on villages in Barkin Ladi killed 98 people, directing security chiefs to deploy more troops and arrest those responsible.</description>
-      <pubDate>Sat, 05 Dec 2026 20:37:12 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-plateau-state-attacks-30-killed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UN Chief Floats Hormuz for Nuclear Rights Deal to End US-Iran Conflict</title>
-      <link>https://wireminute.com/s/guterres-hormuz-nuclear-rights-proposal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/guterres-hormuz-nuclear-rights-proposal.html</guid>
-      <description>Diplomacy to end the conflict between the United States and Iran gathered pace as the foreign ministers of six countries met in Doha and called for urgent talks, while Iran&apos;s foreign minister warned the military standoff could spiral out of control at any moment.</description>
-      <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-guterres-hormuz-nuclear-rights-proposal.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
