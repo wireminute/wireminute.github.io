@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:11:33 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>274 Million Email Addresses Surface From DoorDash Hack, Breach Tracker Says</title>
+      <link>https://wireminute.com/s/doordash-breach-274-million-emails.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/doordash-breach-274-million-emails.html</guid>
+      <description>A stolen file containing 273.9 million email addresses linked to the DoorDash hack has surfaced online, in a breach far larger than the company has so far described.</description>
+      <pubDate>Mon, 07 Dec 2026 19:11:33 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-doordash-breach-274-million-emails.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tesla and SpaceX End Merger Talks After Failing to Agree on Price</title>
       <link>https://wireminute.com/s/tesla-spacex-end-merger-talks-valuation.html</link>
@@ -206,6 +215,15 @@
       <enclosure url="https://wireminute.com/images/thumb-fighting-flares-baidoa-somalia.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Iran Says Four More Tankers Struck Mines and Caught Fire in Strait of Hormuz</title>
+      <link>https://wireminute.com/s/five-tankers-fire-hormuz.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/five-tankers-fire-hormuz.html</guid>
+      <description>Iran’s Revolutionary Guards said on Monday that four more oil tankers were left ablaze after striking naval mines in the Strait of Hormuz, the latest claims in a wave of attacks on commercial shipping around the strategic waterway. The claims have not been independently verified and no vessels were named.</description>
+      <pubDate>Sun, 06 Dec 2026 14:25:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-five-tankers-fire-hormuz.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Rebels Close In on Strategic Congo Town of Uvira as Families Flee and World Powers Demand a Halt</title>
       <link>https://wireminute.com/s/drc-rebels-near-uvira-families-flee.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/drc-rebels-near-uvira-families-flee.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 07:42:07 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-china-linked-hackers-breach-fbi-cia-artex.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Israel Says It Killed Hamas Military Chief Nafez Sabih in Gaza City Strike</title>
-      <link>https://wireminute.com/s/israel-kills-hamas-commander-nafez-sabih-gaza.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israel-kills-hamas-commander-nafez-sabih-gaza.html</guid>
-      <description>Israel says its forces killed Nafez Sabih, the head of Hamas&apos;s military wing, in an overnight strike on a residential building in Gaza City, in a joint announcement by the prime minister and the defence minister on Sunday.</description>
-      <pubDate>Sun, 06 Dec 2026 07:12:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israel-kills-hamas-commander-nafez-sabih-gaza.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>CIA Chief Says Putin Will Not Consider Ukraine Peace Deal Until Spring</title>
-      <link>https://wireminute.com/s/putin-unlikely-ukraine-peace-deal-until-spring-cia-chief.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/putin-unlikely-ukraine-peace-deal-until-spring-cia-chief.html</guid>
-      <description>Russian President Vladimir Putin is unlikely to consider a diplomatic end to the war in Ukraine until at least next spring, the director of the CIA has said, arguing that Moscow plans to fight through the winter while Ukraine holds its ground.</description>
-      <pubDate>Sun, 06 Dec 2026 07:10:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-putin-unlikely-ukraine-peace-deal-until-spring-cia-chief.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
