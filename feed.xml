@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:40:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:04:08 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Altman Says US Government Will Set the Rules for AI Cryptography Research</title>
+      <link>https://wireminute.com/s/altman-us-government-oversee-ai-cryptography-research.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/altman-us-government-oversee-ai-cryptography-research.html</guid>
+      <description>OpenAI chief executive Sam Altman has said the United States government will take charge of deciding how leading artificial intelligence companies research cryptography, calling the issue too important for national security to be left to the industry alone.</description>
+      <pubDate>Mon, 07 Dec 2026 05:04:08 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-altman-us-government-oversee-ai-cryptography-research.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Strikes US Bases in Qatar, Oman, Jordan, Kuwait and Bahrain</title>
       <link>https://wireminute.com/s/iran-strikes-us-bases-gulf.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ice-agent-shoots-man-san-antonio.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hezbollah Chief Launches Campaign to Defend Group’s Existence</title>
-      <link>https://wireminute.com/s/hezbollah-qassem-defend-existence-campaign.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hezbollah-qassem-defend-existence-campaign.html</guid>
-      <description>Hezbollah’s leader has announced a political campaign to defend the movement’s existence, as supporters protest for a fifth day against the Lebanese government’s decision to send an explosives case against the group to a security court.</description>
-      <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-hezbollah-qassem-defend-existence-campaign.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
