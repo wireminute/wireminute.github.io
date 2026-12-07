@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:04:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:27:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Claims It Seized US Drone Intact Over Strait of Hormuz</title>
+      <link>https://wireminute.com/s/iran-claims-us-drone-captured-hormuz.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-claims-us-drone-captured-hormuz.html</guid>
+      <description>Iran&apos;s Revolutionary Guards say they took control of an American reconnaissance drone over the Strait of Hormuz and brought it down intact, the second such claim in a single day, in the latest confrontation between the two sides in the waterway.</description>
+      <pubDate>Mon, 07 Dec 2026 05:27:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-claims-us-drone-captured-hormuz.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Altman Says US Government Will Set the Rules for AI Cryptography Research</title>
       <link>https://wireminute.com/s/altman-us-government-oversee-ai-cryptography-research.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-guterres-hormuz-nuclear-rights-proposal.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>ICE Agent Shoots Man in San Antonio in Latest Crackdown Shooting</title>
-      <link>https://wireminute.com/s/ice-agent-shoots-man-san-antonio.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ice-agent-shoots-man-san-antonio.html</guid>
-      <description>An immigration agent shot and wounded a man in San Antonio, Texas, on Friday, the latest in a series of shootings as officers carry out a nationwide deportation drive.</description>
-      <pubDate>Sat, 05 Dec 2026 19:27:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ice-agent-shoots-man-san-antonio.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
