@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:08:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:27:28 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Barrow Wins Third Term in Gambia After Tight Race Against Six Challengers</title>
+      <link>https://wireminute.com/s/gambia-barrow-wins-third-term-president.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gambia-barrow-wins-third-term-president.html</guid>
+      <description>Adama Barrow has won a third term as The Gambia&apos;s president, the election commission announced on Sunday, seeing off six challengers in a vote dominated by rising prices, unemployment and the sea crossings that have carried thousands of young Gambians toward Europe.</description>
+      <pubDate>Mon, 07 Dec 2026 01:27:28 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gambia-barrow-wins-third-term-president.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Strikes Another Suspected Drug Boat in Caribbean, Killing Two</title>
       <link>https://wireminute.com/s/us-boat-strike-caribbean-two-killed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 05 Dec 2026 08:36:54 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-names-mike-waltz-white-house-press-secretary.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Drone Hits Crowd by Christmas Tree in Zaporizhzhia as Strikes Kill Across Ukraine</title>
-      <link>https://wireminute.com/s/russian-ballistic-missiles-hit-kyiv-two-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-ballistic-missiles-hit-kyiv-two-killed.html</guid>
-      <description>A Russian drone struck people gathered around a Christmas tree in the Ukrainian city of Zaporizhzhia on Saturday, wounding five people including two small children, as a new wave of attacks killed people across the country.</description>
-      <pubDate>Sat, 05 Dec 2026 05:49:34 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-ballistic-missiles-hit-kyiv-two-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
