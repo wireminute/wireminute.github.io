@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:08:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:10:02 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Woman Serving 30 Years for Murder Escapes Belgian Prison Dressed as Her 15-Year-Old Daughter</title>
+      <link>https://wireminute.com/s/jessica-lancini-prison-escape-daughter-swap.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/jessica-lancini-prison-escape-daughter-swap.html</guid>
+      <description>A convicted murderer serving 30 years in a Belgian prison escaped on Sunday by swapping clothes with her 15-year-old daughter during a family visit and walking out of the main exit dressed as the teenager, while her daughter was left behind in her cell.</description>
+      <pubDate>Mon, 07 Dec 2026 22:10:02 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-jessica-lancini-prison-escape-daughter-swap.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Threatens to Pull US Troops From Europe and Asia and Cut Ukraine Aid if Government Shuts Down</title>
       <link>https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 11:24:00 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-chuck-schumer-retire-2028-senate-career-ends.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran&apos;s Top Diplomat Says Nuclear Doctrine Is Now Being Debated at Home After Strikes on Its Facilities</title>
-      <link>https://wireminute.com/s/araghchi-iran-nuclear-doctrine-debate-doha-forum.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/araghchi-iran-nuclear-doctrine-debate-doha-forum.html</guid>
-      <description>Iran&apos;s foreign minister has said his country is now debating whether to change its nuclear doctrine after attacks on its nuclear facilities, while insisting no change has been made and Iran remains a member of the non-proliferation treaty.</description>
-      <pubDate>Sun, 06 Dec 2026 10:54:56 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-araghchi-iran-nuclear-doctrine-debate-doha-forum.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
