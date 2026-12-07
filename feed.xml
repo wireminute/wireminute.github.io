@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:55:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:08:48 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Threatens to Pull US Troops From Europe and Asia and Cut Ukraine Aid if Government Shuts Down</title>
+      <link>https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</guid>
+      <description>President Donald Trump has warned he will pull American troops out of Europe, Asia and Africa and halt foreign aid, including to Ukraine, if Congress fails to fund the government by Friday.</description>
+      <pubDate>Mon, 07 Dec 2026 21:08:48 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-threatens-troop-withdrawal-shutdown.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>RAF Shot Down Houthi Drone Aimed at HMS Prince of Wales Last Year, Documentary Reveals</title>
       <link>https://wireminute.com/s/raf-typhoon-downs-houthi-drone-hms-prince-of-wales.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 10:54:56 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-araghchi-iran-nuclear-doctrine-debate-doha-forum.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Five Killed and 40 Wounded as Russia Pounds Zaporizhzhia Region With 724 Strikes in a Day</title>
-      <link>https://wireminute.com/s/russian-strikes-zaporizhzhia-five-killed-40-injured.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-zaporizhzhia-five-killed-40-injured.html</guid>
-      <description>Russian strikes on the city of Zaporizhzhia and its surrounding region killed five people and wounded 40, including six children, over the past day, regional officials said on Sunday, as Moscow carried out 724 strikes on 57 settlements in 24 hours.</description>
-      <pubDate>Sun, 06 Dec 2026 10:01:35 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-zaporizhzhia-five-killed-40-injured.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
