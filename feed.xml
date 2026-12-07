@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:08:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:52:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FBI Investigating Alice Huang Over Possible Foreign Agent Law Breach, Reports Say</title>
+      <link>https://wireminute.com/s/fbi-investigating-alice-huang-foreign-agent-law.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fbi-investigating-alice-huang-foreign-agent-law.html</guid>
+      <description>The FBI is investigating whether Alice Huang, the Chinese businesswoman at the centre of the affair that briefly cost Nvidia chief executive Jensen Huang his job, failed to comply with the American law requiring agents of foreign governments to register, according to a report citing people familiar with the matter.</description>
+      <pubDate>Mon, 07 Dec 2026 08:52:35 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-fbi-investigating-alice-huang-foreign-agent-law.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Wall Street Switches On 23-Hour Trading as US Shares Open Almost Around the Clock</title>
       <link>https://wireminute.com/s/us-stocks-begin-23-hour-trading.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 03:51:48 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-cia-director-iran-no-oil-revenue-year-end.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>British Businessman Freed After 18 Years in Dubai Jail and Flies Home for Christmas</title>
-      <link>https://wireminute.com/s/ryan-cornelius-freed-dubai.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ryan-cornelius-freed-dubai.html</guid>
-      <description>A British businessman detained in Dubai for 18 years has been freed and flown home to Britain, where he was reunited with his family at Heathrow airport on Saturday evening.</description>
-      <pubDate>Sun, 06 Dec 2026 01:49:01 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ryan-cornelius-freed-dubai.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
