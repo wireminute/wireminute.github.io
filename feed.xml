@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:11:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:55:05 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>RAF Shot Down Houthi Drone Aimed at HMS Prince of Wales Last Year, Documentary Reveals</title>
+      <link>https://wireminute.com/s/raf-typhoon-downs-houthi-drone-hms-prince-of-wales.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/raf-typhoon-downs-houthi-drone-hms-prince-of-wales.html</guid>
+      <description>An RAF Typhoon shot down a Houthi drone heading for Britain’s biggest warship as it sailed through the Red Sea last year, an incident kept secret for more than a year until it was revealed in a Channel 4 documentary on Monday.</description>
+      <pubDate>Mon, 07 Dec 2026 19:55:05 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-raf-typhoon-downs-houthi-drone-hms-prince-of-wales.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>274 Million Email Addresses Surface From DoorDash Hack, Breach Tracker Says</title>
       <link>https://wireminute.com/s/doordash-breach-274-million-emails.html</link>
@@ -206,6 +215,15 @@
       <enclosure url="https://wireminute.com/images/thumb-eisenkot-forms-government-israel.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Fighting Enters Second Day in Baidoa as Laftagareen Forces Take Most of the City</title>
+      <link>https://wireminute.com/s/fighting-flares-baidoa-somalia.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fighting-flares-baidoa-somalia.html</guid>
+      <description>Fighting in Baidoa entered a second day on Monday, with forces loyal to former South West president Laftagareen in control of most of the southern Somali city and the death toll disputed, residents said.</description>
+      <pubDate>Sun, 06 Dec 2026 15:09:25 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-fighting-flares-baidoa-somalia.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Iran Says Four More Tankers Struck Mines and Caught Fire in Strait of Hormuz</title>
       <link>https://wireminute.com/s/five-tankers-fire-hormuz.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/five-tankers-fire-hormuz.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 10:01:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russian-strikes-zaporizhzhia-five-killed-40-injured.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Report Says China-Linked Hackers Used AI Tool to Breach FBI and CIA Networks</title>
-      <link>https://wireminute.com/s/china-linked-hackers-breach-fbi-cia-artex.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/china-linked-hackers-breach-fbi-cia-artex.html</guid>
-      <description>The FBI and the US cybersecurity agency have named five artificial intelligence hacking tools, including Artex, warning that hackers are using them to break into government and critical infrastructure networks, as officials grow more confident that China-linked hackers used Artex to breach systems at the CIA, the FBI and the Agriculture Department.</description>
-      <pubDate>Sun, 06 Dec 2026 07:42:07 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-china-linked-hackers-breach-fbi-cia-artex.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Israel Says It Killed Hamas Military Chief Nafez Sabih in Gaza City Strike</title>
-      <link>https://wireminute.com/s/israel-kills-hamas-commander-nafez-sabih-gaza.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israel-kills-hamas-commander-nafez-sabih-gaza.html</guid>
-      <description>Israel says its forces killed Nafez Sabih, the head of Hamas&apos;s military wing, in an overnight strike on a residential building in Gaza City, in a joint announcement by the prime minister and the defence minister on Sunday.</description>
-      <pubDate>Sun, 06 Dec 2026 07:12:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israel-kills-hamas-commander-nafez-sabih-gaza.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
