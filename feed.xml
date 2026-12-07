@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:34:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:53:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Labs Say Their Own Models Found Weaknesses in Internet Encryption, Prompting US Warning</title>
+      <link>https://wireminute.com/s/openai-anthropic-encryption-warning.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/openai-anthropic-encryption-warning.html</guid>
+      <description>OpenAI and Anthropic have confirmed that researchers at both companies separately found weaknesses in some of the cryptography that protects the internet, the discovery behind a United States government warning this week that sent bitcoin tumbling.</description>
+      <pubDate>Mon, 07 Dec 2026 22:53:40 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-openai-anthropic-encryption-warning.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Soldier Who Helped Plan Maduro Raid Faces Trial Over $400,000 in Prediction-Market Bets</title>
       <link>https://wireminute.com/s/soldier-bet-maduro-raid-polymarket-trial.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 13:24:28 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-drc-rebels-near-uvira-families-flee.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Malaysia Confirms Search for Missing Flight MH370 Has Resumed After More Than 12 Years</title>
-      <link>https://wireminute.com/s/mh370-search-resumes-indian-ocean.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/mh370-search-resumes-indian-ocean.html</guid>
-      <description>Malaysia has confirmed that the search for the wreckage of Malaysia Airlines flight MH370 has resumed, more than 12 years after the plane vanished with 239 people on board.</description>
-      <pubDate>Sun, 06 Dec 2026 11:43:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-mh370-search-resumes-indian-ocean.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
