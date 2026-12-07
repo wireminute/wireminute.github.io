@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:53:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:45:49 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>133 Nations Pledge to Uphold the Rules of War at Jordan Summit as Violations Mount</title>
+      <link>https://wireminute.com/s/133-states-rules-of-war-jordan.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/133-states-rules-of-war-jordan.html</guid>
+      <description>More than 130 nations have signed a declaration pledging to uphold the rules of war, warning that the human cost of modern conflict has become intolerable, at a high-level summit on Jordan&apos;s Dead Sea coast.</description>
+      <pubDate>Mon, 07 Dec 2026 23:45:49 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-133-states-rules-of-war-jordan.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>AI Labs Say Their Own Models Found Weaknesses in Internet Encryption, Prompting US Warning</title>
       <link>https://wireminute.com/s/openai-anthropic-encryption-warning.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 14:25:38 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-five-tankers-fire-hormuz.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rebels Close In on Strategic Congo Town of Uvira as Families Flee and World Powers Demand a Halt</title>
-      <link>https://wireminute.com/s/drc-rebels-near-uvira-families-flee.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/drc-rebels-near-uvira-families-flee.html</guid>
-      <description>Rebel fighters are closing in on the strategic eastern Congolese town of Uvira, driving families from their homes and across the border into Burundi, as the United States, France and their allies demand an immediate halt to the advance.</description>
-      <pubDate>Sun, 06 Dec 2026 13:24:28 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-drc-rebels-near-uvira-families-flee.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
