@@ -18769,16 +18769,26 @@ function tokensNearDup(ta, tb){
   var small = Math.min(ka.length, kb.length);
   if (small >= 3 && inter / small >= 0.8) return true;
   /* Short-title rule: at least 3 content words overlap and they are at
-     least three-fifths of the shorter set. Watchdog fix 2026-11-24: the
+     least seven-tenths of the shorter set. Watchdog fix 2026-11-24: the
      bar was 0.5, and two DIFFERENT Gaza stories sat at exactly 0.5 —
      "Israeli air strikes in Gaza kill 7 as doctors warn of meningitis
      outbreak" vs "Israeli strikes kill UNRWA worker, two others in Gaza"
      share only the generic words israeli/strikes/kill/gaza — so the
      near-dup pass merged them and, because live-feed merge order varies
      per load, the shared link #/story/1s6alzf opened the wrong story on
-     some loads. Genuine reworded twins still merge: they clear 0.6
-     (e.g. the UNRWA reword pair shares 6 of 8 tokens = 0.75). */
-  return inter >= 3 && small >= 3 && inter / small >= 0.6;
+     some loads. Watchdog fix 2026-12-08: the bar was 0.6, and two
+     DIFFERENT BBC under-16 stories merged at 0.667 — "Seven key
+     questions about the UK's social media ban for under-16s" vs "UK
+     social media ban for under-16s to start on 26 May" share only the
+     generic topic words uk/social/media/ban/under/16s — so the shared
+     link #/story/10695m0 flipped between them on every live refresh
+     and settled on the wrong story, and the Seven-key story vanished
+     from search and its section. Bar raised 0.6 -> 0.7: this pair sits
+     at 0.667, and the only pair merged in the whole 2026-12-08 snapshot
+     was this one. Genuine reworded twins still merge: they clear 0.7
+     (the UNRWA reword pair shares 6 of 8 tokens = 0.75; the SpaceX
+     pair is true at 0.73). */
+  return inter >= 3 && small >= 3 && inter / small >= 0.7;
 }
 function titlesNearDup(a, b){ return tokensNearDup(titleTokens(a), titleTokens(b)); }
 /* Shared near-dup filter (watchdog fix 2026-11-26): the live merge in
