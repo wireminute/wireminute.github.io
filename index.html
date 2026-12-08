@@ -20273,7 +20273,8 @@ function rebuildFromFeeds(){
         overrideApplied[s.id] = 1;
       }
       if (o.img) s.img = o.img;
-      if (o.credit) s.credit = o.credit;
+      /* Watchdog fix 2026-12-08 (11:4x PKT run): an override photo with an EMPTY credit (Public Domain / CC0, credit "" per the no-credit rule) must still pin the credit — "" is falsy, so the old `if (o.credit)` left the live-feed copy's extracted caption fragment standing as a stray "Photo:" line at the article's end (live 11:40 PKT on 1gcid6u "THE PARADOX OF THE MODERN WAR": "Photo: ...way attack drones and maritime chokepoints, demonstrating that it does not need to defeat a superpower in a conventional battle" — Dawn's in-body Zolfaghar-missiles figure caption, "| AFP"). An override photo pins its credit, empty or not; a plain snapshot match keeps the old behaviour. */
+      if (o.credit || isOverridePhoto(o)) s.credit = o.credit || "";
     }
   });
   /* Watchdog fix 2026-11-23: publishers also REWORD headlines outright
@@ -20318,7 +20319,8 @@ function rebuildFromFeeds(){
       usedOverride[p.o.id] = 1;
       overrideApplied[p.s.id] = 1;
       p.s.img = p.o.img;
-      if (p.o.credit) p.s.credit = p.o.credit;
+      /* Watchdog fix 2026-12-08 (11:4x PKT run): same empty-credit pin as above, for the near-dup fallback match — a Public Domain override photo must clear the live copy's extracted caption credit, not leave it standing as a stray "Photo:" line (see 1gcid6u). */
+      p.s.credit = p.o.credit || "";
     });
   })();
   /* Cheap refresh: if the headline set is identical to last time,
