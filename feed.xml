@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:27:32 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Doctors Warn AI Chatbots Can Mislead as Families Blame ChatGPT for Sons&apos; Deaths</title>
+      <link>https://wireminute.com/s/doctors-warn-chatgpt-families-sons-deaths.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/doctors-warn-chatgpt-families-sons-deaths.html</guid>
+      <description>Senior doctors have warned that AI chatbots can give confident but wrong health advice, as the families of two teenagers say ChatGPT gave their sons dangerous guidance about drugs before they died.</description>
+      <pubDate>Tue, 08 Dec 2026 23:27:32 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-doctors-warn-chatgpt-families-sons-deaths.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Pentagon Prepares to Halt All Ukraine Aid and Pull Troops from Europe if US Government Shuts Down</title>
       <link>https://wireminute.com/s/pentagon-halts-ukraine-aid-shutdown-plan.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 19:11:33 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-doordash-breach-274-million-emails.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla and SpaceX End Merger Talks After Failing to Agree on Price</title>
-      <link>https://wireminute.com/s/tesla-spacex-end-merger-talks-valuation.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tesla-spacex-end-merger-talks-valuation.html</guid>
-      <description>Tesla has ended merger talks with SpaceX after the two companies failed to agree on the price of a deal that would have created a company worth about $3.4 trillion, in a setback for Elon Musk&apos;s plan to unite his business empire.</description>
-      <pubDate>Mon, 07 Dec 2026 14:22:00 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-tesla-spacex-end-merger-talks-valuation.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
