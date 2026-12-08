@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:07:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:42:52 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US State Department Shuts Global Payment System After Cyber Breach</title>
+      <link>https://wireminute.com/s/us-state-department-shifts-payment-system-breach.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-state-department-shifts-payment-system-breach.html</guid>
+      <description>The US State Department has shut down the payment system its embassies use around the world after a cyberattack, leaving the network offline as officials work to patch the vulnerability.</description>
+      <pubDate>Tue, 08 Dec 2026 05:42:52 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-state-department-shifts-payment-system-breach.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nipah Cases Confirmed in Telangana District After Two Deaths</title>
       <link>https://wireminute.com/s/nipah-cases-confirmed-telangana-jagtial-two-deaths.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 04:40:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-strikes-us-bases-gulf.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Defends Using TikTok Settlement Cash for His Arch as Republican Senators Object</title>
-      <link>https://wireminute.com/s/trump-tiktok-settlement-funds-arch-ballroom.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-tiktok-settlement-funds-arch-ballroom.html</guid>
-      <description>President Donald Trump has defended using $300 million from TikTok’s children’s privacy settlement to fund his Washington building projects, insisting he is entitled to spend the money on the capital even as senators from his own party objected.</description>
-      <pubDate>Mon, 07 Dec 2026 02:12:57 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-tiktok-settlement-funds-arch-ballroom.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
