@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:38:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:06:55 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Carney Won&apos;t Say Whether He Will Attend Modi&apos;s Toronto Rally</title>
+      <link>https://wireminute.com/s/carney-modi-toronto-rally.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/carney-modi-toronto-rally.html</guid>
+      <description>Canadian Prime Minister Mark Carney has refused to say whether he will be at Friday&apos;s rally for the Indian prime minister in Toronto, as Sikh Canadians condemn the visit and plan protests.</description>
+      <pubDate>Tue, 08 Dec 2026 21:06:55 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-carney-modi-toronto-rally.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Comic Book Legend Frank Miller, Who Remade Batman for a Darker Age, Dies at 69</title>
       <link>https://wireminute.com/s/frank-miller-comic-book-legend-dies-69.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 08:08:08 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-us-stocks-begin-23-hour-trading.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Billionaire Skype Co-Founder Says AI Could Wipe Out Humanity Within Years Without a Training Pause</title>
-      <link>https://wireminute.com/s/tallinn-warns-ai-extinction-risk.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tallinn-warns-ai-extinction-risk.html</guid>
-      <description>Jaan Tallinn, the billionaire Skype co-founder and an early investor in Anthropic, has warned that humanity could face extinction within a few years if governments do not act to keep artificial intelligence under human control.</description>
-      <pubDate>Mon, 07 Dec 2026 07:17:49 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-tallinn-warns-ai-extinction-risk.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
