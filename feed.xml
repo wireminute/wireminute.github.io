@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:58:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:48:15 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Australian Police Arrest Sydney Man Accused of Spying for China</title>
+      <link>https://wireminute.com/s/australia-spy-arrest-sydney-china.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/australia-spy-arrest-sydney-china.html</guid>
+      <description>Police in Australia say they have arrested a 40-year-old man in Sydney who is accused of gathering information for China&apos;s intelligence agency, in a case that allegedly involved spying on a Hong Kong democracy activist and senior officials.</description>
+      <pubDate>Tue, 08 Dec 2026 02:48:15 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-australia-spy-arrest-sydney-china.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Two Tankers Hit in Strait of Hormuz as Fire Burns Aboard Gas Carrier</title>
       <link>https://wireminute.com/s/two-tankers-hit-hormuz-lng-carrier-fire.html</link>
@@ -224,10 +233,10 @@
       <enclosure url="https://wireminute.com/images/thumb-trump-tiktok-settlement-funds-arch-ballroom.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Houthi Drone Hits Riyadh Skyscraper as Saudi Strikes Kill Eight in Yemen</title>
+      <title>Houthi Drone Hits Riyadh Skyscraper as Saudi Strikes Kill Nine in Yemen</title>
       <link>https://wireminute.com/s/houthis-strike-al-faisaliah-tower-riyadh-drone.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/houthis-strike-al-faisaliah-tower-riyadh-drone.html</guid>
-      <description>Yemen&apos;s Houthis struck a landmark skyscraper in the centre of Riyadh with a drone on Sunday, and Saudi airstrikes killed eight people in Yemen the next day as the exchange escalated.</description>
+      <description>Yemen&apos;s Houthis struck a landmark skyscraper in the centre of Riyadh with a drone on Sunday, and Saudi airstrikes killed nine people in Yemen the next day as the exchange escalated. On Monday night, Saudi defences said they intercepted a Houthi missile over Riyadh.</description>
       <pubDate>Mon, 07 Dec 2026 02:12:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-strike-al-faisaliah-tower-riyadh-drone.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 23:47:30 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-zelenskyy-arrives-britain-burnham-crimea-summit.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Meta Says It Has Removed 1.5 Million Teen Accounts Under Australia&apos;s Under-16 Social Media Ban</title>
-      <link>https://wireminute.com/s/meta-australia-teen-ban.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/meta-australia-teen-ban.html</guid>
-      <description>Meta says it has removed more than 1.5 million Facebook and Instagram accounts belonging to Australians under 16 since the country&apos;s ban on under-16s using social media took effect a year ago, a figure that has more than doubled in five months.</description>
-      <pubDate>Sun, 06 Dec 2026 23:21:58 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-meta-australia-teen-ban.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
