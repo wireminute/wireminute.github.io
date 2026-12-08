@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:45:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:06:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data From Woolworths Breach Listed for Sale on Dark Web, Reports Say</title>
+      <link>https://wireminute.com/s/woolworths-breach-data-dark-web-sale.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/woolworths-breach-data-dark-web-sale.html</guid>
+      <description>Personal details taken in the Woolworths data breach have been offered for sale on the dark web, days after Australia&apos;s largest supermarket chain said attackers had broken into a database holding about 14 million customer records.</description>
+      <pubDate>Tue, 08 Dec 2026 00:06:57 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-woolworths-breach-data-dark-web-sale.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>133 Nations Pledge to Uphold the Rules of War at Jordan Summit as Violations Mount</title>
       <link>https://wireminute.com/s/133-states-rules-of-war-jordan.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 15:09:25 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-fighting-flares-baidoa-somalia.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Says Four More Tankers Struck Mines and Caught Fire in Strait of Hormuz</title>
-      <link>https://wireminute.com/s/five-tankers-fire-hormuz.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/five-tankers-fire-hormuz.html</guid>
-      <description>Iran’s Revolutionary Guards said on Monday that four more oil tankers were left ablaze after striking naval mines in the Strait of Hormuz, the latest claims in a wave of attacks on commercial shipping around the strategic waterway. The claims have not been independently verified and no vessels were named.</description>
-      <pubDate>Sun, 06 Dec 2026 14:25:38 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-five-tankers-fire-hormuz.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
