@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:15:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:34:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia Agreed Not to Move Critical Mellanox Technology to the US in Secret China Deal</title>
+      <link>https://wireminute.com/s/nvidia-mellanox-secret-pledge-china.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nvidia-mellanox-secret-pledge-china.html</guid>
+      <description>Nvidia promised Beijing it would not move critical technology from the Israeli firm Mellanox to the United States to win approval for its $6.9 billion takeover, a CBS News investigation has found, drawing fresh questions in Congress about the chipmaker&apos;s dealings with China.</description>
+      <pubDate>Tue, 08 Dec 2026 01:34:09 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-nvidia-mellanox-secret-pledge-china.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>NASA Unveils First Images From Roman Space Telescope, Revealing 300 Million Stars at the Milky Way&apos;s Heart</title>
       <link>https://wireminute.com/s/nasa-roman-space-telescope-first-images.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 22:38:49 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-man-city-premier-league-ruling.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Brazil&apos;s Supreme Court Backs Law That Could Cut Bolsonaro&apos;s 27-Year Coup Sentence</title>
-      <link>https://wireminute.com/s/brazil-supreme-court-backs-law-cut-bolsonaro-sentence.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/brazil-supreme-court-backs-law-cut-bolsonaro-sentence.html</guid>
-      <description>A majority of Brazil&apos;s Supreme Court has voted to uphold a law that could substantially cut former President Jair Bolsonaro&apos;s 27-year prison sentence for plotting a coup, with the decisive vote cast on Sunday.</description>
-      <pubDate>Sun, 06 Dec 2026 21:39:06 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-brazil-supreme-court-backs-law-cut-bolsonaro-sentence.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
