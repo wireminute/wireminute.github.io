@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:20:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:38:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Comic Book Legend Frank Miller, Who Remade Batman for a Darker Age, Dies at 69</title>
+      <link>https://wireminute.com/s/frank-miller-comic-book-legend-dies-69.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/frank-miller-comic-book-legend-dies-69.html</guid>
+      <description>Frank Miller, the comic book writer and artist whose dark, hard-edged vision remade Batman and turned Sin City and 300 into modern classics, has died at 69.</description>
+      <pubDate>Tue, 08 Dec 2026 20:38:44 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-frank-miller-comic-book-legend-dies-69.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mamdani Unveils $8 Billion Tax Plan Aimed at Millionaires and Big Business</title>
       <link>https://wireminute.com/s/mamdani-tax-plan-eight-billion.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 07:17:49 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-tallinn-warns-ai-extinction-risk.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Warns Civilian Planes Near Hormuz Could Be Misidentified as Military Jets</title>
-      <link>https://wireminute.com/s/iran-warns-civilian-planes-hormuz-paveh-missile.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-warns-civilian-planes-hormuz-paveh-missile.html</guid>
-      <description>Iran has warned civilian aircraft flying near the Strait of Hormuz that they could be misidentified as military planes, as its Revolutionary Guards unveiled an upgraded cruise missile it says can coordinate swarm attacks.</description>
-      <pubDate>Mon, 07 Dec 2026 06:48:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-warns-civilian-planes-hormuz-paveh-missile.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
