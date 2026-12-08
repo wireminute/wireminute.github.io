@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:37:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:02:15 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pentagon Prepares to Halt All Ukraine Aid and Pull Troops from Europe if US Government Shuts Down</title>
+      <link>https://wireminute.com/s/pentagon-halts-ukraine-aid-shutdown-plan.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pentagon-halts-ukraine-aid-shutdown-plan.html</guid>
+      <description>The Pentagon has drawn up plans to halt all American military support for Ukraine and pull thousands of US troops out of Europe if Congress fails to agree on government funding by Friday, December 11.</description>
+      <pubDate>Tue, 08 Dec 2026 23:02:15 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pentagon-halts-ukraine-aid-shutdown-plan.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>China Secretly Tried US Seismologist on Spying Charge Ahead of Trump-Xi Meeting</title>
       <link>https://wireminute.com/s/china-secret-trial-us-seismologist-youlin-chen.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 14:22:00 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-tesla-spacex-end-merger-talks-valuation.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>LG Energy Solution Resumes Production at 10 of 15 Plants After Cyberattack</title>
-      <link>https://wireminute.com/s/lg-energy-solution-halts-global-plants-cyberattack.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lg-energy-solution-halts-global-plants-cyberattack.html</guid>
-      <description>South Korea&apos;s biggest battery maker has restarted production at 10 of its 15 plants around the world after a cyberattack forced a global shutdown, in a disruption that rattled markets and raised questions about the security of the supply chains behind electric cars.</description>
-      <pubDate>Mon, 07 Dec 2026 10:19:20 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-lg-energy-solution-halts-global-plants-cyberattack.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
