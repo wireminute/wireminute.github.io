@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:34:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:58:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two Tankers Hit in Strait of Hormuz as Fire Burns Aboard Gas Carrier</title>
+      <link>https://wireminute.com/s/two-tankers-hit-hormuz-lng-carrier-fire.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/two-tankers-hit-hormuz-lng-carrier-fire.html</guid>
+      <description>Two tankers were hit in separate attacks in the Strait of Hormuz on Monday, maritime monitors said, with a fire burning aboard a liquefied natural gas carrier that had not been fully contained.</description>
+      <pubDate>Tue, 08 Dec 2026 01:58:25 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-two-tankers-hit-hormuz-lng-carrier-fire.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nvidia Agreed Not to Move Critical Mellanox Technology to the US in Secret China Deal</title>
       <link>https://wireminute.com/s/nvidia-mellanox-secret-pledge-china.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 23:21:58 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-meta-australia-teen-ban.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Full 958-Page Manchester City Ruling Published as Commission Says Club Officials Misled Inquiry</title>
-      <link>https://wireminute.com/s/man-city-premier-league-ruling.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/man-city-premier-league-ruling.html</guid>
-      <description>The Premier League has published the full 958-page ruling of the independent commission that found Manchester City guilty of 114 breaches of its financial rules, with the document saying the club&apos;s most senior officials misled the inquiry while clearing the owner of any knowledge of the scheme.</description>
-      <pubDate>Sun, 06 Dec 2026 22:38:49 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-man-city-premier-league-ruling.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
