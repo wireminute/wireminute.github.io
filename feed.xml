@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:11:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:31:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Airstrike Hits Afghan Border City Zaranj, Killing Three Soldiers</title>
+      <link>https://wireminute.com/s/pakistan-airstrike-zaranj-nimroz-three-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pakistan-airstrike-zaranj-nimroz-three-killed.html</guid>
+      <description>An airstrike struck Zaranj, the main city of Afghanistan&apos;s western Nimroz province, in the early hours of Tuesday, killing three soldiers and wounding four more, Afghan officials said. The officials blamed Pakistani jets, but Islamabad has not confirmed or claimed any strike.</description>
+      <pubDate>Tue, 08 Dec 2026 04:31:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pakistan-airstrike-zaranj-nimroz.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Modi Mocked Online Over Padded Mat and Cameras at Temple Prayer</title>
       <link>https://wireminute.com/s/modi-mocked-temple-prayer-padded-mat-madurai.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 02:12:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-strike-al-faisaliah-tower-riyadh-drone.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Barrow Wins Third Term in Gambia After Tight Race Against Six Challengers</title>
-      <link>https://wireminute.com/s/gambia-barrow-wins-third-term-president.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gambia-barrow-wins-third-term-president.html</guid>
-      <description>Adama Barrow has won a third term as The Gambia&apos;s president, the election commission announced on Sunday, seeing off six challengers in a vote dominated by rising prices, unemployment and the sea crossings that have carried thousands of young Gambians toward Europe.</description>
-      <pubDate>Mon, 07 Dec 2026 01:27:28 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gambia-barrow-wins-third-term-president.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
