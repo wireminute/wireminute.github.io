@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:07:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nipah Cases Confirmed in Telangana District After Two Deaths</title>
+      <link>https://wireminute.com/s/nipah-cases-confirmed-telangana-jagtial-two-deaths.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nipah-cases-confirmed-telangana-jagtial-two-deaths.html</guid>
+      <description>Nipah virus cases have been confirmed in Telangana&apos;s Jagtial district after two people died with symptoms of the infection, prompting health officials to halt toddy sales and trace dozens of contacts.</description>
+      <pubDate>Tue, 08 Dec 2026 05:07:43 GMT</pubDate>
+      <category>Health</category>
+      <enclosure url="https://wireminute.com/images/thumb-nipah-cases-confirmed-telangana-jagtial-two-deaths.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Airstrike Hits Afghan Border City Zaranj, Killing Three Soldiers</title>
       <link>https://wireminute.com/s/pakistan-airstrike-zaranj-nimroz-three-killed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 02:12:57 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-tiktok-settlement-funds-arch-ballroom.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Drone Hits Riyadh Skyscraper as Saudi Strikes Kill Nine in Yemen</title>
-      <link>https://wireminute.com/s/houthis-strike-al-faisaliah-tower-riyadh-drone.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthis-strike-al-faisaliah-tower-riyadh-drone.html</guid>
-      <description>Yemen&apos;s Houthis struck a landmark skyscraper in the centre of Riyadh with a drone on Sunday, and Saudi airstrikes killed nine people in Yemen the next day as the exchange escalated. On Monday night, Saudi defences said they intercepted a Houthi missile over Riyadh.</description>
-      <pubDate>Mon, 07 Dec 2026 02:12:57 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthis-strike-al-faisaliah-tower-riyadh-drone.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
