@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:06:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:53:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Teenagers Face Murder Charges After Subway Attack Kills New York Chef</title>
+      <link>https://wireminute.com/s/teens-charged-murder-subway-killing-chef-liang-jie-cai.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/teens-charged-murder-subway-killing-chef-liang-jie-cai.html</guid>
+      <description>Two teenagers face murder charges over the beating of a Chinese immigrant chef on a New York subway train last month, after the 42-year-old died of his injuries nine days after the attack.</description>
+      <pubDate>Tue, 08 Dec 2026 00:53:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-teens-charged-murder-subway-killing-chef-liang-jie-cai.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Data From Woolworths Breach Listed for Sale on Dark Web, Reports Say</title>
       <link>https://wireminute.com/s/woolworths-breach-data-dark-web-sale.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 06 Dec 2026 20:32:29 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-eisenkot-forms-government-israel.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Fighting Enters Second Day in Baidoa as Laftagareen Forces Take Most of the City</title>
-      <link>https://wireminute.com/s/fighting-flares-baidoa-somalia.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/fighting-flares-baidoa-somalia.html</guid>
-      <description>Fighting in Baidoa entered a second day on Monday, with forces loyal to former South West president Laftagareen in control of most of the southern Somali city and the death toll disputed, residents said.</description>
-      <pubDate>Sun, 06 Dec 2026 15:09:25 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-fighting-flares-baidoa-somalia.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
