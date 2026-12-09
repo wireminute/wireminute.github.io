@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:10:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:34:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israeli Drone Strike Kills Girl and Man at Tent Camp in Northern Gaza</title>
+      <link>https://wireminute.com/s/israeli-drone-kills-girl-jabalia-tent-camp.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israeli-drone-kills-girl-jabalia-tent-camp.html</guid>
+      <description>A strike from an Israeli drone killed a young girl and a 35-year-old man at a camp sheltering displaced Palestinians in northern Gaza on Wednesday, hospital sources said, as a week-long storm left thousands of families in flooded tents.</description>
+      <pubDate>Wed, 09 Dec 2026 19:34:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israeli-drone-kills-girl-jabalia-tent-camp.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>North Korea Fires Short-Range Ballistic Missiles Toward the Sea Days After Kim&apos;s China Visit</title>
       <link>https://wireminute.com/s/north-korea-fires-short-range-ballistic-missiles-east-sea.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 08 Dec 2026 02:48:15 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-australia-spy-arrest-sydney-china.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Qatar Names Stricken Gas Carrier Umm Slal and Blames Iran for Strait of Hormuz Attack</title>
-      <link>https://wireminute.com/s/two-tankers-hit-hormuz-lng-carrier-fire.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/two-tankers-hit-hormuz-lng-carrier-fire.html</guid>
-      <description>Qatar has named the gas carrier hit in the Strait of Hormuz as the Umm Slal and blamed Iran for the attack, calling it a dangerous escalation, as a second tanker struck the same day was identified as a Sinokor crude carrier.</description>
-      <pubDate>Tue, 08 Dec 2026 01:58:25 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-two-tankers-hit-hormuz-lng-carrier-fire.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
