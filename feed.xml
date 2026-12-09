@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:47:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:17:16 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pelosi Bids Farewell to Congress After Nearly 40 Years With a Call to Put Children First</title>
+      <link>https://wireminute.com/s/pelosi-farewell-address-congress-40-years.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pelosi-farewell-address-congress-40-years.html</guid>
+      <description>Nancy Pelosi, the first woman to serve as Speaker of the House, delivered her farewell address on the House floor on Tuesday, closing a congressional career of nearly 40 years with a call for lawmakers to pursue sweeping change for working families.</description>
+      <pubDate>Wed, 09 Dec 2026 03:17:16 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-pelosi-farewell-address-congress-40-years.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Justices Question Arizona Voter Citizenship Checks That Could Purge Rolls Before Elections</title>
       <link>https://wireminute.com/s/supreme-court-weighs-arizona-voter-citizenship.html</link>
@@ -33,6 +42,15 @@
       <pubDate>Wed, 09 Dec 2026 01:31:23 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-steven-cheung-leaves-white-house-communications-director.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Thirteen Hurt as Houthi Missile Hits Riyadh&apos;s Kingdom Tower, Saudi Officials Say</title>
+      <link>https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</guid>
+      <description>Thirteen people were injured when a projectile struck Riyadh&apos;s landmark Kingdom Tower early on Wednesday, Saudi civil defence said, after air defences intercepted missiles fired toward the capital.</description>
+      <pubDate>Wed, 09 Dec 2026 00:05:27 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-missile-hits-central-riyadh-kingdom-centre-warning.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Doctors Warn AI Chatbots Can Mislead as Families Blame ChatGPT for Sons&apos; Deaths</title>
@@ -258,24 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 22:53:40 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-openai-anthropic-encryption-warning.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Soldier Who Helped Plan Maduro Raid Faces Trial Over $400,000 in Prediction-Market Bets</title>
-      <link>https://wireminute.com/s/soldier-bet-maduro-raid-polymarket-trial.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/soldier-bet-maduro-raid-polymarket-trial.html</guid>
-      <description>A United States special forces soldier who helped plan the secret operation that captured Venezuela&apos;s Nicolas Maduro went on trial in New York on Monday, accused of using classified details of the raid to win more than $400,000 betting on prediction markets.</description>
-      <pubDate>Mon, 07 Dec 2026 22:34:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-soldier-bet-maduro-raid-polymarket-trial.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Woman Serving 30 Years for Murder Escapes Belgian Prison Dressed as Her 15-Year-Old Daughter</title>
-      <link>https://wireminute.com/s/jessica-lancini-prison-escape-daughter-swap.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/jessica-lancini-prison-escape-daughter-swap.html</guid>
-      <description>A convicted murderer serving 30 years in a Belgian prison escaped on Sunday by swapping clothes with her 15-year-old daughter during a family visit and walking out of the main exit dressed as the teenager, while her daughter was left behind in her cell.</description>
-      <pubDate>Mon, 07 Dec 2026 22:10:02 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-jessica-lancini-prison-escape-daughter-swap.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
