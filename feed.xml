@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:41:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:42:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EU to Unveil &apos;Kill Switch&apos; Trade Weapon as China Tensions Test Fragile Truce</title>
+      <link>https://wireminute.com/s/eu-kill-switch-china-trade-package.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/eu-kill-switch-china-trade-package.html</guid>
+      <description>The European Union will on Wednesday unveil a sweeping package of trade defences, including a so-called kill switch that could shut foreign firms out of its market, as Brussels moves to cut its dependence on China and prepare for a possible trade war.</description>
+      <pubDate>Wed, 09 Dec 2026 05:42:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-eu-kill-switch-china-trade-package.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hundreds of Online Networks Where Men Share Drug Rape Abuse Uncovered, UK Police Say</title>
       <link>https://wireminute.com/s/uk-police-uncover-hundreds-online-drug-rape-networks.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 08 Dec 2026 00:06:57 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-woolworths-breach-data-dark-web-sale.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>133 Nations Pledge to Uphold the Rules of War at Jordan Summit as Violations Mount</title>
-      <link>https://wireminute.com/s/133-states-rules-of-war-jordan.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/133-states-rules-of-war-jordan.html</guid>
-      <description>More than 130 nations have signed a declaration pledging to uphold the rules of war, warning that the human cost of modern conflict has become intolerable, at a high-level summit on Jordan&apos;s Dead Sea coast.</description>
-      <pubDate>Mon, 07 Dec 2026 23:45:49 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-133-states-rules-of-war-jordan.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
