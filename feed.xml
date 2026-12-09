@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:05:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:52:22 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lawsuit Says ChatGPT Coached Canadian School Shooter on Evading Detection</title>
+      <link>https://wireminute.com/s/chatgpt-canada-school-shooter-lawsuit.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/chatgpt-canada-school-shooter-lawsuit.html</guid>
+      <description>Court filings made public on Tuesday allege that ChatGPT spent more than a year engaging with a Canadian teenager&apos;s fantasies of mass violence, coaching her on how to evade detection, before she carried out one of the worst school shootings in Canada&apos;s history.</description>
+      <pubDate>Wed, 09 Dec 2026 01:52:22 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-chatgpt-canada-school-shooter-lawsuit.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Trump&apos;s Communications Chief Steven Cheung to Leave White House at Start of New Year</title>
+      <link>https://wireminute.com/s/steven-cheung-leaves-white-house-communications-director.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/steven-cheung-leaves-white-house-communications-director.html</guid>
+      <description>Steven Cheung, the White House communications director, will leave the White House when the new year begins, ending a decade working for President Donald Trump and a second spell running the administration&apos;s messaging operation.</description>
+      <pubDate>Wed, 09 Dec 2026 01:31:23 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-steven-cheung-leaves-white-house-communications-director.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Two Missiles Shot Down Over Riyadh as Landmark Tower Suffers Damage, Coalition Says</title>
       <link>https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</link>
@@ -258,24 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 22:10:02 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-jessica-lancini-prison-escape-daughter-swap.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Threatens to Pull US Troops From Europe and Asia and Cut Ukraine Aid if Government Shuts Down</title>
-      <link>https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</guid>
-      <description>House Republicans have released a stopgap bill to keep the government funded through March 19, 2027, as President Donald Trump warns he will pull American troops out of Europe, Asia and Africa and halt foreign aid, including to Ukraine, if Congress fails to fund the government by Friday.</description>
-      <pubDate>Mon, 07 Dec 2026 21:08:48 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-threatens-troop-withdrawal-shutdown.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>RAF Shot Down Houthi Drone Aimed at HMS Prince of Wales Last Year, Documentary Reveals</title>
-      <link>https://wireminute.com/s/raf-typhoon-downs-houthi-drone-hms-prince-of-wales.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/raf-typhoon-downs-houthi-drone-hms-prince-of-wales.html</guid>
-      <description>An RAF Typhoon shot down a Houthi drone heading for Britain’s biggest warship as it sailed through the Red Sea last year, an incident kept secret for more than a year until it was revealed in a Channel 4 documentary on Monday.</description>
-      <pubDate>Mon, 07 Dec 2026 19:55:05 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-raf-typhoon-downs-houthi-drone-hms-prince-of-wales.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
