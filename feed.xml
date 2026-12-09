@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:06:33 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Federal Reserve Raises Rates to 4%-4.25% and Signals More Hikes in 2027</title>
+      <link>https://wireminute.com/s/fed-raises-rates-quarter-point-december-2026.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fed-raises-rates-quarter-point-december-2026.html</guid>
+      <description>The Federal Reserve has raised its benchmark interest rate by a quarter of a percentage point to a range of 4% to 4.25%, its second increase this year, as inflation stays well above its 2% target.</description>
+      <pubDate>Wed, 09 Dec 2026 21:06:33 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-fed-raises-rates-quarter-point-december-2026.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Putin Vows to Seize All of Zaporizhzhia as Russian General Says Troops Are Preparing to Storm the City</title>
       <link>https://wireminute.com/s/putin-vows-seize-zaporizhzhia-russia-preparing-storm-city.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 08 Dec 2026 04:31:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-pakistan-airstrike-zaranj-nimroz.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Modi Mocked Online Over Padded Mat and Cameras at Temple Prayer</title>
-      <link>https://wireminute.com/s/modi-mocked-temple-prayer-padded-mat-madurai.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/modi-mocked-temple-prayer-padded-mat-madurai.html</guid>
-      <description>Indian Prime Minister Narendra Modi has been mocked online after footage of his prayer at a temple in Madurai showed him lying flat on a thick padded mat laid over a red carpet, with cameras set up to capture the moment from several angles.</description>
-      <pubDate>Tue, 08 Dec 2026 04:11:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-modi-mocked-temple-prayer-padded-mat-madurai.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
