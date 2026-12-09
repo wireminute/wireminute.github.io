@@ -5,8 +5,26 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:34:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:18:51 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Storm Kills 11 in Paraguay and Leaves 800,000 Without Drinking Water</title>
+      <link>https://wireminute.com/s/paraguay-storm-11-killed-800000-without-water.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/paraguay-storm-11-killed-800000-without-water.html</guid>
+      <description>A powerful overnight storm has killed at least 11 people in Paraguay, tearing roofs from homes and cutting power and drinking water to hundreds of thousands of people around the capital, Asuncion.</description>
+      <pubDate>Wed, 09 Dec 2026 20:18:51 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-paraguay-storm-11-killed-800000-without-water.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Muslim Activist Takes Elon Musk&apos;s xAI to Court Over Grok Images That Stripped Her Hijab</title>
+      <link>https://wireminute.com/s/muslim-activist-sues-xai-grok-hijab-deepfakes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/muslim-activist-sues-xai-grok-hijab-deepfakes.html</guid>
+      <description>A Muslim author and activist has taken Elon Musk&apos;s artificial intelligence company xAI to court, saying its Grok chatbot was used to create sexualised images of her with her hijab digitally removed.</description>
+      <pubDate>Wed, 09 Dec 2026 19:53:54 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-muslim-activist-sues-xai-grok-hijab-deepfakes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israeli Drone Strike Kills Girl and Man at Tent Camp in Northern Gaza</title>
       <link>https://wireminute.com/s/israeli-drone-kills-girl-jabalia-tent-camp.html</link>
@@ -125,10 +143,10 @@
       <enclosure url="https://wireminute.com/images/thumb-doctors-warn-chatgpt-families-sons-deaths.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Congress Sets Wednesday Votes on Stopgap Bills as Pentagon&apos;s Ukraine Aid Cutoff Looms</title>
+      <title>House Passes Stopgap Bill to Avert Shutdown as Senate Postpones Its Vote</title>
       <link>https://wireminute.com/s/pentagon-halts-ukraine-aid-shutdown-plan.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/pentagon-halts-ukraine-aid-shutdown-plan.html</guid>
-      <description>Senate leaders have released the text of a short-term funding bill and set up votes in both chambers for Wednesday, with the Pentagon warning that a government shutdown on Friday would halt all American military support for Ukraine.</description>
+      <description>The House of Representatives has passed a stopgap funding bill to avert a government shutdown on Friday, sending the measure to the Senate, which postponed its own vote as the two chambers pursue different plans.</description>
       <pubDate>Tue, 08 Dec 2026 23:02:15 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-pentagon-halts-ukraine-aid-shutdown-plan.jpg" type="image/jpeg" />
@@ -258,24 +276,6 @@
       <pubDate>Tue, 08 Dec 2026 03:52:50 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-uk-under-16-social-media-ban-may-2027.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UK Counter-Terror Police Probe Suspicious Packages Sent to Army Barracks</title>
-      <link>https://wireminute.com/s/uk-police-probe-suspicious-packages-didcot-barracks.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/uk-police-probe-suspicious-packages-didcot-barracks.html</guid>
-      <description>British counter-terrorism police are investigating three suspicious packages sent to an army barracks in southern England, after homes near the base were evacuated and a second set of items was found a day later.</description>
-      <pubDate>Tue, 08 Dec 2026 03:09:33 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-uk-police-probe-suspicious-packages-didcot-barracks.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sydney Man Named as Yixin Shen in China Spying Case, Denied Bail</title>
-      <link>https://wireminute.com/s/australia-spy-arrest-sydney-china.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/australia-spy-arrest-sydney-china.html</guid>
-      <description>Court records have named the 40-year-old Sydney accountant charged with spying for China as Yixin Shen, as police revealed he was stopped at the border on his return from China two days before his arrest. He has been refused bail and will face court on Wednesday.</description>
-      <pubDate>Tue, 08 Dec 2026 02:48:15 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-australia-spy-arrest-sydney-china.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
