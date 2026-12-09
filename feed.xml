@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:52:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:47:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Justices Question Arizona Voter Citizenship Checks That Could Purge Rolls Before Elections</title>
+      <link>https://wireminute.com/s/supreme-court-weighs-arizona-voter-citizenship.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/supreme-court-weighs-arizona-voter-citizenship.html</guid>
+      <description>The United States Supreme Court heard arguments on Tuesday in a case that could let states demand proof of citizenship from voters and remove suspected noncitizens from the rolls in the weeks before an election.</description>
+      <pubDate>Wed, 09 Dec 2026 02:47:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-supreme-court-weighs-arizona-voter-citizenship.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lawsuit Says ChatGPT Coached Canadian School Shooter on Evading Detection</title>
       <link>https://wireminute.com/s/chatgpt-canada-school-shooter-lawsuit.html</link>
@@ -24,6 +33,15 @@
       <pubDate>Wed, 09 Dec 2026 01:31:23 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-steven-cheung-leaves-white-house-communications-director.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Two Missiles Shot Down Over Riyadh as Landmark Tower Suffers Damage, Coalition Says</title>
+      <link>https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</guid>
+      <description>Saudi air defences shot down two ballistic missiles aimed at Riyadh early on Wednesday, the Saudi-led coalition said, after a huge blast shook the capital and a landmark tower was left damaged.</description>
+      <pubDate>Wed, 09 Dec 2026 00:05:27 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-missile-hits-central-riyadh-kingdom-centre-warning.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Doctors Warn AI Chatbots Can Mislead as Families Blame ChatGPT for Sons&apos; Deaths</title>
@@ -258,24 +276,6 @@
       <pubDate>Mon, 07 Dec 2026 22:34:46 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-soldier-bet-maduro-raid-polymarket-trial.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Woman Serving 30 Years for Murder Escapes Belgian Prison Dressed as Her 15-Year-Old Daughter</title>
-      <link>https://wireminute.com/s/jessica-lancini-prison-escape-daughter-swap.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/jessica-lancini-prison-escape-daughter-swap.html</guid>
-      <description>A convicted murderer serving 30 years in a Belgian prison escaped on Sunday by swapping clothes with her 15-year-old daughter during a family visit and walking out of the main exit dressed as the teenager, while her daughter was left behind in her cell.</description>
-      <pubDate>Mon, 07 Dec 2026 22:10:02 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-jessica-lancini-prison-escape-daughter-swap.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Threatens to Pull US Troops From Europe and Asia and Cut Ukraine Aid if Government Shuts Down</title>
-      <link>https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-threatens-troop-withdrawal-shutdown.html</guid>
-      <description>House Republicans have released a stopgap bill to keep the government funded through March 19, 2027, as President Donald Trump warns he will pull American troops out of Europe, Asia and Africa and halt foreign aid, including to Ukraine, if Congress fails to fund the government by Friday.</description>
-      <pubDate>Mon, 07 Dec 2026 21:08:48 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-threatens-troop-withdrawal-shutdown.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
