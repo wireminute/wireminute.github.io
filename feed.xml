@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:46:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:08:20 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thailand Sends F-16 Jets to Strike Cambodia as Border War Reignites</title>
+      <link>https://wireminute.com/s/thailand-cambodia-border-war-f16-airstrikes-ceasefire-collapses.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/thailand-cambodia-border-war-f16-airstrikes-ceasefire-collapses.html</guid>
+      <description>Thailand has sent F-16 fighter jets to strike targets inside Cambodia after fresh fighting erupted along the disputed border, ending a truce signed only six weeks ago and forcing hundreds of thousands of people from their homes.</description>
+      <pubDate>Wed, 09 Dec 2026 22:08:20 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-thailand-cambodia-border-war-f16-airstrikes-ceasefire-collapses.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hackers Steal National Insurance Numbers in Attack on Hargreaves Lansdown</title>
       <link>https://wireminute.com/s/hargreaves-lansdown-cyber-attack-ni-numbers-stolen.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 08 Dec 2026 06:02:55 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ice-officer-kicked-los-angeles-arrest.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US State Department Shuts Global Payment System After Cyber Breach</title>
-      <link>https://wireminute.com/s/us-state-department-shifts-payment-system-breach.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-state-department-shifts-payment-system-breach.html</guid>
-      <description>The US State Department has shut down the payment system its embassies use around the world after a cyberattack, leaving the network offline as officials work to patch the vulnerability.</description>
-      <pubDate>Tue, 08 Dec 2026 05:42:52 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-state-department-shifts-payment-system-breach.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
