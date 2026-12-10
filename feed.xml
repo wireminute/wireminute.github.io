@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:31:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:50:27 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gunmen Kill Teacher and Abduct 25 Students in Raid on Nigerian School</title>
+      <link>https://wireminute.com/s/gunmen-kill-teacher-abduct-25-students-nigeria-school.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gunmen-kill-teacher-abduct-25-students-nigeria-school.html</guid>
+      <description>Armed men stormed a secondary school in central Nigeria, killing a teacher and abducting 25 students, police said, as security forces searched surrounding bushland for the children.</description>
+      <pubDate>Thu, 10 Dec 2026 20:50:27 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-teacher-abduct-25-students-nigeria-school.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Canada Launches Its First Foreign Spy Service as Carney Cuts Reliance on Washington</title>
       <link>https://wireminute.com/s/canada-launches-first-foreign-spy-service-carney.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 05:42:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-eu-kill-switch-china-trade-package.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Europol Action Week Triggers 24 New Leads in Global Drug Rape Networks Investigation</title>
-      <link>https://wireminute.com/s/uk-police-uncover-hundreds-online-drug-rape-networks.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/uk-police-uncover-hundreds-online-drug-rape-networks.html</guid>
-      <description>Investigators from 11 countries have identified 24 potential new investigations into online networks used to drug and sexually assault women, Europol said on Wednesday, widening a global crackdown that began with British police findings this week.</description>
-      <pubDate>Wed, 09 Dec 2026 03:41:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-uk-police-uncover-hundreds-online-drug-rape-networks.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
