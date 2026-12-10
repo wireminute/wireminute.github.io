@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:22:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:06:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Putin Flaunts Nuclear Arsenal and Warns Europe Against Wider War</title>
+      <link>https://wireminute.com/s/putin-warns-europe-nuclear-arsenal-kaliningrad.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/putin-warns-europe-nuclear-arsenal-kaliningrad.html</guid>
+      <description>Russian President Vladimir Putin used his annual news conference on Thursday to warn Europe that Russia&apos;s tactical nuclear arsenal far exceeds that of NATO combined, and to promise a stronger military presence in Kaliningrad, the Russian exclave on the Baltic Sea.</description>
+      <pubDate>Thu, 10 Dec 2026 19:06:21 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-putin-warns-europe-nuclear-arsenal-kaliningrad.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Cyberattacks Hit Unemployment Systems in 17 US States as Benefit Portals Go Offline</title>
       <link>https://wireminute.com/s/unemployment-systems-cyberattacks-17-states-portals-offline.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 01:31:23 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-steven-cheung-leaves-white-house-communications-director.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Coalition and Yemeni Forces Strike Houthi Targets Across Yemen After Riyadh Tower Attack</title>
-      <link>https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/missile-hits-central-riyadh-kingdom-centre-warning.html</guid>
-      <description>The Saudi-led coalition and Yemeni government forces have stepped up air strikes across Houthi-held Yemen, a day after a Houthi missile struck Riyadh&apos;s Kingdom Tower and injured 13 people.</description>
-      <pubDate>Wed, 09 Dec 2026 00:05:27 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-missile-hits-central-riyadh-kingdom-centre-warning.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
