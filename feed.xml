@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:12:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:32:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Navi Pillay Defends Gaza Genocide Finding as She Receives Nobel Peace Prize</title>
+      <link>https://wireminute.com/s/navi-pillay-defends-gaza-genocide-finding-nobel-peace-prize.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/navi-pillay-defends-gaza-genocide-finding-nobel-peace-prize.html</guid>
+      <description>South African jurist Navi Pillay used her Nobel Peace Prize ceremony in Oslo on Thursday to stand by the United Nations commission she chaired, which concluded last year that Israel had committed genocide in Gaza.</description>
+      <pubDate>Thu, 10 Dec 2026 22:32:57 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-navi-pillay-defends-gaza-genocide-finding-nobel-peace-prize.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Wall Street Plunges as Dow Falls Nearly 1,600 Points on AI Financing Fears</title>
       <link>https://wireminute.com/s/wall-street-plunges-dow-falls-1600-ai-financing-fears.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 19:53:54 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-muslim-activist-sues-xai-grok-hijab-deepfakes.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Israeli Drone Strike Kills Girl and Man at Tent Camp in Northern Gaza</title>
-      <link>https://wireminute.com/s/israeli-drone-kills-girl-jabalia-tent-camp.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israeli-drone-kills-girl-jabalia-tent-camp.html</guid>
-      <description>A strike from an Israeli drone killed a young girl and a 35-year-old man at a camp sheltering displaced Palestinians in northern Gaza on Wednesday, hospital sources said, as a week-long storm left thousands of families in flooded tents.</description>
-      <pubDate>Wed, 09 Dec 2026 19:34:50 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israeli-drone-kills-girl-jabalia-tent-camp.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
