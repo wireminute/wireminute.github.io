@@ -5,13 +5,22 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:50:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:05:49 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Gunmen Kill Teacher and Abduct 25 Students in Raid on Nigerian School</title>
+      <title>Sindarov Dethrones Gukesh to Become World Chess Champion at 21</title>
+      <link>https://wireminute.com/s/sindarov-dethrones-gukesh-world-chess-champion.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/sindarov-dethrones-gukesh-world-chess-champion.html</guid>
+      <description>Uzbekistan&apos;s Javokhir Sindarov has taken the world chess crown from India&apos;s Gukesh Dommaraju, sealing the title match in Geneva with a draw in Game 13 on Thursday.</description>
+      <pubDate>Thu, 10 Dec 2026 21:05:49 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-sindarov-dethrones-gukesh-world-chess-champion.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Three Abducted Nigerian Students Rescued as Search Continues for 22 Others</title>
       <link>https://wireminute.com/s/gunmen-kill-teacher-abduct-25-students-nigeria-school.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/gunmen-kill-teacher-abduct-25-students-nigeria-school.html</guid>
-      <description>Armed men stormed a secondary school in central Nigeria, killing a teacher and abducting 25 students, police said, as security forces searched surrounding bushland for the children.</description>
+      <description>Three of the 25 students seized from a school in central Nigeria have been rescued, police said on Thursday, while joint security teams kept searching for the remaining 22 children.</description>
       <pubDate>Thu, 10 Dec 2026 20:50:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-teacher-abduct-25-students-nigeria-school.jpg" type="image/jpeg" />
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 06:06:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-tightens-iran-sanctions-economic-outcast.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>EU to Unveil &apos;Kill Switch&apos; Trade Weapon as China Tensions Test Fragile Truce</title>
-      <link>https://wireminute.com/s/eu-kill-switch-china-trade-package.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/eu-kill-switch-china-trade-package.html</guid>
-      <description>The European Union will on Wednesday unveil a sweeping package of trade defences, including a so-called kill switch that could shut foreign firms out of its market, as Brussels moves to cut its dependence on China and prepare for a possible trade war.</description>
-      <pubDate>Wed, 09 Dec 2026 05:42:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-eu-kill-switch-china-trade-package.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
