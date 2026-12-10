@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:47:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:33:31 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iraq Bans Grand Theft Auto VI, Threatening Sellers With $20,000 Fines</title>
+      <link>https://wireminute.com/s/iraq-bans-grand-theft-auto-vi-harmful-content.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iraq-bans-grand-theft-auto-vi-harmful-content.html</guid>
+      <description>Iraq has banned Grand Theft Auto VI, warning shops and sellers that distributing the record-breaking game could cost them 30 million Iraqi dinars, about $20,000, for each offence.</description>
+      <pubDate>Thu, 10 Dec 2026 03:33:31 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iraq-bans-grand-theft-auto-vi-harmful-content.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Rubio Urges Immediate 90-Day Ceasefire in Sudan to Let Aid Reach Civilians</title>
       <link>https://wireminute.com/s/rubio-calls-90-day-ceasefire-sudan.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 08 Dec 2026 23:02:15 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-pentagon-halts-ukraine-aid-shutdown-plan.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>China Secretly Tried US Seismologist on Spying Charge Ahead of Trump-Xi Meeting</title>
-      <link>https://wireminute.com/s/china-secret-trial-us-seismologist-youlin-chen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/china-secret-trial-us-seismologist-youlin-chen.html</guid>
-      <description>China held a secret one-day trial in October for Youlin Chen, a 54-year-old American seismologist charged with spying, despite repeated requests from President Donald Trump for his release, two US officials and Chen&apos;s wife have said.</description>
-      <pubDate>Tue, 08 Dec 2026 22:37:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-china-secret-trial-us-seismologist-youlin-chen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
