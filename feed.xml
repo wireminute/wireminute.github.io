@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:19:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:36:52 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FBI Hack Exposed Files on More Than 100,000 People, Including Judges and White House Staff</title>
+      <link>https://wireminute.com/s/fbi-hack-shinyhunters-100000-judges-white-house-staff.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fbi-hack-shinyhunters-100000-judges-white-house-staff.html</guid>
+      <description>Hackers who broke into the FBI in September stole data on more than 100,000 people, including security clearance files on White House staff, federal judges and congressional aides, a senior US lawmaker said on Thursday.</description>
+      <pubDate>Thu, 10 Dec 2026 23:36:52 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-fbi-hack-shinyhunters-100000-judges-white-house-staff.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>House Votes to End Iran War as Four Republicans Break With Trump</title>
       <link>https://wireminute.com/s/house-votes-end-iran-war-four-republicans-trump-rebuke.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 21:06:33 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-fed-raises-rates-quarter-point-december-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Putin Vows to Seize All of Zaporizhzhia as Russian General Says Troops Are Preparing to Storm the City</title>
-      <link>https://wireminute.com/s/putin-vows-seize-zaporizhzhia-russia-preparing-storm-city.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/putin-vows-seize-zaporizhzhia-russia-preparing-storm-city.html</guid>
-      <description>Russia&apos;s top general has told President Vladimir Putin that Russian troops are preparing to storm Zaporizhzhia, a major city in southern Ukraine, and that an operation to reach its outskirts is planned for this month.</description>
-      <pubDate>Wed, 09 Dec 2026 20:45:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-putin-vows-seize-zaporizhzhia-russia-preparing-storm-city.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
