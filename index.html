@@ -21013,7 +21013,7 @@ function saveCache(){
     var merged = allStories.slice(0, 120), keep = {};
     merged.forEach(function(s){ keep[s.id] = 1; });
     try {
-      var raw = localStorage.getItem("wm_cache_v13");
+      var raw = localStorage.getItem("wm_cache_v14");
       if (raw){
         var c = JSON.parse(raw);
         if (c && c.stories){
@@ -21023,7 +21023,7 @@ function saveCache(){
     } catch (e2) {}
     merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v7 (see dedupeNearDup) */
     merged.sort(function(a, b){ return b.time - a.time; });
-    localStorage.setItem("wm_cache_v13", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
+    localStorage.setItem("wm_cache_v14", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
     try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); localStorage.removeItem("wm_cache_v3"); localStorage.removeItem("wm_cache_v4"); localStorage.removeItem("wm_cache_v5"); localStorage.removeItem("wm_cache_v6"); localStorage.removeItem("wm_cache_v7"); localStorage.removeItem("wm_cache_v8"); localStorage.removeItem("wm_cache_v9"); localStorage.removeItem("wm_cache_v10"); localStorage.removeItem("wm_cache_v11"); localStorage.removeItem("wm_cache_v12"); } catch (e2) {}
   } catch (e) {}
 }
@@ -21045,8 +21045,9 @@ function bootData(){
   /* Watchdog fix 2026-12-09: cache key bumped v10 -> v11. The Dawn story 883ivg "Fact check: Viral video of Houthi missile strike on Riyadh's Kingdom Tower is AI-generated" was cached on devices with Dawn's feed photo — a blurred, pixelated night still from the viral video with a third-party "SAFREEN NEWS" watermark burned across it and a large red X — and NO photo credit (browser-verified live 2026-12-09 17:25-17:34 PKT; verified by eye from the downloaded file this run), because the IMAGE_OVERRIDES fix (sharp Commons night photo of the real Kingdom Centre Tower, Hamza A. Durrani CC BY-SA 4.0, credit required) only rides in the baked snapshot and saveCache merges the poisoned pre-fix cache copy back in on every load. Same pattern as the 2026-12-09 v10 bump: v11 invalidates the poisoned caches at once; the page falls back to the clean baked snapshot + guarded live fetch, and the snapshot copy (corrected photo + credit) wins over the live-feed copy by the snapshot-overrides rule. */
   /* Watchdog fix 2026-12-10: cache key bumped v11 -> v12. The Nipah story pto4en "Nipah virus outbreak kills five people in southern India" was cached on devices with NO photo (img ""), so its article hero rendered the red WireMinute branding placeholder (browser-verified live 2026-12-10 01:25-01:37 PKT), because the IMAGE_OVERRIDES fix (sharp Commons NIAID red-particle micrograph, credit required) only rides in the baked snapshot and saveCache merges the poisoned pre-fix cache copy back in on every load. The same bump also clears any cached copy of the future-dated Christmas Day iPlayer trailer (25 Dec 2026) that reached the snapshot before the ingest guard. Same pattern as the 2026-12-09 v10/v11 bumps: v12 invalidates the poisoned caches at once; the page falls back to the clean baked snapshot + guarded live fetch. */
   /* Watchdog fix 2026-12-10: cache key bumped v12 -> v13. The Serbia story 1brauyr "Serbia's students pick medical doctor as PM candidate" was cached on devices with NO photo (img ""), so its article hero rendered the red WireMinute branding placeholder (browser-verified live 2026-12-10 07:08-07:18 PKT), because the IMAGE_OVERRIDES fix (sharp Commons photo of the National Assembly building in Belgrade, Pudelek CC BY-SA 3.0, credit required) only rides in the baked snapshot and saveCache merges the poisoned pre-fix cache copy back in on every load. Same pattern as the 2026-12-10 v12 bump: v13 invalidates the poisoned caches at once; the page falls back to the clean baked snapshot + guarded live fetch, and the snapshot copy (corrected photo + credit) wins over the live-feed copy by the snapshot-overrides rule. */
+  /* Watchdog fix 2026-12-10: cache key bumped v13 -> v14. The Nipah story 1gep5w0 "Nipah virus outbreak in India kills five, nearly 700 quarantined" was cached on devices with NO photo (img ""), so its article hero rendered the red WireMinute branding placeholder (browser-verified live 2026-12-10 10:43-10:55 PKT), because the IMAGE_OVERRIDES fix (sharp Commons NIAID red-particle micrograph, credit required) only rides in the baked snapshot and saveCache merges the poisoned pre-fix cache copy back in on every load. Same pattern as the 2026-12-10 v13 bump: v14 invalidates the poisoned caches at once; the page falls back to the clean baked snapshot + guarded live fetch. The story had already rotated out of every configured feed by ~11:00 PKT, so it cannot re-enter from live fetch; the event stays covered by the Nipah hero story fbmdhv, the snapshot story 1iki3tt (green-particle micrograph + credit) and the Telangana original. */
   try {
-    var raw = localStorage.getItem("wm_cache_v13");
+    var raw = localStorage.getItem("wm_cache_v14");
     if (raw){
       var c = JSON.parse(raw);
       if (c && c.stories && c.stories.length && (c.at || 0) > snapAt){
