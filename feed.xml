@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:07:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:31:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Canada Launches Its First Foreign Spy Service as Carney Cuts Reliance on Washington</title>
+      <link>https://wireminute.com/s/canada-launches-first-foreign-spy-service-carney.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/canada-launches-first-foreign-spy-service-carney.html</guid>
+      <description>Canada has launched its first foreign intelligence service, Prime Minister Mark Carney announced on Thursday, closing a gap that had left it the only G7 country without its own overseas spy agency.</description>
+      <pubDate>Thu, 10 Dec 2026 20:31:40 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-canada-launches-first-foreign-spy-service-carney.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Death Toll From Ukrainian Strike on Russia&apos;s Taganrog Rises to 14, Nine Still Missing</title>
       <link>https://wireminute.com/s/ukrainian-strike-taganrog-death-toll-rises-14-nine-missing.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 03:41:48 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-uk-police-uncover-hundreds-online-drug-rape-networks.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Pelosi Bids Farewell to Congress After Nearly 40 Years With a Call to Put Children First</title>
-      <link>https://wireminute.com/s/pelosi-farewell-address-congress-40-years.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/pelosi-farewell-address-congress-40-years.html</guid>
-      <description>Nancy Pelosi, the first woman to serve as Speaker of the House, delivered her farewell address on the House floor on Tuesday, closing a congressional career of nearly 40 years with a call for lawmakers to pursue sweeping change for working families.</description>
-      <pubDate>Wed, 09 Dec 2026 03:17:16 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-pelosi-farewell-address-congress-40-years.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
