@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:33:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:22:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cyberattacks Hit Unemployment Systems in 17 US States as Benefit Portals Go Offline</title>
+      <link>https://wireminute.com/s/unemployment-systems-cyberattacks-17-states-portals-offline.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/unemployment-systems-cyberattacks-17-states-portals-offline.html</guid>
+      <description>Cyberattacks have hit unemployment insurance systems in at least 17 American states, forcing several states to take their benefit portals offline and prompting the United States Department of Labor to open a criminal investigation.</description>
+      <pubDate>Thu, 10 Dec 2026 05:22:21 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-unemployment-systems-cyberattacks-17-states-portals-offline.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>WHO Urges Six-Month Truce in DR Congo So Health Teams Can Reach Ebola Patients</title>
       <link>https://wireminute.com/s/who-calls-six-month-truce-dr-congo-ebola-outbreak.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 00:05:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-missile-hits-central-riyadh-kingdom-centre-warning.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Doctors Warn AI Chatbots Can Mislead as Families Blame ChatGPT for Sons&apos; Deaths</title>
-      <link>https://wireminute.com/s/doctors-warn-chatgpt-families-sons-deaths.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/doctors-warn-chatgpt-families-sons-deaths.html</guid>
-      <description>Senior doctors have warned that AI chatbots can give confident but wrong health advice, as the families of two teenagers say ChatGPT gave their sons dangerous guidance about drugs before they died.</description>
-      <pubDate>Tue, 08 Dec 2026 23:27:32 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-doctors-warn-chatgpt-families-sons-deaths.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
