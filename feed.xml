@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:43:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:12:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wall Street Plunges as Dow Falls Nearly 1,600 Points on AI Financing Fears</title>
+      <link>https://wireminute.com/s/wall-street-plunges-dow-falls-1600-ai-financing-fears.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/wall-street-plunges-dow-falls-1600-ai-financing-fears.html</guid>
+      <description>US shares suffered one of their worst days of the year on Thursday, with the Dow Jones Industrial Average dropping nearly 1,600 points as doubts about paying for the artificial intelligence boom collided with expectations of more interest rate rises.</description>
+      <pubDate>Thu, 10 Dec 2026 22:12:34 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-wall-street-plunges-dow-falls-1600-ai-financing-fears.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Ends Deportation Protections for Lebanese Nationals Despite War at Home</title>
       <link>https://wireminute.com/s/us-ends-deportation-protections-lebanese-nationals.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 19:34:50 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israeli-drone-kills-girl-jabalia-tent-camp.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>North Korea Missiles Fly Over 900 Kilometres on Second Day of Launches</title>
-      <link>https://wireminute.com/s/north-korea-fires-short-range-ballistic-missiles-east-sea.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/north-korea-fires-short-range-ballistic-missiles-east-sea.html</guid>
-      <description>North Korea fired several short-range ballistic missiles more than 900 kilometres into the sea off its east coast on Thursday, South Korea&apos;s military said, a second straight day of launches that prompted an emergency security meeting in Seoul.</description>
-      <pubDate>Wed, 09 Dec 2026 19:10:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-north-korea-fires-short-range-ballistic-missiles-east-sea.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
