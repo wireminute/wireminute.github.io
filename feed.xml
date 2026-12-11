@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:03:55 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mamdani Cheers Netanyahu&apos;s Exit but Says Gaza Comes First</title>
+      <link>https://wireminute.com/s/mamdani-welcomes-netanyahu-exit-gaza.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/mamdani-welcomes-netanyahu-exit-gaza.html</guid>
+      <description>New York Mayor Zohran Mamdani welcomed the end of Benjamin Netanyahu&apos;s time leading Israel on Friday, while insisting that stopping the war in Gaza matters more than who sits in the prime minister&apos;s chair.</description>
+      <pubDate>Fri, 11 Dec 2026 22:03:55 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-mamdani-welcomes-netanyahu-exit-gaza.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Punch, the Baby Monkey Who Clung to a Toy, Dies in Japan</title>
       <link>https://wireminute.com/s/punch-viral-baby-monkey-dies-japan-zoo.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 05:22:21 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-unemployment-systems-cyberattacks-17-states-portals-offline.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>WHO Urges Six-Month Truce in DR Congo So Health Teams Can Reach Ebola Patients</title>
-      <link>https://wireminute.com/s/who-calls-six-month-truce-dr-congo-ebola-outbreak.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/who-calls-six-month-truce-dr-congo-ebola-outbreak.html</guid>
-      <description>The head of the World Health Organization has asked the UN Security Council to demand truces of at least six months across the Democratic Republic of the Congo, saying fighting, not shortages, is now the biggest obstacle to stopping an Ebola outbreak that has killed more than 6,300 people.</description>
-      <pubDate>Thu, 10 Dec 2026 04:33:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-who-calls-six-month-truce-dr-congo-ebola-outbreak.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
