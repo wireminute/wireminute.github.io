@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:36:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:52:26 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nestle Confirms Cyberattack as Hackers Demand $80 Million Ransom</title>
+      <link>https://wireminute.com/s/nestle-confirms-cyberattack-hackers-demand-80-million-ransom.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nestle-confirms-cyberattack-hackers-demand-80-million-ransom.html</guid>
+      <description>Nestle has confirmed that intruders accessed company data covering employees as well as some consumers and partners, days after two criminal groups claimed to have stolen close to a million records and demanded $80 million.</description>
+      <pubDate>Thu, 10 Dec 2026 23:52:26 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-nestle-confirms-cyberattack-hackers-demand-80-million-ransom.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>FBI Hack Exposed Files on More Than 100,000 People, Including Judges and White House Staff</title>
       <link>https://wireminute.com/s/fbi-hack-shinyhunters-100000-judges-white-house-staff.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 21:24:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rubio-calls-zelenskyy-ungrateful.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Federal Reserve Raises Rates to 4%-4.25% and Signals More Hikes in 2027</title>
-      <link>https://wireminute.com/s/fed-raises-rates-quarter-point-december-2026.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/fed-raises-rates-quarter-point-december-2026.html</guid>
-      <description>The Federal Reserve has raised its benchmark interest rate by a quarter of a percentage point to a range of 4% to 4.25%, its second increase this year, as inflation stays well above its 2% target.</description>
-      <pubDate>Wed, 09 Dec 2026 21:06:33 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-fed-raises-rates-quarter-point-december-2026.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
