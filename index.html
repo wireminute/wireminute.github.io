@@ -21180,6 +21180,7 @@ function renderArticle(id, keepScroll){
   openArticleId = id;
   openArticleKey = s.title + "|" + (s.full || "") + "|" + (s.summary || "") + "|" + (s.img || "") + "|" + (s.credit || "");
   lastArticleMin = Math.floor((Date.now() - s.time.getTime()) / 60000);
+  syncNav(s.sec); /* watchdog fix 2026-12-11: nav highlight follows the open story's section, not the last home section */
   applyArticleMeta(s);
   var pts = keyPoints(s);
   var rel = ORIGINALS.concat(allStories).filter(function(r){ return r.sec === s.sec && r.id !== id; }).slice(0, 4);
@@ -21263,10 +21264,11 @@ function showHome(){
   document.getElementById("articleView").classList.add("hidden");
   document.getElementById("pageView").classList.add("hidden");
   document.querySelector("main.wrap").classList.remove("hidden");
+  syncNav();
 }
-function syncNav(){
+function syncNav(sec){
   var btns = document.querySelectorAll("#navRow button");
-  btns.forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-sec") === currentSec); });
+  btns.forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-sec") === (sec || currentSec)); });
 }
 
 /* ---------- Static pages: About / Privacy Policy / Contact ----------
@@ -21881,7 +21883,12 @@ document.getElementById("navRow").addEventListener("click", function(e){
   all.forEach(function(b){ b.classList.remove("active"); });
   btn.classList.add("active");
   currentSec = btn.getAttribute("data-sec");
-  if (openArticleId || openPage){ history.pushState(null, "", location.pathname + location.search); showHome(); }
+  /* Watchdog fix 2026-12-11: nav clicks never updated the hash, so a
+     stale #/section/<old> hash made the minute refresh's route() revert
+     the reader to the previous section (Health bounced back to Sports
+     live). Keep the hash in sync with the chosen section. */
+  history.pushState(null, "", location.pathname + location.search + (currentSec === "latest" ? "" : "#/section/" + currentSec));
+  if (openArticleId || openPage) showHome();
   render();
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
