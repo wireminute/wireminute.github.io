@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:03:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:22:26 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Flew $550 Million in Cash to Venezuela&apos;s Central Bank</title>
+      <link>https://wireminute.com/s/us-flew-550-million-cash-venezuela-central-bank.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-flew-550-million-cash-venezuela-central-bank.html</guid>
+      <description>The United States sent $550 million in physical banknotes to Venezuela&apos;s central bank between July and September, drawn from oil money Washington has controlled since Nicolas Maduro was seized in January.</description>
+      <pubDate>Fri, 11 Dec 2026 22:22:26 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-flew-550-million-cash-venezuela-central-bank.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mamdani Cheers Netanyahu&apos;s Exit but Says Gaza Comes First</title>
       <link>https://wireminute.com/s/mamdani-welcomes-netanyahu-exit-gaza.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 19:06:21 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-putin-warns-europe-nuclear-arsenal-kaliningrad.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cyberattacks Hit Unemployment Systems in 17 US States as Benefit Portals Go Offline</title>
-      <link>https://wireminute.com/s/unemployment-systems-cyberattacks-17-states-portals-offline.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/unemployment-systems-cyberattacks-17-states-portals-offline.html</guid>
-      <description>Cyberattacks have hit unemployment insurance systems in at least 17 American states, forcing several states to take their benefit portals offline and prompting the United States Department of Labor to open a criminal investigation.</description>
-      <pubDate>Thu, 10 Dec 2026 05:22:21 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-unemployment-systems-cyberattacks-17-states-portals-offline.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
