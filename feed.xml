@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:37:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:50:22 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Half a Million Ryanair Passengers Hit by Data Breach at Payments Firm</title>
+      <link>https://wireminute.com/s/ryanair-data-breach-500000-passengers-apexx.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ryanair-data-breach-500000-passengers-apexx.html</guid>
+      <description>Ryanair has confirmed that a breach at one of its payment service providers exposed the personal details of about 500,000 passengers, although no payment information was taken.</description>
+      <pubDate>Fri, 11 Dec 2026 22:50:22 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-ryanair-data-breach-500000-passengers-apexx.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Holds Saudi Nuclear Deal Until Riyadh Recognises Israel</title>
       <link>https://wireminute.com/s/trump-holds-saudi-nuclear-deal-israel-normalization.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 19:33:26 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-south-korea-impeaches-chief-justice-jo-hee-de-first-time.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Chinese Code Found in US Air Force Software Platform as Cyber Command Breach Probed</title>
-      <link>https://wireminute.com/s/foreign-adversary-hacks-us-cyber-command-networks.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/foreign-adversary-hacks-us-cyber-command-networks.html</guid>
-      <description>The US Air Force has restricted access to Platform One, the system it uses to deliver vetted software to military units and weapons programmes, after a security firm found Chinese-made code inside some of its approved software bundles, two people familiar with the matter said on Thursday.</description>
-      <pubDate>Thu, 10 Dec 2026 19:20:23 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-foreign-adversary-hacks-us-cyber-command-networks.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
