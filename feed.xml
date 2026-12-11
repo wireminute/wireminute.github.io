@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:52:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:17:02 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Named Honorary FBI Special Agent Despite 34 Felony Convictions</title>
+      <link>https://wireminute.com/s/trump-honorary-fbi-special-agent-34-felony-convictions.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-honorary-fbi-special-agent-34-felony-convictions.html</guid>
+      <description>FBI Director Kash Patel has named President Donald Trump an honorary special agent at a graduation ceremony in Quantico, Virginia, even though the bureau bars applicants with any felony conviction and Trump has 34.</description>
+      <pubDate>Fri, 11 Dec 2026 00:17:02 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-honorary-fbi-special-agent-34-felony-convictions.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nestle Confirms Cyberattack as Hackers Demand $80 Million Ransom</title>
       <link>https://wireminute.com/s/nestle-confirms-cyberattack-hackers-demand-80-million-ransom.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 21:46:35 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-hargreaves-lansdown-cyber-attack-ni-numbers-stolen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rubio Calls Zelenskyy &apos;Ungrateful&apos; and Urges Him to Show Gratitude to US</title>
-      <link>https://wireminute.com/s/rubio-calls-zelenskyy-ungrateful.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rubio-calls-zelenskyy-ungrateful.html</guid>
-      <description>US Secretary of State Marco Rubio has called Volodymyr Zelenskyy &apos;ungrateful&apos; for saying President Donald Trump does not want Ukraine to win its war with Russia, telling the Ukrainian leader that only appreciation and gratitude should come from Kyiv.</description>
-      <pubDate>Wed, 09 Dec 2026 21:24:57 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-rubio-calls-zelenskyy-ungrateful.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
