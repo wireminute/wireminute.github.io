@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:07:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:36:33 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says Putin Agreed Two Holiday Ceasefires in Ukraine as Bus Strikes Kill 25</title>
+      <link>https://wireminute.com/s/trump-putin-holiday-ceasefires-ukraine-prisoner-swap.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-putin-holiday-ceasefires-ukraine-prisoner-swap.html</guid>
+      <description>President Donald Trump said on Friday that Russian President Vladimir Putin had agreed to two short holiday ceasefires in Ukraine and a prisoner exchange of 3,404 people, even as Russian strikes on buses in the southern city of Zaporizhzhia killed at least 25 people the same day.</description>
+      <pubDate>Fri, 11 Dec 2026 19:36:33 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-putin-holiday-ceasefires-ukraine-prisoner-swap.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Netflix Lands US Rights to 2030 and 2034 Men’s World Cups in Near $4 Billion Deal</title>
       <link>https://wireminute.com/s/netflix-us-rights-2030-2034-mens-world-cups.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 01:00:08 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-andrew-tate-four-new-uk-sex-charges-15-year-old-girl.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>TikTok Becomes First Platform Fined Under Australia&apos;s Under-16 Social Media Ban</title>
-      <link>https://wireminute.com/s/australia-fines-tiktok-first-penalty-teen-social-media-ban.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/australia-fines-tiktok-first-penalty-teen-social-media-ban.html</guid>
-      <description>Australia has fined TikTok A$364,000 (US$240,000) for failing to hand over documents about its compliance with the country&apos;s under-16 social media ban, the first penalty issued under the world-first law as it completes its first year.</description>
-      <pubDate>Thu, 10 Dec 2026 00:29:20 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-australia-fines-tiktok-first-penalty-teen-social-media-ban.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
