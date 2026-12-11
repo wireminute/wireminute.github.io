@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:17:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:47:56 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gaza Storm Kills Five, Including 11-Day-Old Baby, as 120,000 Tents Flood</title>
+      <link>https://wireminute.com/s/gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.html</guid>
+      <description>Five Palestinians, including an 11-day-old baby who died of hypothermia, were killed on Thursday as heavy rain and strong winds flooded tens of thousands of tents sheltering displaced families across Gaza.</description>
+      <pubDate>Fri, 11 Dec 2026 00:47:56 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Named Honorary FBI Special Agent Despite 34 Felony Convictions</title>
       <link>https://wireminute.com/s/trump-honorary-fbi-special-agent-34-felony-convictions.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 09 Dec 2026 22:08:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-thailand-cambodia-border-war-f16-airstrikes-ceasefire-collapses.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hackers Steal National Insurance Numbers in Attack on Hargreaves Lansdown</title>
-      <link>https://wireminute.com/s/hargreaves-lansdown-cyber-attack-ni-numbers-stolen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hargreaves-lansdown-cyber-attack-ni-numbers-stolen.html</guid>
-      <description>Hackers have stolen National Insurance numbers and other personal details of clients of Hargreaves Lansdown, Britain&apos;s biggest investment platform, in a cyber attack the firm says it has now contained.</description>
-      <pubDate>Wed, 09 Dec 2026 21:46:35 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-hargreaves-lansdown-cyber-attack-ni-numbers-stolen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
