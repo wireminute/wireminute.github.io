@@ -21204,6 +21204,16 @@ function renderArticle(id, keepScroll){
   var normPt = function(p){ return p.replace(/\s+/g, " ").trim(); };
   var kpDup = pts.length === 1 && !!pts[0] && !!normBody && (normBody === normPt(pts[0]) || normBody.indexOf(normPt(pts[0])) === 0 || normPt(pts[0]).indexOf(normBody) === 0);
   var kpHtml = kpDup ? "" : '<div class="keypoints"><h3>Key points</h3><ul>' + pts.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join("") + '</ul></div>';
+  /* Watchdog fix 2026-12-11: feed bodies can end with credit/writer
+     lines ("Header art by ...", "The writer is ...") rendered as
+     ordinary body text. Pull those trailing meta lines out of the
+     body and render them small/muted at the article's very end,
+     with any licence credit (below) still last. */
+  var bodyParas = (s.original && s.body) ? s.body.slice() : (bodyText ? bodyText.split(/\n\s*\n/).filter(function(p){ return p.trim(); }) : []);
+  var tailMeta = [];
+  while (bodyParas.length > 1 && /^(header art|photo|photograph|illustration|image|artwork)\s+(by|:)|^the writer is\b/i.test(bodyParas[bodyParas.length - 1].trim())) tailMeta.unshift(bodyParas.pop().trim());
+  var bodyHtml = ((s.original && s.body) ? '<p class="lede">' + esc(s.lede) + '</p>' : '') + bodyParas.map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("");
+  var tailMetaHtml = tailMeta.map(function(p){ return '<p class="imgcredit">' + esc(p) + '</p>'; }).join("");
   var html =
     '<article class="art">' +
     '<h2 class="art-title">' + esc(s.title) + '</h2>' +
@@ -21214,7 +21224,7 @@ function renderArticle(id, keepScroll){
     '<span class="time" id="shareMsgTop"></span>' +
     '</div>' +
     '<img class="art-hero" loading="eager" decoding="async" src="' + esc(s.img || PLACEHOLDER) + '" alt="' + esc(s.title) + '" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER + '\'">' +
-    (s.original && s.body ? '<p class="lede">' + esc(s.lede) + '</p>' + s.body.map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("") : (bodyText ? bodyText.split(/\n\s*\n/).map(function(p){ return '<p class="full">' + esc(p) + '</p>'; }).join("") : '')) +
+    bodyHtml +
     kpHtml +
     '<div class="art-actions"><button type="button" id="shareBtn">Share this story</button><span class="time" id="shareMsg"></span></div>' +
     '<div class="share-row" aria-label="Share this story"><span class="share-label">Share:</span>' +
@@ -21226,6 +21236,7 @@ function renderArticle(id, keepScroll){
        Watchdog fix 2026-11-21: Public Domain / CC0 photos show NO credit
        line at all (owner rule) — a credit string naming PD/CC0 is data
        drift, never render it, even if it slips into the embed. */
+    tailMetaHtml +
     (s.credit && !/public domain|CC0/i.test(s.credit) ? '<p class="imgcredit">' + esc(s.credit) + '</p>' : '') +
     '</article>';
   if (rel.length){
