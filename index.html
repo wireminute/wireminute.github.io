@@ -20276,6 +20276,25 @@ function cleanBodyText(raw){
      dateline sentence itself survives without the outlet name. */
   s = s.replace(new RegExp("^_+\\s*(?:" + PUBLISHER_ALT + ")\\b\\s*", "i"), "");
   s = scrubPublisherSentences(s);
+  /* Watchdog fix 2026-12-11: the 2026-12-10 one-sentence fallback in
+     scrubPublisherSentences strips only the outlet name, leaving a
+     grammar hole where the name stood - live lead article 3e6vys read
+     "Sources tell the that the Ukrainian general was killed..." (the
+     stripped name sat between "the" and "that"). Repair the dangling
+     fragments a stripped attribution leaves behind. Runs here, not in
+     the fallback, so already-stripped cached/snapshot copies heal at
+     hydration too. "the that" is never legitimate English; a bare
+     article/preposition before punctuation is always a remnant. */
+  s = s.replace(/\btells the that\b/gi, "says that")
+       .replace(/\btell the that\b/gi, "say that")
+       .replace(/\btold the that\b/gi, "said that")
+       .replace(/\bthe that\b/gi, "that")
+       .replace(/\baccording to (?:the )?(?=[,.!?;:])/gi, "")
+       .replace(/\b(?:by|to|from|for|with|via) (?:the )?(?=[,.!?;:])/gi, "")
+       .replace(/\b(?:the|a|an) (?=[,.!?;:])/gi, "")
+       .replace(/,\s*,/g, ",").replace(/,\s*([.!?])/g, "$1")
+       .replace(/[ \t]+([,.!?;:])/g, "$1")
+       .replace(/[ \t]+/g, " ").trim();
   if (!s || isJunkText(s)) return "";
   /* Watchdog fix 2026-11-28: restore the paragraph breaks marked by
      stripMarkupOnce (see above) as real breaks, so feed articles render
