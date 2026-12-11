@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:05:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:29:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthis Order Evacuation of Jeddah Port and Riyadh Financial Towers</title>
+      <link>https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</guid>
+      <description>Yemen’s Houthis have told people to leave Saudi Arabia’s Jeddah port and towers in Riyadh’s financial district at once, warning that both places face planned military operations.</description>
+      <pubDate>Fri, 11 Dec 2026 21:29:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-order-evacuation-jeddah-port-riyadh-financial-towers.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>One Dead, One Hurt as Suspected Gunman Is Killed at Milwaukee Islamic Center</title>
       <link>https://wireminute.com/s/milwaukee-islamic-center-shooting-gunman-killed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 03:33:31 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iraq-bans-grand-theft-auto-vi-harmful-content.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sudan Army Chief Rejects Imposed Truce After US Call for 90-Day Pause</title>
-      <link>https://wireminute.com/s/rubio-calls-90-day-ceasefire-sudan.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rubio-calls-90-day-ceasefire-sudan.html</guid>
-      <description>Sudan army chief Abdel Fattah al-Burhan has rejected any truce imposed from outside, a day after Washington urged an immediate 90-day humanitarian ceasefire to let aid reach civilians.</description>
-      <pubDate>Thu, 10 Dec 2026 02:47:51 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-rubio-calls-90-day-ceasefire-sudan.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
