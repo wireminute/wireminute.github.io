@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:50:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:12:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Maryland Becomes First US State to Declare Emergency Over AI Cyberattacks</title>
+      <link>https://wireminute.com/s/maryland-first-state-emergency-ai-cyberattacks-unemployment.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/maryland-first-state-emergency-ai-cyberattacks-unemployment.html</guid>
+      <description>Maryland has become the first American state to declare a state of emergency over artificial intelligence driven cyberattacks, after intrusions forced its unemployment benefits portal offline.</description>
+      <pubDate>Fri, 11 Dec 2026 23:12:13 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-maryland-first-state-emergency-ai-cyberattacks-unemployment.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Half a Million Ryanair Passengers Hit by Data Breach at Payments Firm</title>
       <link>https://wireminute.com/s/ryanair-data-breach-500000-passengers-apexx.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 20:07:31 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ukrainian-strike-taganrog-death-toll-rises-14-nine-missing.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>South Korea Impeaches Its Chief Justice for the First Time in History</title>
-      <link>https://wireminute.com/s/south-korea-impeaches-chief-justice-jo-hee-de-first-time.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/south-korea-impeaches-chief-justice-jo-hee-de-first-time.html</guid>
-      <description>South Korea&apos;s parliament voted on Thursday to impeach Supreme Court Chief Justice Jo Hee-de, the first time a chief justice has been impeached in the country&apos;s constitutional history, suspending him from duty and sending his fate to the Constitutional Court.</description>
-      <pubDate>Thu, 10 Dec 2026 19:33:26 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-south-korea-impeaches-chief-justice-jo-hee-de-first-time.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
