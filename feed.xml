@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:26:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:50:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Passport Details for Harry, Meghan, Modi and Altman Posted After Six-Country Hack</title>
+      <link>https://wireminute.com/s/harry-meghan-modi-altman-passport-details-posted-six-country-hack.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/harry-meghan-modi-altman-passport-details-posted-six-country-hack.html</guid>
+      <description>A security researcher says flaws in border systems run by six governments let him reach travel records for millions of people, and partly blurred passport pages for royals, presidents and technology chiefs have now appeared online.</description>
+      <pubDate>Fri, 11 Dec 2026 20:50:44 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-harry-meghan-modi-altman-passport-details-posted-six-country-hack.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>2027 Women&apos;s World Cup Draw Sets Brazil Opener and US Test Against Sweden</title>
       <link>https://wireminute.com/s/womens-world-cup-2027-draw-brazil-new-zealand-opener-us-sweden.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 02:46:51 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-top-commander-warned-white-house-iran-war-planning.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Diana&apos;s &apos;Revenge Dress&apos; Fetches Record $7.2 Million at New York Auction</title>
-      <link>https://wireminute.com/s/princess-diana-revenge-dress-record-7-2-million-auction.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/princess-diana-revenge-dress-record-7-2-million-auction.html</guid>
-      <description>Princess Diana&apos;s famous black &apos;revenge dress&apos; has sold at auction in New York for $7.2 million, the highest price ever paid for a garment, after a 15-minute contest between about 10 bidders.</description>
-      <pubDate>Thu, 10 Dec 2026 02:05:49 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-princess-diana-revenge-dress-record-7-2-million-auction.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
