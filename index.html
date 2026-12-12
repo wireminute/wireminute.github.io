@@ -20646,6 +20646,13 @@ function cleanText(raw){
   s = s.replace(/\bGlasnerpraises\b/g, "Glasner praises");
   s = s.replace(/\bperfomance\b/g, "performance");
   s = s.replace(/\bstriker Igor Thiago\b/g, "striker Igor Jesus");
+  /* Known source typo (watchdog 2026-12-12): Dawn's own feed description
+     for the Mojtaba Khamenei story opens "ranian Supreme Leader..." —
+     the initial "I" is missing in the feed itself, so the lead standfirst
+     and article first line rendered "ranian..." live. "ranian" is not an
+     English word; restore the capitalised demonym only in this exact
+     phrase. Fix the word, never the story. */
+  s = s.replace(/\branian Supreme Leader\b/g, "Iranian Supreme Leader");
   return s;
 }
 function stripTags(html){ return cleanText(html); }
