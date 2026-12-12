@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:31:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:49:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Barcelona Thrash Malaga 6-0 to Move 11 Points Clear at Top of La Liga</title>
+      <link>https://wireminute.com/s/barcelona-thrash-malaga-6-0-11-points-clear-la-liga.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/barcelona-thrash-malaga-6-0-11-points-clear-la-liga.html</guid>
+      <description>Barcelona produced another ruthless attacking display on Saturday, sweeping aside winless Malaga 6-0 away from home to stretch their lead at the top of La Liga to 11 points.</description>
+      <pubDate>Sat, 12 Dec 2026 22:49:03 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-barcelona-thrash-malaga-6-0-11-points-clear-la-liga.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Social Security Agency Cuts State Jobless Links as Cyberattacks Spread</title>
       <link>https://wireminute.com/s/social-security-cuts-state-unemployment-links-cyberattacks.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 20:26:24 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-womens-world-cup-2027-draw-brazil-new-zealand-opener-us-sweden.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Grand Theft Auto VI Wins Game of the Year and Eight Trophies in Record Awards Night</title>
-      <link>https://wireminute.com/s/gta-vi-wins-game-of-the-year-eight-trophies.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gta-vi-wins-game-of-the-year-eight-trophies.html</guid>
-      <description>Grand Theft Auto VI has been crowned Game of the Year, capping a dominant awards night in Los Angeles in which the open-world blockbuster collected eight trophies and gave its maker a first win in the top category.</description>
-      <pubDate>Fri, 11 Dec 2026 20:10:13 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-gta-vi-wins-game-of-the-year-eight-trophies.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
