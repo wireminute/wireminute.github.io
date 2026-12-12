@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:29:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:54:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Somali Army Helicopter Crashes After Engine Fault, Killing All 13 Aboard</title>
+      <link>https://wireminute.com/s/somali-army-helicopter-crash-kills-13-baidoa.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/somali-army-helicopter-crash-kills-13-baidoa.html</guid>
+      <description>A Somali National Army helicopter crashed in the south of the country on Friday after its pilot reported an engine problem, killing all 13 people on board, the defence ministry said.</description>
+      <pubDate>Sat, 12 Dec 2026 00:54:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-somali-army-helicopter-crash-kills-13-baidoa.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>More Than 100 Killed as Houthis Tighten Siege on Yemen&apos;s Taiz</title>
       <link>https://wireminute.com/s/more-than-100-killed-taiz-houthi-siege-yemen.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 21:18:43 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-nvidia-keep-ownership-ai-systems-stop-chip-smuggling.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sindarov Dethrones Gukesh to Become World Chess Champion at 21</title>
-      <link>https://wireminute.com/s/sindarov-dethrones-gukesh-world-chess-champion.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sindarov-dethrones-gukesh-world-chess-champion.html</guid>
-      <description>Uzbekistan&apos;s Javokhir Sindarov has taken the world chess crown from India&apos;s Gukesh Dommaraju, sealing the title match in Geneva with a draw in Game 13 on Thursday.</description>
-      <pubDate>Thu, 10 Dec 2026 21:05:49 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-sindarov-dethrones-gukesh-world-chess-champion.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
