@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:28:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:45:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anthony Joshua Beats Tyson Fury to Become Three Time Heavyweight Champion</title>
+      <link>https://wireminute.com/s/anthony-joshua-beats-tyson-fury-majority-decision-cardiff.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/anthony-joshua-beats-tyson-fury-majority-decision-cardiff.html</guid>
+      <description>Anthony Joshua finally settled a decade of talk with Tyson Fury, winning a majority decision in Cardiff to claim the vacant WBA super heavyweight title and become a world champion for the third time.</description>
+      <pubDate>Sat, 12 Dec 2026 19:45:47 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-anthony-joshua-beats-tyson-fury-majority-decision-cardiff.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Serbia Declares Mourning After Explosives Factory Blasts Kill 11 and Injure 1,772</title>
       <link>https://wireminute.com/s/serbia-explosives-factory-blasts-baric-11-killed-1772-injured.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 23:19:56 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-house-votes-end-iran-war-four-republicans-trump-rebuke.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Luigi Mangione Must Face State Murder Trial Despite Federal Guilty Plea, Judge Rules</title>
-      <link>https://wireminute.com/s/luigi-mangione-state-murder-trial-double-jeopardy-rejected.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/luigi-mangione-state-murder-trial-double-jeopardy-rejected.html</guid>
-      <description>A New York judge has refused to throw out the state murder case against Luigi Mangione, clearing the way for a second trial over the killing of health insurance chief Brian Thompson even though Mangione has already pleaded guilty in federal court.</description>
-      <pubDate>Thu, 10 Dec 2026 22:45:56 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-luigi-mangione-state-murder-trial-double-jeopardy-rejected.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
