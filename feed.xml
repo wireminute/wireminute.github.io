@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:40:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:56:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Haaland Misses Late Winner as Manchester City and Chelsea Draw 3-3 in Six-Goal Thriller</title>
+      <link>https://wireminute.com/s/manchester-city-chelsea-3-3-haaland-misses-late-winner.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/manchester-city-chelsea-3-3-haaland-misses-late-winner.html</guid>
+      <description>Erling Haaland scored but then missed a golden stoppage-time chance to win it as Manchester City and Chelsea shared six goals in a chaotic 3-3 Premier League draw at the Etihad Stadium on Saturday.</description>
+      <pubDate>Sat, 12 Dec 2026 20:56:47 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-manchester-city-chelsea-3-3-haaland-misses-late-winner.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Gaza Doctors Deliver Baby Alive After Israeli Strike Kills His Parents in Their Tent</title>
       <link>https://wireminute.com/s/gaza-baby-delivered-alive-parents-killed-israeli-strike-mawasi.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 00:47:56 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Named Honorary FBI Special Agent Despite 34 Felony Convictions</title>
-      <link>https://wireminute.com/s/trump-honorary-fbi-special-agent-34-felony-convictions.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-honorary-fbi-special-agent-34-felony-convictions.html</guid>
-      <description>FBI Director Kash Patel has named President Donald Trump an honorary special agent at a graduation ceremony in Quantico, Virginia, even though the bureau bars applicants with any felony conviction and Trump has 34.</description>
-      <pubDate>Fri, 11 Dec 2026 00:17:02 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-honorary-fbi-special-agent-34-felony-convictions.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
