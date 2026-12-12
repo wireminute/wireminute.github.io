@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:56:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:26:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Prosecutors Demand Life in Prison for Mangione, Calling CEO Killing Akin to Terrorism</title>
+      <link>https://wireminute.com/s/prosecutors-seek-life-sentence-mangione-terrorism-comparison.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/prosecutors-seek-life-sentence-mangione-terrorism-comparison.html</guid>
+      <description>Federal prosecutors have urged a judge to sentence Luigi Mangione to life in prison for killing UnitedHealthcare chief Brian Thompson, arguing the shooting was politically motivated violence closer to terrorism than an ordinary murder.</description>
+      <pubDate>Sat, 12 Dec 2026 21:26:03 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-prosecutors-seek-life-sentence-mangione-terrorism-comparison.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Haaland Misses Late Winner as Manchester City and Chelsea Draw 3-3 in Six-Goal Thriller</title>
       <link>https://wireminute.com/s/manchester-city-chelsea-3-3-haaland-misses-late-winner.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 01:16:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-bars-ships-israeli-ports-hormuz-24-months-2027.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gaza Storm Kills Five, Including 11-Day-Old Baby, as 120,000 Tents Flood</title>
-      <link>https://wireminute.com/s/gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.html</guid>
-      <description>Five Palestinians, including an 11-day-old baby who died of hypothermia, were killed on Thursday as heavy rain and strong winds flooded tens of thousands of tents sheltering displaced families across Gaza.</description>
-      <pubDate>Fri, 11 Dec 2026 00:47:56 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-storm-kills-five-infant-hypothermia-120000-tents-flooded.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
