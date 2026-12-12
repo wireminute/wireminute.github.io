@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:26:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:45:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Belgium Government Collapses as De Wever Quits Over Budget Deadlock</title>
+      <link>https://wireminute.com/s/belgium-government-collapses-de-wever-resigns-budget-deadlock.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/belgium-government-collapses-de-wever-resigns-budget-deadlock.html</guid>
+      <description>Belgium was left with a caretaker administration on Saturday after Prime Minister Bart De Wever resigned and King Philippe accepted, ending months of coalition wrangling over how to repair the country&apos;s finances.</description>
+      <pubDate>Sat, 12 Dec 2026 21:45:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-belgium-government-collapses-de-wever-resigns-budget-deadlock.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Prosecutors Demand Life in Prison for Mangione, Calling CEO Killing Akin to Terrorism</title>
       <link>https://wireminute.com/s/prosecutors-seek-life-sentence-mangione-terrorism-comparison.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 02:35:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rushdie-attacker-hadi-matar-10-more-years-hezbollah.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Says Ships That Dock in Israel Will Be Barred From Hormuz for Two Years</title>
-      <link>https://wireminute.com/s/iran-bars-ships-israeli-ports-hormuz-24-months-2027.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-bars-ships-israeli-ports-hormuz-24-months-2027.html</guid>
-      <description>Iran has announced that any vessel calling at an Israeli port from 1 January 2027 will be barred from passing through the Strait of Hormuz for 24 months, extending its pressure on shipping through the world&apos;s most important oil chokepoint.</description>
-      <pubDate>Fri, 11 Dec 2026 01:16:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-bars-ships-israeli-ports-hormuz-24-months-2027.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
