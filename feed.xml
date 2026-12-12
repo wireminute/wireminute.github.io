@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:40:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:12:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Milwaukee Mosque Shooting Was a Targeted Attack, Police Say</title>
+      <link>https://wireminute.com/s/milwaukee-islamic-center-shooting-gunman-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/milwaukee-islamic-center-shooting-gunman-killed.html</guid>
+      <description>Police in Milwaukee say the gunman who killed a worshipper outside an Islamic centre on Friday carried out a targeted attack on the Muslim community, and was stopped by an armed man at the scene before he could get inside.</description>
+      <pubDate>Sat, 12 Dec 2026 00:12:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-milwaukee-islamic-center-shooting-gunman-killed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Outside Modi&apos;s Toronto Rally, Sikh Protesters Put a Murder Case Back in the Spotlight</title>
       <link>https://wireminute.com/s/sikh-protesters-modi-toronto-rally-nijjar-accountability.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 20:50:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-teacher-abduct-25-students-nigeria-school.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Canada Launches Its First Foreign Spy Service as Carney Cuts Reliance on Washington</title>
-      <link>https://wireminute.com/s/canada-launches-first-foreign-spy-service-carney.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/canada-launches-first-foreign-spy-service-carney.html</guid>
-      <description>Canada has launched its first foreign intelligence service, Prime Minister Mark Carney announced on Thursday, closing a gap that had left it the only G7 country without its own overseas spy agency.</description>
-      <pubDate>Thu, 10 Dec 2026 20:31:40 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-canada-launches-first-foreign-spy-service-carney.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
