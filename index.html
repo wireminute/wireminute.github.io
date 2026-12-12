@@ -20946,7 +20946,17 @@ function sameImgNearDup(a, ta, b, tb){
   }
   for (i = 0; i < ka.length; i++) if (tb[ka[i]]) inter++;
   var small = Math.min(ka.length, kb.length);
-  return inter >= 3 && inter / small >= 0.6;
+  if (inter >= 3 && inter / small >= 0.6) return true;
+  /* Watchdog fix 2026-12-12 (08:57 PKT run, human-eye pass): the same IMF
+     building photo sat under two headlines on the homepage and Facebook
+     ("IMF approves $1.2bn disbursement for Pakistan, urges reform
+     momentum..." vs "IMF board clears $1.2bn disbursement for Pakistan
+     under two programmes", browser-verified ~09:00 PKT) - 5 shared
+     content words but only 0.5 of the shorter title, under the 0.6 bar.
+     Identical photo + identical figures in both titles + >=5 shared
+     words covering >= half the shorter title is the same story reworded;
+     the figures guard above already refuses conflicting numbers. */
+  return na.length > 0 && nb.length > 0 && inter >= 5 && inter / small >= 0.5;
 }
 function dedupeNearDup(list){
   var kept = [], keptTokens = [], origIds = {};
@@ -20959,7 +20969,7 @@ function dedupeNearDup(list){
         if (storyBetter(s, kept[k])){ kept[k] = s; keptTokens[k] = tt; }
         return;
       }
-      for (k = 0; k < origTokens.length; k++) if (tokensNearDup(tt, origTokens[k])) return;
+      for (k = 0; k < origTokens.length; k++) if (tokensNearDup(tt, origTokens[k]) || sameImgNearDup(s, tt, ORIGINALS[k], origTokens[k])) return;
     }
     keptTokens.push(tt); kept.push(s);
   });
@@ -21974,7 +21984,7 @@ function saveCache(){
     var merged = allStories.slice(0, 120), keep = {};
     merged.forEach(function(s){ keep[s.id] = 1; });
     try {
-      var raw = localStorage.getItem("wm_cache_v40");
+      var raw = localStorage.getItem("wm_cache_v41");
       if (raw){
         var c = JSON.parse(raw);
         if (c && c.stories){
@@ -21984,7 +21994,7 @@ function saveCache(){
     } catch (e2) {}
     merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v7 (see dedupeNearDup) */
     merged.sort(function(a, b){ return b.time - a.time; });
-    localStorage.setItem("wm_cache_v40", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
+    localStorage.setItem("wm_cache_v41", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
     try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); localStorage.removeItem("wm_cache_v3"); localStorage.removeItem("wm_cache_v4"); localStorage.removeItem("wm_cache_v5"); localStorage.removeItem("wm_cache_v6"); localStorage.removeItem("wm_cache_v7"); localStorage.removeItem("wm_cache_v8"); localStorage.removeItem("wm_cache_v9"); localStorage.removeItem("wm_cache_v10"); localStorage.removeItem("wm_cache_v11"); localStorage.removeItem("wm_cache_v12"); localStorage.removeItem("wm_cache_v13"); localStorage.removeItem("wm_cache_v14"); localStorage.removeItem("wm_cache_v15"); localStorage.removeItem("wm_cache_v16"); localStorage.removeItem("wm_cache_v22"); localStorage.removeItem("wm_cache_v23"); localStorage.removeItem("wm_cache_v24"); localStorage.removeItem("wm_cache_v25"); localStorage.removeItem("wm_cache_v26"); localStorage.removeItem("wm_cache_v27"); localStorage.removeItem("wm_cache_v28"); localStorage.removeItem("wm_cache_v29"); localStorage.removeItem("wm_cache_v30"); localStorage.removeItem("wm_cache_v31"); localStorage.removeItem("wm_cache_v32"); localStorage.removeItem("wm_cache_v33"); localStorage.removeItem("wm_cache_v38"); localStorage.removeItem("wm_cache_v39"); } catch (e2) {}
   } catch (e) {}
 }
@@ -22020,8 +22030,9 @@ function bootData(){
   /* Watchdog fix 2026-12-11 (20:42 PKT run): cache v31->v32. Ebola story sh1cr2 hero was red brand card (no img) and inquest story 1cy48a2 hero soft/blurry; IMAGE_OVERRIDES_BY_TITLE fixes (DFID PPE photo CC BY 2.0; Blogtrepreneur gavel CC BY 2.0, credits required) ride in baked snapshot, v32 invalidates poisoned caches. */
   /* Watchdog fix 2026-12-11 (23:42 PKT run): cache v34->v35. SBCA Karachi crane story 1x5oi6y hero was a pixelated pillarboxed video still; IMAGE_OVERRIDES fix (sharp Commons Karachi skyline, CC0, no credit) rides in baked snapshot, bump clears poisoned device caches. */
   /* Watchdog fix 2026-12-12 (08:27 PKT run): cache v39->v40. "Joshua weighs in at career-heaviest for Fury showdown" homepage grid image was a black/yellow BREAKING placeholder (browser-verified 08:28-08:33 PKT); IMAGE_OVERRIDES_BY_TITLE fix (sharp Commons Anthony Joshua Wembley 2017 photo, CC BY-SA 4.0, credit required) rides in baked snapshot, v40 invalidates poisoned caches. */
+  /* Watchdog fix 2026-12-12 (08:57 PKT run): cache v40->v41. Duplicate IMF photo/headline twins (see sameImgNearDup) were cached on devices; v41 invalidates poisoned caches so the dedupe fix applies at once. */
   try {
-    var raw = localStorage.getItem("wm_cache_v40");
+    var raw = localStorage.getItem("wm_cache_v41");
     if (raw){
       var c = JSON.parse(raw);
       if (c && c.stories && c.stories.length && (c.at || 0) > snapAt){
@@ -22137,7 +22148,7 @@ function rebuildFromFeeds(){
       }
       return;
     }
-    for (k = 0; k < origTokens.length; k++) if (tokensNearDup(tt, origTokens[k])){ storyAliases[s.id] = ORIGINALS[k].id; return; }
+    for (k = 0; k < origTokens.length; k++) if (tokensNearDup(tt, origTokens[k]) || sameImgNearDup(s, tt, ORIGINALS[k], origTokens[k])){ storyAliases[s.id] = ORIGINALS[k].id; return; }
     seen[key] = s.id; keptTokens.push(tt); uniq.push(s);
   });
   uniq = uniq.filter(isFreshStory);
