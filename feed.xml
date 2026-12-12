@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:49:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:40:39 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Senate Votes 82 to 14 to Avert Shutdown and Sends Funding Bill to Trump</title>
+      <link>https://wireminute.com/s/senate-passes-funding-bill-avert-shutdown-trump.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/senate-passes-funding-bill-avert-shutdown-trump.html</guid>
+      <description>The United States Senate voted 82 to 14 late on Friday to keep the federal government funded into March, sending a stopgap spending bill to President Donald Trump hours before a midnight shutdown deadline.</description>
+      <pubDate>Sat, 12 Dec 2026 02:40:39 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-senate-passes-funding-bill-avert-shutdown-trump.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Zelenskyy Backs Nine Days of Holiday Ceasefires as Largest Prisoner Swap Nears</title>
       <link>https://wireminute.com/s/trump-putin-holiday-ceasefires-ukraine-prisoner-swap.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 22:12:34 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-wall-street-plunges-dow-falls-1600-ai-financing-fears.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Ends Deportation Protections for Lebanese Nationals Despite War at Home</title>
-      <link>https://wireminute.com/s/us-ends-deportation-protections-lebanese-nationals.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-ends-deportation-protections-lebanese-nationals.html</guid>
-      <description>The United States is ending Temporary Protected Status for Lebanese nationals, removing deportation protections from about 11,000 people even as Israeli forces remain inside southern Lebanon.</description>
-      <pubDate>Thu, 10 Dec 2026 21:43:54 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-ends-deportation-protections-lebanese-nationals.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
