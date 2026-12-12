@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:06:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:26:55 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russian Strikes on Two Zaporizhzhia Buses Kill 25 Passengers</title>
+      <link>https://wireminute.com/s/russian-strikes-zaporizhzhia-buses-25-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-zaporizhzhia-buses-25-killed.html</guid>
+      <description>Russian strikes hit a minibus and then a city bus in Zaporizhzhia on Friday, killing at least 25 passengers and wounding 23 others in attacks Ukraine says deliberately targeted public transport.</description>
+      <pubDate>Sat, 12 Dec 2026 23:26:55 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-zaporizhzhia-buses-25-killed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Kyiv Car Bomb Kills Ukrainian General Sirchenko and Three Others</title>
       <link>https://wireminute.com/s/kyiv-car-bomb-kills-general-sirchenko-four-dead.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 21:48:36 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-punch-viral-baby-monkey-dies-japan-zoo.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Passport Details for Harry, Meghan, Modi and Altman Posted After Six-Country Hack</title>
-      <link>https://wireminute.com/s/harry-meghan-modi-altman-passport-details-posted-six-country-hack.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/harry-meghan-modi-altman-passport-details-posted-six-country-hack.html</guid>
-      <description>A security researcher says flaws in border systems run by six governments let him reach travel records for millions of people, and partly blurred passport pages for royals, presidents and technology chiefs have now appeared online.</description>
-      <pubDate>Fri, 11 Dec 2026 20:50:44 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-harry-meghan-modi-altman-passport-details-posted-six-country-hack.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
