@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:12:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:29:08 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More Than 100 Killed as Houthis Tighten Siege on Yemen&apos;s Taiz</title>
+      <link>https://wireminute.com/s/more-than-100-killed-taiz-houthi-siege-yemen.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/more-than-100-killed-taiz-houthi-siege-yemen.html</guid>
+      <description>Fighting on the edge of Taiz has killed more than 100 people in a day, military sources on both sides said on Friday, as Houthi forces pressed their siege of the southwestern Yemeni city and coalition aircraft struck back.</description>
+      <pubDate>Sat, 12 Dec 2026 00:29:08 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-more-than-100-killed-taiz-houthi-siege-yemen.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Milwaukee Mosque Shooting Was a Targeted Attack, Police Say</title>
       <link>https://wireminute.com/s/milwaukee-islamic-center-shooting-gunman-killed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 21:05:49 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-sindarov-dethrones-gukesh-world-chess-champion.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Eleven Abducted Nigerian Students Rescued as Search Continues for 14 Others</title>
-      <link>https://wireminute.com/s/gunmen-kill-teacher-abduct-25-students-nigeria-school.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gunmen-kill-teacher-abduct-25-students-nigeria-school.html</guid>
-      <description>Security forces have rescued 11 of the 25 students seized from schools in central Nigeria this week, police said on Friday, while a joint operation continued to free the remaining 14 captives.</description>
-      <pubDate>Thu, 10 Dec 2026 20:50:27 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-teacher-abduct-25-students-nigeria-school.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
