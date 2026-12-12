@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:18:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:40:48 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gaza Doctors Deliver Baby Alive After Israeli Strike Kills His Parents in Their Tent</title>
+      <link>https://wireminute.com/s/gaza-baby-delivered-alive-parents-killed-israeli-strike-mawasi.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gaza-baby-delivered-alive-parents-killed-israeli-strike-mawasi.html</guid>
+      <description>Doctors in southern Gaza delivered a baby boy alive by emergency caesarean section after an Israeli strike on a displacement tent in al-Mawasi killed his mother, who was nine months pregnant, and his father.</description>
+      <pubDate>Sat, 12 Dec 2026 20:40:48 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gaza-baby-delivered-alive-parents-killed-israeli-strike-mawasi.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Puigdemont Returns to Spain After Nine Years in Exile, Vowing to Revive Catalan Independence Push</title>
       <link>https://wireminute.com/s/puigdemont-returns-spain-nine-years-exile-catalonia.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 00:17:02 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-honorary-fbi-special-agent-34-felony-convictions.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nestle Confirms Cyberattack as Hackers Demand $80 Million Ransom</title>
-      <link>https://wireminute.com/s/nestle-confirms-cyberattack-hackers-demand-80-million-ransom.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nestle-confirms-cyberattack-hackers-demand-80-million-ransom.html</guid>
-      <description>Nestle has confirmed that intruders accessed company data covering employees as well as some consumers and partners, days after two criminal groups claimed to have stolen close to a million records and demanded $80 million.</description>
-      <pubDate>Thu, 10 Dec 2026 23:52:26 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-nestle-confirms-cyberattack-hackers-demand-80-million-ransom.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
