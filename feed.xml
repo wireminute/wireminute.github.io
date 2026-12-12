@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:23:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:36:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Warns Americans Across Middle East That Fighting Could Escalate Rapidly</title>
+      <link>https://wireminute.com/s/us-warns-americans-middle-east-fighting-escalate-rapidly.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-warns-americans-middle-east-fighting-escalate-rapidly.html</guid>
+      <description>The United States has renewed a region-wide security alert telling its citizens in the Middle East to stay on heightened guard, warning that the fighting around Iran and Yemen could intensify with little notice.</description>
+      <pubDate>Sat, 12 Dec 2026 01:36:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-warns-americans-middle-east-fighting-escalate-rapidly.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Saudi Air Defences Shoot Down Two Houthi Ballistic Missiles Fired at Riyadh</title>
       <link>https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 21:43:54 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-ends-deportation-protections-lebanese-nationals.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Says He Called Xi to Bring Family of Chinese Chef Killed in New York Subway Attack to US</title>
-      <link>https://wireminute.com/s/trump-calls-xi-family-chinese-chef-killed-new-york-subway.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-calls-xi-family-chinese-chef-killed-new-york-subway.html</guid>
-      <description>US President Donald Trump says he spoke directly to Chinese President Xi Jinping to fast-track travel for the family of a Chinese chef beaten to death in a New York subway attack, so they can attend his funeral.</description>
-      <pubDate>Thu, 10 Dec 2026 21:31:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-calls-xi-family-chinese-chef-killed-new-york-subway.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
