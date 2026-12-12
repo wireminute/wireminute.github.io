@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:10:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:23:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Saudi Air Defences Shoot Down Two Houthi Ballistic Missiles Fired at Riyadh</title>
+      <link>https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</guid>
+      <description>Saudi-led coalition air defences intercepted and destroyed two ballistic missiles launched by Yemen&apos;s Houthis towards Riyadh just after midnight, hours after the group warned people to leave the capital&apos;s financial district and Jeddah port.</description>
+      <pubDate>Sat, 12 Dec 2026 01:23:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-order-evacuation-jeddah-port-riyadh-financial-towers.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Court Blocks Pentagon From Punishing Mark Kelly Over Illegal Orders Video</title>
       <link>https://wireminute.com/s/appeals-court-blocks-pentagon-punishing-mark-kelly-illegal-orders-video.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 10 Dec 2026 21:31:48 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-calls-xi-family-chinese-chef-killed-new-york-subway.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nvidia Will Keep Ownership of AI Systems Abroad to Stop Chip Smuggling</title>
-      <link>https://wireminute.com/s/nvidia-keep-ownership-ai-systems-stop-chip-smuggling.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nvidia-keep-ownership-ai-systems-stop-chip-smuggling.html</guid>
-      <description>Nvidia chief executive Jensen Huang has told US lawmakers the company will stop selling some overseas AI systems outright and will instead keep ownership of them, in a sweeping attempt to stop advanced chips being diverted to China.</description>
-      <pubDate>Thu, 10 Dec 2026 21:18:43 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-nvidia-keep-ownership-ai-systems-stop-chip-smuggling.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
