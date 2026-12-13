@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:46:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:14:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>130,000 March in 40 German Cities Against First Far Right State Premier Since Nazi Era</title>
+      <link>https://wireminute.com/s/germany-protests-afd-130000-40-cities-siegmund.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/germany-protests-afd-130000-40-cities-siegmund.html</guid>
+      <description>Organisers say about 130,000 people protested in more than 40 German cities on Saturday after a far right politician became a state premier for the first time since the Nazi era, demanding a ban examination and no cooperation with his party.</description>
+      <pubDate>Sun, 13 Dec 2026 00:14:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-germany-protests-afd-130000-40-cities-siegmund.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthi Drones Kill Four at Yemen Coastguard Headquarters in Aden</title>
       <link>https://wireminute.com/s/houthi-drones-kill-four-aden-coastguard-headquarters.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 22:22:26 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-flew-550-million-cash-venezuela-central-bank.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mamdani Cheers Netanyahu&apos;s Exit but Says Gaza Comes First</title>
-      <link>https://wireminute.com/s/mamdani-welcomes-netanyahu-exit-gaza.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/mamdani-welcomes-netanyahu-exit-gaza.html</guid>
-      <description>New York Mayor Zohran Mamdani welcomed the end of Benjamin Netanyahu&apos;s time leading Israel on Friday, while insisting that stopping the war in Gaza matters more than who sits in the prime minister&apos;s chair.</description>
-      <pubDate>Fri, 11 Dec 2026 22:03:55 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-mamdani-welcomes-netanyahu-exit-gaza.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
