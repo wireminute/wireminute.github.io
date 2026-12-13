@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 22:31:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:53:52 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lee Majors, Star of The Six Million Dollar Man and The Fall Guy, Dies at 87</title>
+      <link>https://wireminute.com/s/lee-majors-six-million-dollar-man-dies-87.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lee-majors-six-million-dollar-man-dies-87.html</guid>
+      <description>Lee Majors, who became one of American television&apos;s defining action stars as the bionic Steve Austin and later as stuntman Colt Seavers, has died at 87.</description>
+      <pubDate>Sun, 13 Dec 2026 22:53:52 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-lee-majors-six-million-dollar-man-dies-87.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Harry Kane Completes Awards Double as Sports Personality of the Year</title>
       <link>https://wireminute.com/s/harry-kane-sports-personality-year-mens-footballer-double.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 01:10:57 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-appeals-court-blocks-pentagon-punishing-mark-kelly-illegal-orders-video.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Somali Army Helicopter Crashes After Engine Fault, Killing All 13 Aboard</title>
-      <link>https://wireminute.com/s/somali-army-helicopter-crash-kills-13-baidoa.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/somali-army-helicopter-crash-kills-13-baidoa.html</guid>
-      <description>A Somali National Army helicopter crashed in the south of the country on Friday after its pilot reported an engine problem, killing all 13 people on board, the defence ministry said.</description>
-      <pubDate>Sat, 12 Dec 2026 00:54:29 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-somali-army-helicopter-crash-kills-13-baidoa.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
