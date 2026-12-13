@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:22:55 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ICE Given First Authority to Investigate Its Own Shootings in Mullin Memo</title>
+      <link>https://wireminute.com/s/ice-given-first-authority-investigate-own-shootings-mullin-memo.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ice-given-first-authority-investigate-own-shootings-mullin-memo.html</guid>
+      <description>Homeland Security Secretary Markwayne Mullin has given Immigration and Customs Enforcement first authority to investigate shootings by its own agents, a shift that critics say could weaken outside scrutiny of deadly force.</description>
+      <pubDate>Sun, 13 Dec 2026 01:22:55 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-ice-given-first-authority-investigate-own-shootings-mullin-memo.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Netanyahu Urges Supporters to Rise Up as Rival Tel Aviv Rallies Mark Eisenkot&apos;s Second Day in Power</title>
       <link>https://wireminute.com/s/netanyahu-urges-supporters-rise-up-rival-tel-aviv-rallies-eisenkot.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 23:26:41 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-inaugural-fund-169-million-library-miami.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Maryland Becomes First US State to Declare Emergency Over AI Cyberattacks</title>
-      <link>https://wireminute.com/s/maryland-first-state-emergency-ai-cyberattacks-unemployment.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/maryland-first-state-emergency-ai-cyberattacks-unemployment.html</guid>
-      <description>Maryland has become the first American state to declare a state of emergency over artificial intelligence driven cyberattacks, after intrusions forced its unemployment benefits portal offline.</description>
-      <pubDate>Fri, 11 Dec 2026 23:12:13 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-maryland-first-state-emergency-ai-cyberattacks-unemployment.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
