@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:44:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:00:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Netanyahu Urges Supporters to Rise Up as Rival Tel Aviv Rallies Mark Eisenkot&apos;s Second Day in Power</title>
+      <link>https://wireminute.com/s/netanyahu-urges-supporters-rise-up-rival-tel-aviv-rallies-eisenkot.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-urges-supporters-rise-up-rival-tel-aviv-rallies-eisenkot.html</guid>
+      <description>Thousands of Israelis filled two Tel Aviv squares on Saturday night for rival rallies for and against Prime Minister Gadi Eisenkot and his new government, as ousted leader Benjamin Netanyahu told his supporters to rise up and make their voices heard.</description>
+      <pubDate>Sun, 13 Dec 2026 01:00:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-urges-supporters-rise-up-rival-tel-aviv-rallies-eisenkot.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Military Plans to Change Cuba Leadership Await Trump and Rubio Approval, Reports Say</title>
       <link>https://wireminute.com/s/us-military-plans-cuba-leadership-trump-rubio-approval.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 11 Dec 2026 23:12:13 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-maryland-first-state-emergency-ai-cyberattacks-unemployment.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Data of More Than 575,000 Airline Passengers Stolen in Payment Firm Breach</title>
-      <link>https://wireminute.com/s/ryanair-data-breach-500000-passengers-apexx.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ryanair-data-breach-500000-passengers-apexx.html</guid>
-      <description>The personal data of more than 575,000 passengers was stolen in breaches reported by three European budget airlines on Friday, with most of the damage centred on a third party payment processor.</description>
-      <pubDate>Fri, 11 Dec 2026 22:50:22 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-ryanair-data-breach-500000-passengers-apexx.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
