@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:55:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:15:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paul Martin, Canada&apos;s Deficit Slaying Former Prime Minister, Dies at 88</title>
+      <link>https://wireminute.com/s/former-canadian-prime-minister-paul-martin-dies-88.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/former-canadian-prime-minister-paul-martin-dies-88.html</guid>
+      <description>Paul Martin, the former Canadian prime minister who wiped out his country&apos;s federal deficit as finance minister and helped create the G20, has died at the age of 88, his family has announced.</description>
+      <pubDate>Mon, 14 Dec 2026 01:15:34 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-former-canadian-prime-minister-paul-martin-dies-88.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Burnham Vows to Confront Putin at G20 as Trump Urges Respect</title>
       <link>https://wireminute.com/s/burnham-vows-confront-putin-g20-video-trump-urges-respect.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 19:28:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-serbia-explosives-factory-blasts-baric-11-killed-1772-injured.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Britain&apos;s Nuclear Fusion Agency Contains Cyber Incident After Shutting Microsoft Services</title>
-      <link>https://wireminute.com/s/uk-atomic-energy-authority-cyber-incident-contained.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/uk-atomic-energy-authority-cyber-incident-contained.html</guid>
-      <description>Britain&apos;s national nuclear fusion laboratory said on Saturday that a cyber incident which forced it to switch off some Microsoft services had been contained, while insisting its sites and work remained safe.</description>
-      <pubDate>Sat, 12 Dec 2026 19:03:18 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-uk-atomic-energy-authority-cyber-incident-contained.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
