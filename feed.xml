@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:39:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:05:54 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Instagram, Facebook and WhatsApp Back After Global Meta Outage Hit Tens of Thousands</title>
+      <link>https://wireminute.com/s/meta-instagram-facebook-whatsapp-outage-restored-technical-issue.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/meta-instagram-facebook-whatsapp-outage-restored-technical-issue.html</guid>
+      <description>Meta says a technical fault inside one of its own systems, not a cyberattack, knocked Instagram, Facebook, WhatsApp and its Muse AI agent offline for users around the world before services were restored on Monday.</description>
+      <pubDate>Mon, 14 Dec 2026 20:05:54 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-meta-instagram-facebook-whatsapp-outage-restored-technical-issue.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ecuador and Peru Declare Twin 90 Day El Nino Emergencies as Floods and Dengue Surge</title>
       <link>https://wireminute.com/s/ecuador-peru-90-day-el-nino-emergencies-dengue-floods.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 23:46:33 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthi-drones-kill-four-aden-coastguard-headquarters.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Strikes on Two Zaporizhzhia Buses Kill 25 Passengers</title>
-      <link>https://wireminute.com/s/russian-strikes-zaporizhzhia-buses-25-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-zaporizhzhia-buses-25-killed.html</guid>
-      <description>Russian strikes hit a minibus and then a city bus in Zaporizhzhia on Friday, killing at least 25 passengers and wounding 23 others in attacks Ukraine says deliberately targeted public transport.</description>
-      <pubDate>Sat, 12 Dec 2026 23:26:55 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-zaporizhzhia-buses-25-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
