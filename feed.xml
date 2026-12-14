@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:15:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:34:32 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Australia Falls Silent One Year After the Bondi Beach Mass Shooting</title>
+      <link>https://wireminute.com/s/australia-marks-one-year-bondi-beach-mass-shooting.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/australia-marks-one-year-bondi-beach-mass-shooting.html</guid>
+      <description>Flags flew at half mast across Australia on Monday as the country marked one year since gunmen attacked a Jewish festival at Bondi Beach in Sydney, killing 15 people in its worst mass shooting in decades.</description>
+      <pubDate>Mon, 14 Dec 2026 01:34:32 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-australia-marks-one-year-bondi-beach-mass-shooting.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Paul Martin, Canada&apos;s Deficit Slaying Former Prime Minister, Dies at 88</title>
       <link>https://wireminute.com/s/former-canadian-prime-minister-paul-martin-dies-88.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 19:45:47 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-anthony-joshua-beats-tyson-fury-majority-decision-cardiff.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Serbia Raises Security at Arms Plants as Factory Blast Toll Climbs to 14</title>
-      <link>https://wireminute.com/s/serbia-explosives-factory-blasts-baric-11-killed-1772-injured.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/serbia-explosives-factory-blasts-baric-11-killed-1772-injured.html</guid>
-      <description>Serbia has stepped up protection at military sites and defence factories after rescuers pulled three more bodies from the ruins around the Baric explosives plant, taking the death toll from Saturday&apos;s chain of blasts to 14.</description>
-      <pubDate>Sat, 12 Dec 2026 19:28:35 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-serbia-explosives-factory-blasts-baric-11-killed-1772-injured.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
