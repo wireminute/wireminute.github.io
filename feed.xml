@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:19:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:35:59 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FBI and 12 Countries Smash Akira Ransomware Gang Blamed for 1,830 Attacks on Schools, Hospitals and Banks</title>
+      <link>https://wireminute.com/s/fbi-akira-ransomware-1830-attacks-schools-hospitals-banks-400-million.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fbi-akira-ransomware-1830-attacks-schools-hospitals-banks-400-million.html</guid>
+      <description>The FBI and police in 12 other countries have disrupted the Akira ransomware network, a Russian speaking gang accused of at least 1,830 confirmed attacks in the United States and of collecting roughly 400 million dollars from American victims.</description>
+      <pubDate>Mon, 14 Dec 2026 20:35:59 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-fbi-akira-ransomware-1830-attacks-schools-hospitals-banks-400-million.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Says He Will Sign India Trade Deal at G20, Hours After Delhi Said No Signing Was Planned</title>
       <link>https://wireminute.com/s/trump-says-sign-india-trade-deal-g20-delhi-no-signing-planned.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 13 Dec 2026 00:31:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iraq-denies-seeking-turkiye-s-400-after-trump-claim.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>130,000 March in 40 German Cities Against First Far Right State Premier Since Nazi Era</title>
-      <link>https://wireminute.com/s/germany-protests-afd-130000-40-cities-siegmund.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/germany-protests-afd-130000-40-cities-siegmund.html</guid>
-      <description>Organisers say about 130,000 people protested in more than 40 German cities on Saturday after a far right politician became a state premier for the first time since the Nazi era, demanding a ban examination and no cooperation with his party.</description>
-      <pubDate>Sun, 13 Dec 2026 00:14:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-germany-protests-afd-130000-40-cities-siegmund.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
