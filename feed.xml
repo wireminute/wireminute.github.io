@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:34:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:46:26 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>BP to Quit North Sea Production After 60 Years in $3.6 Billion Sale to Serica</title>
+      <link>https://wireminute.com/s/bp-agrees-sell-north-sea-business-serica-36-billion.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/bp-agrees-sell-north-sea-business-serica-36-billion.html</guid>
+      <description>BP has agreed to sell its British North Sea business to Serica Energy for up to $3.6 billion, a deal that will end more than six decades of oil and gas production by the energy giant in its home waters.</description>
+      <pubDate>Mon, 14 Dec 2026 01:46:26 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-bp-agrees-sell-north-sea-business-serica-36-billion.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Australia Falls Silent One Year After the Bondi Beach Mass Shooting</title>
       <link>https://wireminute.com/s/australia-marks-one-year-bondi-beach-mass-shooting.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 20:07:04 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-signs-funding-bill-avert-government-shutdown-march.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Anthony Joshua Beats Tyson Fury to Become Three Time Heavyweight Champion</title>
-      <link>https://wireminute.com/s/anthony-joshua-beats-tyson-fury-majority-decision-cardiff.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/anthony-joshua-beats-tyson-fury-majority-decision-cardiff.html</guid>
-      <description>Anthony Joshua finally settled a decade of talk with Tyson Fury, winning a majority decision in Cardiff to claim the vacant WBA super heavyweight title and become a world champion for the third time.</description>
-      <pubDate>Sat, 12 Dec 2026 19:45:47 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-anthony-joshua-beats-tyson-fury-majority-decision-cardiff.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
