@@ -5,17 +5,8 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:24:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:03:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>China Earthquake Death Toll Rises to at Least 37, With 41 Still Trapped in Snowbound Villages</title>
-      <link>https://wireminute.com/s/earthquake-gansu-china-16-dead-huining-rescue-snow.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/earthquake-gansu-china-16-dead-huining-rescue-snow.html</guid>
-      <description>The death toll from a shallow earthquake in China&apos;s north-western Gansu province has risen to at least 37, with 88 people injured and 41 still trapped as rescuers searched collapsed homes through snow on Monday.</description>
-      <pubDate>Mon, 14 Dec 2026 02:24:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-earthquake-gansu-china-16-dead-huining-rescue-snow.jpg" type="image/jpeg" />
-    </item>
     <item>
       <title>Democratic Socialist Nithya Raman Sworn In as Los Angeles Mayor, a Historic First</title>
       <link>https://wireminute.com/s/nithya-raman-sworn-in-los-angeles-mayor-first-south-asian.html</link>
@@ -276,6 +267,15 @@
       <pubDate>Sat, 12 Dec 2026 20:40:48 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gaza-baby-delivered-alive-parents-killed-israeli-strike-mawasi.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Puigdemont Returns to Spain After Nine Years in Exile, Vowing to Revive Catalan Independence Push</title>
+      <link>https://wireminute.com/s/puigdemont-returns-spain-nine-years-exile-catalonia.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/puigdemont-returns-spain-nine-years-exile-catalonia.html</guid>
+      <description>Carles Puigdemont, the former Catalan president who fled Spain after the failed independence bid of 2017, returned to Barcelona on Saturday after nine years in Belgium and promised a fresh drive for secession.</description>
+      <pubDate>Sat, 12 Dec 2026 20:18:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-puigdemont-returns-spain-nine-years-exile-catalonia.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
