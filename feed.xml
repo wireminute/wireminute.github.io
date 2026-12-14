@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:48:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:45:18 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Britain Accuses Russia of First State Cyberattack on UK Energy Sector, Sanctions FSB Unit</title>
+      <link>https://wireminute.com/s/uk-burnham-russia-fsb-cyberattack-energy-sector-june-sanctions.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/uk-burnham-russia-fsb-cyberattack-energy-sector-june-sanctions.html</guid>
+      <description>Britain says it is almost certain that Russia&apos;s FSB security service carried out a cyberattack on the UK energy sector in June, the first time London has accused Moscow of targeting British energy infrastructure, and has sanctioned the unit it blames.</description>
+      <pubDate>Mon, 14 Dec 2026 09:45:18 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-uk-burnham-russia-fsb-cyberattack-energy-sector-june-sanctions.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Kuwait Condemns Iranian Drone and Missile Attacks as Flagrant Violation After Strike Claim at US Base</title>
       <link>https://wireminute.com/s/iran-claims-attack-ali-al-salem-kuwait-trump-offensive.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 21:45:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-belgium-government-collapses-de-wever-resigns-budget-deadlock.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Prosecutors Demand Life in Prison for Mangione, Calling CEO Killing Akin to Terrorism</title>
-      <link>https://wireminute.com/s/prosecutors-seek-life-sentence-mangione-terrorism-comparison.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/prosecutors-seek-life-sentence-mangione-terrorism-comparison.html</guid>
-      <description>Federal prosecutors have urged a judge to sentence Luigi Mangione to life in prison for killing UnitedHealthcare chief Brian Thompson, arguing the shooting was politically motivated violence closer to terrorism than an ordinary murder.</description>
-      <pubDate>Sat, 12 Dec 2026 21:26:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-prosecutors-seek-life-sentence-mangione-terrorism-comparison.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
