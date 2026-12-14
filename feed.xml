@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:38:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:58:59 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Beirut Port Blast Judge Summons Former Prime Minister and 29 Others as Indictment Nears</title>
+      <link>https://wireminute.com/s/beirut-port-blast-judge-summons-former-pm-diab-30-officials-indictment.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/beirut-port-blast-judge-summons-former-pm-diab-30-officials-indictment.html</guid>
+      <description>The judge investigating the 2020 Beirut port explosion has summoned 30 people, including former prime minister Hassan Diab, in a move that brings the long stalled case closer to an indictment more than six years after the blast.</description>
+      <pubDate>Mon, 14 Dec 2026 22:58:59 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-beirut-port-blast-judge-summons-former-pm-diab-30-officials-indictment.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Saudi Arabia Finalises $24.3 Billion Deal for 48 F-35 Jets, Set to Become First Arab Buyer of Stealth Fighter</title>
       <link>https://wireminute.com/s/saudi-arabia-finalises-24-billion-f-35-deal-48-jets-first-arab-buyer.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 13 Dec 2026 22:02:21 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-lindsey-vonn-eyelid-surgery-basal-cell-cancer-cells-removed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Six Indonesian Soldiers Killed as Army Helicopter Crashes in West Java Hills</title>
-      <link>https://wireminute.com/s/indonesia-army-helicopter-crash-kills-six-soldiers-bandung.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/indonesia-army-helicopter-crash-kills-six-soldiers-bandung.html</guid>
-      <description>Six Indonesian soldiers were killed and a seventh was injured when an army helicopter crashed during a training flight in the hills of West Java on Sunday, the military said.</description>
-      <pubDate>Sun, 13 Dec 2026 19:36:17 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-indonesia-army-helicopter-crash-kills-six-soldiers-bandung.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
