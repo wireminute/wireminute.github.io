@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:45:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:56:36 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>South Korea Top Court Finalises Nine Year Insurrection Sentence for Ex Minister Lee Sang-min</title>
+      <link>https://wireminute.com/s/south-korea-top-court-upholds-lee-sang-min-nine-year-insurrection-sentence.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/south-korea-top-court-upholds-lee-sang-min-nine-year-insurrection-sentence.html</guid>
+      <description>South Korea&apos;s Supreme Court on Monday finalised a nine year prison sentence for former interior minister Lee Sang-min over his role in former President Yoon Suk Yeol&apos;s failed martial law bid, making him the first person to receive a final insurrection conviction in the case.</description>
+      <pubDate>Mon, 14 Dec 2026 09:56:36 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-south-korea-top-court-upholds-lee-sang-min-nine-year-insurrection-sentence.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Britain Accuses Russia of First State Cyberattack on UK Energy Sector, Sanctions FSB Unit</title>
       <link>https://wireminute.com/s/uk-burnham-russia-fsb-cyberattack-energy-sector-june-sanctions.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 22:14:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rome-police-water-cannon-colosseum-protest-meloni.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Belgium Government Collapses as De Wever Quits Over Budget Deadlock</title>
-      <link>https://wireminute.com/s/belgium-government-collapses-de-wever-resigns-budget-deadlock.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/belgium-government-collapses-de-wever-resigns-budget-deadlock.html</guid>
-      <description>Belgium was left with a caretaker administration on Saturday after Prime Minister Bart De Wever resigned and King Philippe accepted, ending months of coalition wrangling over how to repair the country&apos;s finances.</description>
-      <pubDate>Sat, 12 Dec 2026 21:45:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-belgium-government-collapses-de-wever-resigns-budget-deadlock.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
