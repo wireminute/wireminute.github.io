@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:40:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:55:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Burnham Vows to Confront Putin at G20 as Trump Urges Respect</title>
+      <link>https://wireminute.com/s/burnham-vows-confront-putin-g20-video-trump-urges-respect.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/burnham-vows-confront-putin-g20-video-trump-urges-respect.html</guid>
+      <description>British Prime Minister Andy Burnham says he will stay in the room and challenge Vladimir Putin directly if the Russian president joins the G20 summit by video, while host Donald Trump says he expects leaders to treat Putin with respect.</description>
+      <pubDate>Mon, 14 Dec 2026 00:55:58 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-burnham-vows-confront-putin-g20-video-trump-urges-respect.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lula Lines Up Xi, Carney and Sheinbaum Talks at Trump G20, With No Trump Meeting Set</title>
       <link>https://wireminute.com/s/lula-meets-xi-carney-sheinbaum-no-trump-talks-g20-miami.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 19:03:18 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-uk-atomic-energy-authority-cyber-incident-contained.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Saudi Air Defences Down Two More Houthi Drones After Missiles Fired at Riyadh</title>
-      <link>https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthis-order-evacuation-jeddah-port-riyadh-financial-towers.html</guid>
-      <description>Saudi-led coalition air defences intercepted and destroyed two Houthi drones heading towards Riyadh and western Saudi Arabia early on Saturday, hours after two ballistic missiles fired at the capital were shot down.</description>
-      <pubDate>Sat, 12 Dec 2026 05:01:42 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthis-order-evacuation-jeddah-port-riyadh-financial-towers.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
