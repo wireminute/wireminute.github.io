@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:05:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:19:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says He Will Sign India Trade Deal at G20, Hours After Delhi Said No Signing Was Planned</title>
+      <link>https://wireminute.com/s/trump-says-sign-india-trade-deal-g20-delhi-no-signing-planned.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-says-sign-india-trade-deal-g20-delhi-no-signing-planned.html</guid>
+      <description>President Donald Trump told G20 leaders in Florida on Monday that he would sign trade deals with India and Vietnam at the summit, a claim that landed hours after India&apos;s top trade official said no India deal would be signed there.</description>
+      <pubDate>Mon, 14 Dec 2026 20:19:13 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-says-sign-india-trade-deal-g20-delhi-no-signing-planned.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Instagram, Facebook and WhatsApp Back After Global Meta Outage Hit Tens of Thousands</title>
       <link>https://wireminute.com/s/meta-instagram-facebook-whatsapp-outage-restored-technical-issue.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 13 Dec 2026 00:14:43 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-germany-protests-afd-130000-40-cities-siegmund.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Drones Kill Four at Yemen Coastguard Headquarters in Aden</title>
-      <link>https://wireminute.com/s/houthi-drones-kill-four-aden-coastguard-headquarters.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-drones-kill-four-aden-coastguard-headquarters.html</guid>
-      <description>Three suicide drones struck the Yemen coastguard headquarters in Aden on Saturday, killing at least four people, wounding three others and leaving two missing, in an attack the government blamed on the Houthis.</description>
-      <pubDate>Sat, 12 Dec 2026 23:46:33 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-drones-kill-four-aden-coastguard-headquarters.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
