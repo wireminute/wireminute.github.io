@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:18:02 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Democrats Pick Philadelphia for 2028 Convention in Battleground Pennsylvania</title>
+      <link>https://wireminute.com/s/democrats-pick-philadelphia-2028-convention-battleground-pennsylvania.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/democrats-pick-philadelphia-2028-convention-battleground-pennsylvania.html</guid>
+      <description>The Democratic Party has chosen Philadelphia to host its 2028 national convention, placing the gathering that will formally nominate its next presidential candidate in the largest city of a state both parties expect to fight over.</description>
+      <pubDate>Mon, 14 Dec 2026 00:18:02 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-democrats-pick-philadelphia-2028-convention-battleground-pennsylvania.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump to Host New Israeli Leader Eisenkot at Mar-a-Lago for First Meeting on Iran and Gaza</title>
       <link>https://wireminute.com/s/trump-host-eisenkot-mar-a-lago-first-meeting-iran-gaza.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 02:40:39 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-senate-passes-funding-bill-avert-shutdown-trump.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Raised His Voice at Zelenskyy in Tense Call Over Holiday Ceasefires</title>
-      <link>https://wireminute.com/s/trump-putin-holiday-ceasefires-ukraine-prisoner-swap.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-putin-holiday-ceasefires-ukraine-prisoner-swap.html</guid>
-      <description>President Donald Trump repeatedly raised his voice at President Volodymyr Zelenskyy during a difficult call of more than 50 minutes on Friday, even as Ukraine backed nine days of holiday ceasefires and both sides prepared the largest prisoner exchange of the war.</description>
-      <pubDate>Sat, 12 Dec 2026 01:49:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-putin-holiday-ceasefires-ukraine-prisoner-swap.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
