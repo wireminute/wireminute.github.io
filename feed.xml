@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:56:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:02:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Hackers Breach NASA, Energy Department and Patent Office in Wave Hitting 80 US Agencies</title>
+      <link>https://wireminute.com/s/nasa-energy-patent-office-ai-hacking-wave-us-agencies.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nasa-energy-patent-office-ai-hacking-wave-us-agencies.html</guid>
+      <description>A fresh wave of AI powered break-ins has hit NASA, the US Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government bodies, after attackers exploited a recently disclosed flaw in widely used Microsoft server software.</description>
+      <pubDate>Mon, 14 Dec 2026 13:02:43 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-nasa-energy-patent-office-ai-hacking-wave-us-agencies.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>South Korea Top Court Finalises Nine Year Insurrection Sentence for Ex Minister Lee Sang-min</title>
       <link>https://wireminute.com/s/south-korea-top-court-upholds-lee-sang-min-nine-year-insurrection-sentence.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 12 Dec 2026 22:31:42 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-social-security-cuts-state-unemployment-links-cyberattacks.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rome Police Fire Water Cannon as Cost of Living Protest Turns Violent Near Colosseum</title>
-      <link>https://wireminute.com/s/rome-police-water-cannon-colosseum-protest-meloni.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rome-police-water-cannon-colosseum-protest-meloni.html</guid>
-      <description>Italian police used water cannon against demonstrators near the Colosseum in Rome on Saturday after a march against rising living costs and Prime Minister Giorgia Meloni&apos;s government broke into clashes.</description>
-      <pubDate>Sat, 12 Dec 2026 22:14:01 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-rome-police-water-cannon-colosseum-protest-meloni.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
