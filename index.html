@@ -21868,6 +21868,11 @@ function isSpamTitle(t){
      stays narrow. Drops at ingest everywhere isSpamTitle is used (live
      parseFeed, snapshot hydrate, snapshot builder). */
   if (n.split(/\s+/).filter(function(w){ return w.length; }).length < 3) return true;
+  /* Watchdog fix 2026-12-15 (19:12 PKT run, human-eye pass): a three-word
+     editorial fragment ("Other polio deaths") topped Live Updates as if
+     it were a headline. Narrow on purpose: only a three-word title
+     opening with "Other" is dropped; real three-word headlines stand. */
+  if (/^other\s+\S+\s+\S+$/i.test(n)) return true;
   /* Brand rule (owner order, parent fix 2026-11-15): NO publisher/outlet
      name may ever display on WireMinute — a headline that NAMES an outlet
      is dropped at ingest, even when the outlet is the story's subject.
@@ -22233,6 +22238,17 @@ function tokensNearDup(ta, tb){
      was this one. Genuine reworded twins still merge: they clear 0.7
      (the UNRWA reword pair shares 6 of 8 tokens = 0.75; the SpaceX
      pair is true at 0.73). */
+  /* Watchdog fix 2026-12-15 (19:12 PKT run, human-eye pass): the same
+     Russia/Ukraine prisoner-exchange story sat side-by-side on the
+     homepage under two headlines ("...to swap 3,000 prisoners in largest
+     exchange of war" vs "...set to hold biggest prisoner swap of the
+     war", same handshake photo, different crop so sameImgNearDup could
+     not fire) - only 4 shared content words (russia/ukraine/swap/war),
+     0.5 of the shorter title, under every bar above; prisoner/prisoners
+     and largest/biggest defeat token matching. Narrow on purpose: both
+     titles must name Russia, Ukraine, a swap and prisoner(s). */
+  if (ta.russia && tb.russia && ta.ukraine && tb.ukraine && ta.swap && tb.swap &&
+      (ta.prisoner || ta.prisoners) && (tb.prisoner || tb.prisoners)) return true;
   return inter >= 3 && small >= 3 && inter / small >= 0.7;
 }
 function titlesNearDup(a, b){ return tokensNearDup(titleTokens(a), titleTokens(b)); }
@@ -23348,7 +23364,7 @@ function saveCache(){
         /* Watchdog fix 2026-12-13 (08:42 PKT run): cache v49->v50, "Islamabad's Moscow outreach" hero was B&W columnist portrait with grey offset block; IMAGE_OVERRIDES_BY_TITLE fix (sharp Commons Shehbaz-Putin handshake, President of Russia CC BY 4.0) rides in baked snapshot, cached copies would resurface. */
         /* Watchdog fix 2026-12-12 (17:55 PKT run): cache v47->v48, APP/Radio Pakistan attribution fix in cleanBodyText; cached Bajaur copy would resurface. */
         /* Watchdog fix 2026-12-12 (13:27 PKT run): cache v46->v47, Khawaja Asif blurred hero + Gaza protester-photo IMAGE_OVERRIDES fixes ride in baked snapshot, cached copies would resurface. */
-    var raw = localStorage.getItem("wm_cache_v72");
+    var raw = localStorage.getItem("wm_cache_v73");
       if (raw){
         var c = JSON.parse(raw);
         if (c && c.stories){
@@ -23358,7 +23374,7 @@ function saveCache(){
     } catch (e2) {}
     merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v7 (see dedupeNearDup) */
     merged.sort(function(a, b){ return b.time - a.time; });
-    localStorage.setItem("wm_cache_v72", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
+    localStorage.setItem("wm_cache_v73", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
     try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); localStorage.removeItem("wm_cache_v3"); localStorage.removeItem("wm_cache_v4"); localStorage.removeItem("wm_cache_v5"); localStorage.removeItem("wm_cache_v6"); localStorage.removeItem("wm_cache_v7"); localStorage.removeItem("wm_cache_v8"); localStorage.removeItem("wm_cache_v9"); localStorage.removeItem("wm_cache_v10"); localStorage.removeItem("wm_cache_v11"); localStorage.removeItem("wm_cache_v12"); localStorage.removeItem("wm_cache_v13"); localStorage.removeItem("wm_cache_v14"); localStorage.removeItem("wm_cache_v15"); localStorage.removeItem("wm_cache_v16"); localStorage.removeItem("wm_cache_v22"); localStorage.removeItem("wm_cache_v23"); localStorage.removeItem("wm_cache_v24"); localStorage.removeItem("wm_cache_v25"); localStorage.removeItem("wm_cache_v26"); localStorage.removeItem("wm_cache_v27"); localStorage.removeItem("wm_cache_v28"); localStorage.removeItem("wm_cache_v29"); localStorage.removeItem("wm_cache_v30"); localStorage.removeItem("wm_cache_v31"); localStorage.removeItem("wm_cache_v32"); localStorage.removeItem("wm_cache_v33"); localStorage.removeItem("wm_cache_v38"); localStorage.removeItem("wm_cache_v39"); localStorage.removeItem("wm_cache_v40"); localStorage.removeItem("wm_cache_v41"); localStorage.removeItem("wm_cache_v42"); localStorage.removeItem("wm_cache_v43"); localStorage.removeItem("wm_cache_v44"); localStorage.removeItem("wm_cache_v45"); localStorage.removeItem("wm_cache_v46"); localStorage.removeItem("wm_cache_v47"); localStorage.removeItem("wm_cache_v48"); localStorage.removeItem("wm_cache_v49"); localStorage.removeItem("wm_cache_v50"); localStorage.removeItem("wm_cache_v51"); localStorage.removeItem("wm_cache_v53"); localStorage.removeItem("wm_cache_v54"); localStorage.removeItem("wm_cache_v55"); localStorage.removeItem("wm_cache_v56"); localStorage.removeItem("wm_cache_v57"); localStorage.removeItem("wm_cache_v58"); localStorage.removeItem("wm_cache_v65"); localStorage.removeItem("wm_cache_v66"); localStorage.removeItem("wm_cache_v67"); localStorage.removeItem("wm_cache_v68"); localStorage.removeItem("wm_cache_v69"); /* Watchdog fix 2026-12-15 (15:42 PKT run): cache v69->v70, Pressley BREAKING-graphic hero + duplicate car-finance photo fixes ride in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (14:42 PKT run): cache v68->v69, Milwaukee/Qatar-LNG brand-card hero fixes ride in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (11:12 PKT run): cache v67->v68, grey-block graphic hero fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (09:42 PKT run): cache v66->v67, the SPORTS-filed flying-taxi copy in cached stories would resurface with its old section. */ } catch (e2) {}
   } catch (e) {}
 }
@@ -23401,7 +23417,7 @@ function bootData(){
   /* Watchdog fix 2026-12-14 (16:12 PKT run): cache v61->v62, retitled Shehbaz apex hero (yrnan0) soft screengrab IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */
   /* Watchdog fix 2026-12-14 (15:42 PKT run): cache v60->v61, State Bank lead + Shehbaz apex soft/pixelated feed photos IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */
   try {
-    var raw = localStorage.getItem("wm_cache_v72");
+    var raw = localStorage.getItem("wm_cache_v73");
     if (raw){
       var c = JSON.parse(raw);
       if (c && c.stories && c.stories.length && (c.at || 0) > snapAt){
