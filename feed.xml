@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:30:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:52:48 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Militants Kill 10 Civilians and a Soldier on Pakistan Coastal Highway Near Gwadar</title>
+      <link>https://wireminute.com/s/pasni-attack-10-civilians-soldier-killed-six-militants-dead.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pasni-attack-10-civilians-soldier-killed-six-militants-dead.html</guid>
+      <description>Separatist militants shot dead 10 civilians and a soldier in Pasni, a coastal town near the port of Gwadar in Pakistan&apos;s Balochistan province, before security forces killed all six attackers, the military said on Tuesday.</description>
+      <pubDate>Tue, 15 Dec 2026 20:52:48 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pasni-attack-10-civilians-soldier-killed-six-militants-dead.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russia and Ukraine Swap 500 Prisoners Each in Largest Exchange of the War</title>
       <link>https://wireminute.com/s/russia-ukraine-largest-prisoner-exchange-500-each-first-day.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 03:48:05 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-claims-attack-ali-al-salem-kuwait-trump-offensive.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two Arrested as Toxic Gas Slows Rescue of Dozens Trapped in Indian Coal Mine</title>
-      <link>https://wireminute.com/s/india-coal-mine-explosion-48-trapped-asansol-two-dead.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/india-coal-mine-explosion-48-trapped-asansol-two-dead.html</guid>
-      <description>Rescue teams were still fighting toxic gas on Monday evening to reach dozens of miners trapped since Sunday night in a West Bengal coal mine, as police arrested two officials of the private firm running the pit and searched for five more.</description>
-      <pubDate>Mon, 14 Dec 2026 03:16:42 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-india-coal-mine-explosion-48-trapped-asansol-two-dead.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
