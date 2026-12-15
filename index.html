@@ -23648,11 +23648,35 @@ function rebuildFromFeeds(){
   try { if (typeof searchOverlay !== "undefined" && searchOverlay && !searchOverlay.classList.contains("hidden") && searchInput && searchInput.value.trim().length >= 2) runSearch(); } catch (e) {}
 }
 /* All feeds fetch concurrently; each arrival merges and re-renders on
-   its own, so the first successful feed already updates the page. */
+   its own, so the first successful feed already updates the page.
+   Watchdog fix 2026-12-15 (14:24 PKT run): the homepage dataset flipped
+   minute to minute between a fresh set and a stale set (browser watch
+   14:20-14:24 PKT: Live top 1:44 PM, then 12:56 PM for two ticks, then
+   2:19 PM, while Last updated advanced every minute). Two races fed it:
+   (1) overlapping ticks — a slow tick's arrivals landed after the next
+   tick had already merged fresher data and overwrote it with the older
+   fetch; (2) fetchFeedText races five CORS proxies and takes the first
+   valid reply, so one tick can win a proxy's stale cached copy of a
+   feed and replace the fresher list wholesale. Guards: only the latest
+   loadNews generation may write feedResults or stamp the clock, and a
+   feed list whose newest story is older than the list already held is
+   a stale copy and never replaces it. A feed can still rotate stories
+   out normally whenever its newest story is as new as before. */
+var loadGen = 0;
+function feedNewestMs(list){
+  var m = 0;
+  (list || []).forEach(function(s){
+    var t = s && s.time ? +s.time : 0;
+    if (t > m) m = t;
+  });
+  return m;
+}
 function loadNews(){
+  var gen = ++loadGen;
   setUpdating(true);
   var remaining = FEEDS.length;
   function finishOne(){
+    if (gen !== loadGen) return; /* a newer tick owns the clock now */
     remaining--;
     stampUpdated();
     if (remaining <= 0){
@@ -23662,7 +23686,11 @@ function loadNews(){
   }
   FEEDS.forEach(function(f, i){
     fetchFeed(f).then(function(list){
-      if (list && list.length) feedResults[i] = list;
+      if (gen !== loadGen) return; /* stale tick: never overwrite fresher data */
+      if (list && list.length){
+        var prev = feedResults[i];
+        if (!prev || feedNewestMs(list) >= feedNewestMs(prev)) feedResults[i] = list;
+      }
       rebuildFromFeeds();
     }).catch(function(){}).then(finishOne);
   });
