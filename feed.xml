@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:23:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:42:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Twelve More Women Accuse West Ham Co-Owner David Sullivan of Sexual Misconduct</title>
+      <link>https://wireminute.com/s/west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.html</guid>
+      <description>Twelve more women have accused West Ham United co-owner David Sullivan of sexual abuse and predatory behaviour, taking the number of public accusers to 19, in claims he categorically denies.</description>
+      <pubDate>Tue, 15 Dec 2026 22:42:24 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Michigan Sues Meta, Says Scam Ads Were Projected to Bring In $16 Billion</title>
       <link>https://wireminute.com/s/michigan-sues-meta-scam-ads-16-billion-projection.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 19:39:21 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ecuador-peru-90-day-el-nino-emergencies-dengue-floods.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gunmen Kill 13 at House Gathering in Colombia&apos;s Cauca as Weekend Violence Spreads</title>
-      <link>https://wireminute.com/s/colombia-cauca-gunmen-kill-13-house-gathering-padilla.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/colombia-cauca-gunmen-kill-13-house-gathering-padilla.html</guid>
-      <description>At least 13 people were killed when gunmen opened fire on a gathering at a house in Colombia&apos;s southwestern Cauca department late on Sunday, President Abelardo de la Espriella said on Monday, in one of the deadliest mass killings in the country this year.</description>
-      <pubDate>Mon, 14 Dec 2026 19:23:53 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-colombia-cauca-gunmen-kill-13-house-gathering-padilla.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
