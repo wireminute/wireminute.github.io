@@ -23437,11 +23437,9 @@ function stampUpdated(){
    so the page re-renders as feeds land and never shrinks back to a
    partial or empty state while a refresh is in flight. */
 var feedResults = {};
-var liveAuthoritative = false;
 function rebuildFromFeeds(){
   var merged = [];
   Object.keys(feedResults).forEach(function(k){ merged = merged.concat(feedResults[k]); });
-  var liveCount = merged.length;
   /* Snapshot fallback (Health-empty fix, 2026-11-14): the baked snapshot
      stays in the stream even after the live set takes over, so a section
      whose feeds fail (a CORS-proxy hiccup) never goes empty. Snapshot
@@ -23450,18 +23448,22 @@ function rebuildFromFeeds(){
   var snapHave = {};
   merged.forEach(function(s){ snapHave[s.id] = 1; });
   hydrateStories(INITIAL_STORIES).forEach(function(s){ if (!snapHave[s.id]) merged.push(s); });
-  if (!liveAuthoritative){
-    /* The live set only takes over once it is a healthy size; until
-       then the boot data (cache/snapshot) stays merged in, so a weak
-       connection can add fresh stories but can never shrink the page
-       back towards empty. */
-    if (liveCount >= 20) liveAuthoritative = true;
-    else {
-      var have = {};
-      merged.forEach(function(s){ have[s.id] = 1; });
-      allStories.forEach(function(s){ if (!have[s.id]) merged.push(s); });
-    }
-  }
+  /* Watchdog fix 2026-12-15 (14:40 PKT, same run): stories already on
+     the page stay merged in on EVERY rebuild, not only until the live
+     set first reaches a healthy size. The old liveAuthoritative gate
+     dropped the boot/session set the moment 20+ live stories arrived,
+     so when that first live set was a stale proxy copy the page
+     regressed on initial load (browser-verified live 14:33 PKT: fresh
+     2:19 PM set painted, then replaced by a 12:56 PM set, recovering
+     only to 1:33 PM). Retention is bounded: the uniq pass below
+     48h-filters, near-dup-drops reworded twins and Originals' wire
+     twins, sorts newest-first and caps the stream at 220, so a
+     retained story rotates out as fresher stories arrive — it just
+     can never vanish in a stale tick. Live copies win on duplicate
+     ids because they are merged first. */
+  var have = {};
+  merged.forEach(function(s){ have[s.id] = 1; });
+  allStories.forEach(function(s){ if (!have[s.id]) merged.push(s); });
   if (!merged.length) return;
   /* Near-dup pass (watchdog fix, 2026-11-14): drop a story whose headline
      is a near-duplicate of one already kept, or of one of our own
