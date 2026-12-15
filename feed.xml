@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:48:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:10:42 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Congress Votes to End 53-Year Ban on Supersonic Flight Over America</title>
+      <link>https://wireminute.com/s/congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.html</guid>
+      <description>American lawmakers have given final approval to legislation that orders the government to lift the ban on supersonic air travel over land, a restriction that has stood for more than half a century.</description>
+      <pubDate>Tue, 15 Dec 2026 00:10:42 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Morocco Names First Ambassador to Israel as Ties Deepen Under Eisenkot</title>
       <link>https://wireminute.com/s/morocco-first-ambassador-israel-bentahila-eisenkot-embassy.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 13 Dec 2026 23:35:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-host-eisenkot-mar-a-lago-first-meeting-iran-gaza.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bottom Club Crystal Palace Beat Manchester United as Mateta Double Deepens Relegation Crisis</title>
-      <link>https://wireminute.com/s/crystal-palace-beat-manchester-united-mateta-double-relegation.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/crystal-palace-beat-manchester-united-mateta-double-relegation.html</guid>
-      <description>Manchester United lost 2-1 at bottom club Crystal Palace on Sunday, a result that left the two sides level on points at the foot of the Premier League and deepened the crisis around Mauricio Pochettino.</description>
-      <pubDate>Sun, 13 Dec 2026 23:13:13 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-crystal-palace-beat-manchester-united-mateta-double-relegation.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
