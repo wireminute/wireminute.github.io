@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:41:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Border Patrol Agent Charged With Murder Over Nurse Alex Pretti Shooting in Minneapolis</title>
+      <link>https://wireminute.com/s/border-patrol-agent-charged-murder-alex-pretti-minneapolis.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/border-patrol-agent-charged-murder-alex-pretti-minneapolis.html</guid>
+      <description>A United States Border Patrol agent has been charged with murder nearly eleven months after intensive care nurse Alex Pretti was shot dead during an immigration enforcement operation in Minneapolis, in a case prosecutors say was built frame by frame from video of the killing.</description>
+      <pubDate>Tue, 15 Dec 2026 22:03:37 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-border-patrol-agent-charged-murder-alex-pretti-minneapolis.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>House Democrats Vow to Chase 2.5 Million Unreleased Epstein Pages in New Congress</title>
       <link>https://wireminute.com/s/house-democrats-epstein-roadmap-25-million-pages-unreleased.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 19:06:41 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-us-supreme-court-ten-commandments-texas-louisiana-classrooms.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>AI Hackers Breach NASA, Energy Department and Patent Office in Wave Hitting 80 US Agencies</title>
-      <link>https://wireminute.com/s/nasa-energy-patent-office-ai-hacking-wave-us-agencies.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nasa-energy-patent-office-ai-hacking-wave-us-agencies.html</guid>
-      <description>A fresh wave of AI powered break-ins has hit NASA, the US Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government bodies, after attackers exploited a recently disclosed flaw in widely used Microsoft server software.</description>
-      <pubDate>Mon, 14 Dec 2026 13:02:43 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-nasa-energy-patent-office-ai-hacking-wave-us-agencies.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
