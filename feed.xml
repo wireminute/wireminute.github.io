@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:42:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:01:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tesla Wins EU-Wide Vote for Assisted Driving, Rollout Expected in January</title>
+      <link>https://wireminute.com/s/tesla-assisted-driving-eu-wide-approval-vote-january-rollout.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/tesla-assisted-driving-eu-wide-approval-vote-january-rollout.html</guid>
+      <description>European Union member states have voted to let Tesla roll out its supervised assisted driving system across the whole bloc, clearing the biggest regulatory hurdle yet for the technology in Europe.</description>
+      <pubDate>Tue, 15 Dec 2026 23:01:37 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-tesla-assisted-driving-eu-wide-approval-vote-january-rollout.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Twelve More Women Accuse West Ham Co-Owner David Sullivan of Sexual Misconduct</title>
       <link>https://wireminute.com/s/west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 20:05:54 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-meta-instagram-facebook-whatsapp-outage-restored-technical-issue.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ecuador and Peru Declare Twin 90 Day El Nino Emergencies as Floods and Dengue Surge</title>
-      <link>https://wireminute.com/s/ecuador-peru-90-day-el-nino-emergencies-dengue-floods.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ecuador-peru-90-day-el-nino-emergencies-dengue-floods.html</guid>
-      <description>Ecuador and Peru have each declared 90 day emergencies over El Nino, with Quito racing to fund flood recovery while Lima battles a dengue outbreak that has already killed 252 people this year.</description>
-      <pubDate>Mon, 14 Dec 2026 19:39:21 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ecuador-peru-90-day-el-nino-emergencies-dengue-floods.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
