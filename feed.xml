@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:02:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:19:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google Locks Away New Cyber AI After It Finds 140 Hidden Chrome Flaws</title>
+      <link>https://wireminute.com/s/google-gemini-titanium-cyber-model-140-chromium-flaws.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/google-gemini-titanium-cyber-model-140-chromium-flaws.html</guid>
+      <description>Google has unveiled a powerful new artificial intelligence model built only for cyber defence, and says it uncovered 140 previously unknown flaws in the software behind its Chrome browser.</description>
+      <pubDate>Wed, 16 Dec 2026 20:19:58 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-google-gemini-titanium-cyber-model-140-chromium-flaws.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Four UN Peacekeepers Killed as Israeli Shell Hits Post in Southern Syria</title>
       <link>https://wireminute.com/s/four-un-peacekeepers-killed-israeli-shell-southern-syria.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 00:10:42 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Morocco Names First Ambassador to Israel as Ties Deepen Under Eisenkot</title>
-      <link>https://wireminute.com/s/morocco-first-ambassador-israel-bentahila-eisenkot-embassy.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/morocco-first-ambassador-israel-bentahila-eisenkot-embassy.html</guid>
-      <description>Morocco has appointed Zineb Bentahila as its first ambassador to Israel, a historic step that upgrades ties between the two countries nearly six years after they restored relations.</description>
-      <pubDate>Mon, 14 Dec 2026 23:48:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-morocco-first-ambassador-israel-bentahila-eisenkot-embassy.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
