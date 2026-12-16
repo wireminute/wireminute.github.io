@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:02:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Four UN Peacekeepers Killed as Israeli Shell Hits Post in Southern Syria</title>
+      <link>https://wireminute.com/s/four-un-peacekeepers-killed-israeli-shell-southern-syria.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/four-un-peacekeepers-killed-israeli-shell-southern-syria.html</guid>
+      <description>Four United Nations peacekeepers have been killed and 12 others wounded after an Israeli artillery shell struck a UN position in the Mount Hermon area of southern Syria, in a hit Israel says was inadvertent.</description>
+      <pubDate>Wed, 16 Dec 2026 20:02:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-four-un-peacekeepers-killed-israeli-shell-southern-syria.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Conjoined Twins Die in Gaza Days After Birth as Evacuation for Surgery Never Came</title>
       <link>https://wireminute.com/s/gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 23:48:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-morocco-first-ambassador-israel-bentahila-eisenkot-embassy.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cloudflare Signs $8.6 Billion AI Deal With Unnamed US Company in Seven Year Bet</title>
-      <link>https://wireminute.com/s/cloudflare-8-6-billion-ai-deal-unnamed-us-company-seven-years.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cloudflare-8-6-billion-ai-deal-unnamed-us-company-seven-years.html</guid>
-      <description>Cloudflare has signed a seven year agreement worth more than $8.6 billion with an unnamed United States artificial intelligence company, a huge bet on the computing power needed to run AI agents at scale.</description>
-      <pubDate>Mon, 14 Dec 2026 23:32:28 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-cloudflare-8-6-billion-ai-deal-unnamed-us-company-seven-years.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
