@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:02:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:19:49 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia Halts China AI Chip Shipments It Was Allowed to Sell, in Sharp Strategy Reversal</title>
+      <link>https://wireminute.com/s/nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.html</guid>
+      <description>Nvidia has told Chinese customers it is suspending shipments of several artificial intelligence chips it is permitted to sell in China under United States export controls, two people familiar with the matter said, reversing years of effort to keep selling lower powered products there.</description>
+      <pubDate>Wed, 16 Dec 2026 00:19:49 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russian Missiles Kill Seven in Kyiv Hours After Prisoner Swap, Woman Dead in Dnipro</title>
       <link>https://wireminute.com/s/russian-missiles-kill-seven-kyiv-woman-dnipro-prisoner-swap.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 21:34:10 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-putin-g20-video-peace-conditions-europe-why-not-today.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Saudi Arabia Intercepts Houthi Ballistic Missile Fired at Riyadh a Day After Drone Attack</title>
-      <link>https://wireminute.com/s/houthi-drone-thwarted-riyadh-civilian-site-olaya-boom-ambulances.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-thwarted-riyadh-civilian-site-olaya-boom-ambulances.html</guid>
-      <description>Saudi led coalition air defences intercepted and destroyed a ballistic missile fired by Yemen&apos;s Houthis towards Riyadh early on Tuesday, a day after a drone attack on a civilian site in the capital was thwarted.</description>
-      <pubDate>Mon, 14 Dec 2026 21:16:35 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-thwarted-riyadh-civilian-site-olaya-boom-ambulances.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
