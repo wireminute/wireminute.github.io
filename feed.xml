@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:25:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:45:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Conjoined Twins Die in Gaza Days After Birth as Evacuation for Surgery Never Came</title>
+      <link>https://wireminute.com/s/gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.html</guid>
+      <description>Newborn conjoined twins have died in Gaza City days after their birth, after doctors said the specialist operation they needed could not be done inside the territory and an urgent transfer abroad never happened.</description>
+      <pubDate>Wed, 16 Dec 2026 19:45:40 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>No 64-Team World Cup: FIFA Locks 2030 at 48 and Gives All Six Hosts Automatic Places</title>
       <link>https://wireminute.com/s/fifa-rejects-64-team-2030-world-cup-48-quotas-six-hosts.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 23:32:28 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-cloudflare-8-6-billion-ai-deal-unnamed-us-company-seven-years.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Jensen Huang Skips Trump G20 Dinner at Last Minute as Nvidia Scandal Shadows Summit</title>
-      <link>https://wireminute.com/s/jensen-huang-skips-trump-g20-dinner-last-minute-nvidia.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/jensen-huang-skips-trump-g20-dinner-last-minute-nvidia.html</guid>
-      <description>Nvidia chief executive Jensen Huang pulled out of President Donald Trump G20 gathering in Florida at the last minute, skipping a star studded dinner at Mar-a-Lago while scrutiny over his personal relationship and Nvidia chip dealings intensifies in Washington.</description>
-      <pubDate>Mon, 14 Dec 2026 23:16:15 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-jensen-huang-skips-trump-g20-dinner-last-minute-nvidia.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
