@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:37:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:57:26 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>G7 Warns of Fighters and Weapons Massing on Sudan Ethiopia Border as Drone Hits Gedaref</title>
+      <link>https://wireminute.com/s/g7-warns-sudan-ethiopia-border-buildup-rsf-gedaref-drone-attack.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/g7-warns-sudan-ethiopia-border-buildup-rsf-gedaref-drone-attack.html</guid>
+      <description>The Group of Seven nations has voiced deep concern over reports of fighters, military equipment and weaponry gathering along the border between Ethiopia and Sudan, urging every party to show maximum restraint and talk before tensions turn into a wider war.</description>
+      <pubDate>Wed, 16 Dec 2026 20:57:26 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-g7-warns-sudan-ethiopia-border-buildup-rsf-gedaref-drone-attack.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hundreds More US Troops Headed to Guantanamo as Trump Turns Up Pressure on Cuba</title>
       <link>https://wireminute.com/s/pentagon-hundreds-troops-guantanamo-training-trump-cuba-pressure.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 00:47:44 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-venezuela-rodriguez-mass-pardon-1200-political-cases.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cyprus Raids Smash 48 Million Euro Crypto Scam That Hit 2,600 Victims Across Europe</title>
-      <link>https://wireminute.com/s/cyprus-raids-smash-48-million-euro-crypto-scam-2600-victims-europe.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cyprus-raids-smash-48-million-euro-crypto-scam-2600-victims-europe.html</guid>
-      <description>A Europe wide cryptocurrency investment fraud has been broken up after raids in Cyprus, with French prosecutors putting the losses at about 48 million euros and the victim count at 2,600 people.</description>
-      <pubDate>Tue, 15 Dec 2026 00:31:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-cyprus-raids-smash-48-million-euro-crypto-scam-2600-victims-europe.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
