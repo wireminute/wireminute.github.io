@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:12:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:08:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Banks Push Back as OpenAI Seeks Bigger Credit Line Before Planned Listing</title>
+      <link>https://wireminute.com/s/openai-banks-resist-expanding-credit-facility-ipo.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/openai-banks-resist-expanding-credit-facility-ipo.html</guid>
+      <description>Some banks are resisting OpenAI&apos;s push to enlarge a $5.2 billion revolving credit facility, a sign of lender caution as the artificial intelligence company prepares for a planned public listing.</description>
+      <pubDate>Wed, 16 Dec 2026 19:08:44 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-openai-banks-resist-expanding-credit-facility-ipo.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Cuba to Free 709 Prisoners in Christmas Pardons as US Pressure Mounts</title>
       <link>https://wireminute.com/s/cuba-pardons-709-prisoners-christmas-us-pressure.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 22:58:59 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-beirut-port-blast-judge-summons-former-pm-diab-30-officials-indictment.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Saudi Arabia Finalises $24.3 Billion Deal for 48 F-35 Jets, Set to Become First Arab Buyer of Stealth Fighter</title>
-      <link>https://wireminute.com/s/saudi-arabia-finalises-24-billion-f-35-deal-48-jets-first-arab-buyer.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-arabia-finalises-24-billion-f-35-deal-48-jets-first-arab-buyer.html</guid>
-      <description>Saudi Arabia and the United States have finalised an agreement allowing Riyadh to buy up to 48 F-35 stealth fighter jets in a package worth as much as $24.3 billion, clearing the way for the kingdom to become the first Arab country to operate the aircraft.</description>
-      <pubDate>Mon, 14 Dec 2026 22:38:48 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-arabia-finalises-24-billion-f-35-deal-48-jets-first-arab-buyer.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
