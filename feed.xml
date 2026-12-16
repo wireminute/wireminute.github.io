@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:53:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:22:55 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthis Claim Six Attacks on Saudi Arabia, From Riyadh Towers to Jeddah Port</title>
+      <link>https://wireminute.com/s/houthis-claim-six-attacks-saudi-arabia-riyadh-jeddah-jubail.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-claim-six-attacks-saudi-arabia-riyadh-jeddah-jubail.html</guid>
+      <description>Yemen&apos;s Houthis said they carried out six major operations across Saudi Arabia, naming targets in Riyadh, Jeddah, Jubail and Jazan, hours after Saudi authorities said they had intercepted a ballistic missile and six drones.</description>
+      <pubDate>Wed, 16 Dec 2026 01:22:55 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-claim-six-attacks-saudi-arabia-riyadh-jeddah-jubail.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Hosts Xi for Private G20 Dinner, Says AI Guardrails May Be the Most Important Topic</title>
       <link>https://wireminute.com/s/trump-xi-private-dinner-ai-guardrails-g20-doral.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 14 Dec 2026 22:11:41 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-says-sign-india-trade-deal-g20-delhi-no-signing-planned.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump-Appointed Judge Throws Out Comey Leak Case, Calls Prosecutors&apos; Legal Theory a &apos;Frankenstein&apos;s Monster&apos;</title>
-      <link>https://wireminute.com/s/judge-dismisses-comey-classified-leak-case-frankenstein.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/judge-dismisses-comey-classified-leak-case-frankenstein.html</guid>
-      <description>A federal judge appointed by President Donald Trump has dismissed the criminal case accusing former FBI director James Comey of authorising a classified leak a decade ago, ruling prosecutors filed it too late and in the wrong way.</description>
-      <pubDate>Mon, 14 Dec 2026 21:53:29 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-judge-dismisses-comey-classified-leak-case-frankenstein.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
