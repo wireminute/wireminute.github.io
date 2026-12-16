@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:19:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:37:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hundreds More US Troops Headed to Guantanamo as Trump Turns Up Pressure on Cuba</title>
+      <link>https://wireminute.com/s/pentagon-hundreds-troops-guantanamo-training-trump-cuba-pressure.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pentagon-hundreds-troops-guantanamo-training-trump-cuba-pressure.html</guid>
+      <description>The Pentagon is preparing to send hundreds of additional American troops to its naval base at Guantanamo Bay in Cuba for training exercises, a move officials say would show Washington can act quickly if President Donald Trump orders military action.</description>
+      <pubDate>Wed, 16 Dec 2026 20:37:09 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pentagon-hundreds-troops-guantanamo-training-trump-cuba-pressure.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Google Locks Away New Cyber AI After It Finds 140 Hidden Chrome Flaws</title>
       <link>https://wireminute.com/s/google-gemini-titanium-cyber-model-140-chromium-flaws.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 00:31:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-cyprus-raids-smash-48-million-euro-crypto-scam-2600-victims-europe.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Congress Votes to End 53-Year Ban on Supersonic Flight Over America</title>
-      <link>https://wireminute.com/s/congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.html</guid>
-      <description>American lawmakers have given final approval to legislation that orders the government to lift the ban on supersonic air travel over land, a restriction that has stood for more than half a century.</description>
-      <pubDate>Tue, 15 Dec 2026 00:10:42 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-congress-lifts-53-year-us-supersonic-flight-ban-faa-rules.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
