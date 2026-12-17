@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:11:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:23:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FIFA Scraps Peace Prize Format After Trump Award Backlash, No Winner This Year</title>
+      <link>https://wireminute.com/s/fifa-revamps-peace-prize-after-trump-award-backlash-no-2026-winner.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fifa-revamps-peace-prize-after-trump-award-backlash-no-2026-winner.html</guid>
+      <description>FIFA is rebuilding its Peace Prize around football itself after the first award, handed to United States President Donald Trump last year, drew a year of criticism, and no winner will be named for 2026.</description>
+      <pubDate>Thu, 17 Dec 2026 20:23:24 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-fifa-revamps-peace-prize-after-trump-award-backlash-no-2026-winner.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Hits Eight Oil Tankers in a Day, a Record Since the War Began</title>
       <link>https://wireminute.com/s/iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 00:19:49 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Missiles Kill Seven in Kyiv Hours After Prisoner Swap, Woman Dead in Dnipro</title>
-      <link>https://wireminute.com/s/russian-missiles-kill-seven-kyiv-woman-dnipro-prisoner-swap.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-missiles-kill-seven-kyiv-woman-dnipro-prisoner-swap.html</guid>
-      <description>Russian ballistic missiles struck Kyiv on Tuesday evening, killing at least seven people and injuring 12, hours after Ukraine welcomed home 500 prisoners in the first stage of the largest exchange of the war.</description>
-      <pubDate>Wed, 16 Dec 2026 00:02:21 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-missiles-kill-seven-kyiv-woman-dnipro-prisoner-swap.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
