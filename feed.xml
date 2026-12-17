@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:35:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:51:56 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nigeria Goes Dark Again as Grid Collapses Twice in 24 Hours</title>
+      <link>https://wireminute.com/s/nigeria-grid-collapses-second-time-24-hours-sabotage-probe.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nigeria-grid-collapses-second-time-24-hours-sabotage-probe.html</guid>
+      <description>Nigeria was plunged into a nationwide blackout on Thursday for the second time in less than 24 hours, and the grid operator says sabotage or outside interference cannot be ruled out.</description>
+      <pubDate>Thu, 17 Dec 2026 19:51:56 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-nigeria-grid-collapses-second-time-24-hours-sabotage-probe.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ebola Reaches Congo River Port as Kinshasa Megacity Braces for the Virus</title>
       <link>https://wireminute.com/s/ebola-reaches-kisangani-port-kinshasa-megacity-threat-congo-river.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 23:34:51 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-zelenskyy-not-good-president-election-step-down.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla Wins EU-Wide Vote for Assisted Driving, Rollout Expected in January</title>
-      <link>https://wireminute.com/s/tesla-assisted-driving-eu-wide-approval-vote-january-rollout.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tesla-assisted-driving-eu-wide-approval-vote-january-rollout.html</guid>
-      <description>European Union member states have voted to let Tesla roll out its supervised assisted driving system across the whole bloc, clearing the biggest regulatory hurdle yet for the technology in Europe.</description>
-      <pubDate>Tue, 15 Dec 2026 23:01:37 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-tesla-assisted-driving-eu-wide-approval-vote-january-rollout.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
