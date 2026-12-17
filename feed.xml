@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:33:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:23:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Senate Overrides Trump&apos;s Epstein Veto, Making Files Bill Law in Rare Rebuke</title>
+      <link>https://wireminute.com/s/trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.html</guid>
+      <description>The Senate voted on Thursday to override President Donald Trump&apos;s veto of a bill forcing wider release of Jeffrey Epstein records, clearing the two thirds threshold hours after the House did the same and making the measure law without his signature.</description>
+      <pubDate>Thu, 17 Dec 2026 05:23:07 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UN Faces Leaderless New Year as Security Council Deadlocks Again on Guterres Successor</title>
       <link>https://wireminute.com/s/un-security-council-deadlock-secretary-general-successor-guterres.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 22:23:48 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-michigan-sues-meta-scam-ads-16-billion-projection.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Border Patrol Agent Charged With Murder Over Nurse Alex Pretti Shooting in Minneapolis</title>
-      <link>https://wireminute.com/s/border-patrol-agent-charged-murder-alex-pretti-minneapolis.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/border-patrol-agent-charged-murder-alex-pretti-minneapolis.html</guid>
-      <description>A United States Border Patrol agent has been charged with murder nearly eleven months after intensive care nurse Alex Pretti was shot dead during an immigration enforcement operation in Minneapolis, in a case prosecutors say was built frame by frame from video of the killing.</description>
-      <pubDate>Tue, 15 Dec 2026 22:03:37 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-border-patrol-agent-charged-murder-alex-pretti-minneapolis.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
