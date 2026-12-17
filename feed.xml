@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:22:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:27:45 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Stocks Surge as Nasdaq Jumps 4.1% and Nvidia Leads AI Chip Rally</title>
+      <link>https://wireminute.com/s/us-stocks-surge-nasdaq-jumps-4-percent-nvidia-ai-chip-rally.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-stocks-surge-nasdaq-jumps-4-percent-nvidia-ai-chip-rally.html</guid>
+      <description>American shares surged for a second straight day on Thursday, with the Nasdaq closing more than 4 percent higher as investors rushed back into artificial intelligence and semiconductor stocks.</description>
+      <pubDate>Thu, 17 Dec 2026 23:27:45 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-stocks-surge-nasdaq-jumps-4-percent-nvidia-ai-chip-rally.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>California Sues Trump Administration Over $2.26 Billion Medicaid Freeze for Home Care</title>
       <link>https://wireminute.com/s/california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 19:25:34 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-fifa-rejects-64-team-2030-world-cup-48-quotas-six-hosts.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Banks Push Back as OpenAI Seeks Bigger Credit Line Before Planned Listing</title>
-      <link>https://wireminute.com/s/openai-banks-resist-expanding-credit-facility-ipo.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/openai-banks-resist-expanding-credit-facility-ipo.html</guid>
-      <description>Some banks are resisting OpenAI&apos;s push to enlarge a $5.2 billion revolving credit facility, a sign of lender caution as the artificial intelligence company prepares for a planned public listing.</description>
-      <pubDate>Wed, 16 Dec 2026 19:08:44 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-openai-banks-resist-expanding-credit-facility-ipo.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
