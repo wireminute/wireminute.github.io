@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:23:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:38:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More People Left the US Than Arrived for First Time in 72 Years</title>
+      <link>https://wireminute.com/s/us-net-migration-negative-first-time-72-years-population-growth-record-low.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-net-migration-negative-first-time-72-years-population-growth-record-low.html</guid>
+      <description>The United States recorded a net loss of migrants over the past year for the first time since 1954, leaving the country growing at the slowest pace in its recorded history.</description>
+      <pubDate>Thu, 17 Dec 2026 20:38:58 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-net-migration-negative-first-time-72-years-population-growth-record-low.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>FIFA Scraps Peace Prize Format After Trump Award Backlash, No Winner This Year</title>
       <link>https://wireminute.com/s/fifa-revamps-peace-prize-after-trump-award-backlash-no-2026-winner.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 00:53:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-xi-private-dinner-ai-guardrails-g20-doral.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nvidia Halts China AI Chip Shipments It Was Allowed to Sell, in Sharp Strategy Reversal</title>
-      <link>https://wireminute.com/s/nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.html</guid>
-      <description>Nvidia has told Chinese customers it is suspending shipments of several artificial intelligence chips it is permitted to sell in China under United States export controls, two people familiar with the matter said, reversing years of effort to keep selling lower powered products there.</description>
-      <pubDate>Wed, 16 Dec 2026 00:19:49 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-nvidia-halts-china-ai-chip-shipments-export-rules-huang-scrutiny.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
