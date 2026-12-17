@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:38:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:57:42 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Britain to Abolish 700-Year-Old House of Lords, King Charles Seeks Assurances</title>
+      <link>https://wireminute.com/s/uk-burnham-abolish-house-of-lords-elected-senate-700-years.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/uk-burnham-abolish-house-of-lords-elected-senate-700-years.html</guid>
+      <description>Prime Minister Andy Burnham has announced that Britain will scrap its unelected House of Lords after some 700 years and replace it with an elected senate, drawing a rare public response from Buckingham Palace.</description>
+      <pubDate>Thu, 17 Dec 2026 20:57:42 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-uk-burnham-abolish-house-of-lords-elected-senate-700-years.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>More People Left the US Than Arrived for First Time in 72 Years</title>
       <link>https://wireminute.com/s/us-net-migration-negative-first-time-72-years-population-growth-record-low.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 01:22:55 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-claim-six-attacks-saudi-arabia-riyadh-jeddah-jubail.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Hosts Xi for Private G20 Dinner, Says AI Guardrails May Be the Most Important Topic</title>
-      <link>https://wireminute.com/s/trump-xi-private-dinner-ai-guardrails-g20-doral.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-xi-private-dinner-ai-guardrails-g20-doral.html</guid>
-      <description>United States President Donald Trump hosted Chinese President Xi Jinping for a private dinner after the G20 summit in Florida, saying the two leaders would discuss whether their countries should set shared safeguards for artificial intelligence.</description>
-      <pubDate>Wed, 16 Dec 2026 00:53:09 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-xi-private-dinner-ai-guardrails-g20-doral.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
