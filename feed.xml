@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:51:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:11:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Hits Eight Oil Tankers in a Day, a Record Since the War Began</title>
+      <link>https://wireminute.com/s/iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.html</guid>
+      <description>Iran struck at least eight oil tankers across the Gulf within 24 hours on Thursday, the largest number of tanker attacks in a single day since the war with the United States and Israel began in February, maritime security sources said.</description>
+      <pubDate>Thu, 17 Dec 2026 20:11:07 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nigeria Goes Dark Again as Grid Collapses Twice in 24 Hours</title>
       <link>https://wireminute.com/s/nigeria-grid-collapses-second-time-24-hours-sabotage-probe.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 00:02:21 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russian-missiles-kill-seven-kyiv-woman-dnipro-prisoner-swap.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Calls Zelenskyy &apos;Not a Good President&apos;, Says Hold Election or Step Down</title>
-      <link>https://wireminute.com/s/trump-zelenskyy-not-good-president-election-step-down.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-zelenskyy-not-good-president-election-step-down.html</guid>
-      <description>US President Donald Trump has publicly urged Ukrainian President Volodymyr Zelenskyy to hold an election or step aside, sharpening his pressure on Kyiv as he closes the G20 summit in Florida.</description>
-      <pubDate>Tue, 15 Dec 2026 23:34:51 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-zelenskyy-not-good-president-election-step-down.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
