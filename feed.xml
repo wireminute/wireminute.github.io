@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:11:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:35:10 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ebola Reaches Congo River Port as Kinshasa Megacity Braces for the Virus</title>
+      <link>https://wireminute.com/s/ebola-reaches-kisangani-port-kinshasa-megacity-threat-congo-river.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ebola-reaches-kisangani-port-kinshasa-megacity-threat-congo-river.html</guid>
+      <description>Health officials in the Democratic Republic of Congo are racing to stop Ebola travelling down the Congo River from the port city of Kisangani to Kinshasa, a capital of more than 17 million people where the virus has not yet been confirmed.</description>
+      <pubDate>Thu, 17 Dec 2026 19:35:10 GMT</pubDate>
+      <category>Health</category>
+      <enclosure url="https://wireminute.com/images/thumb-ebola-reaches-kisangani-port-kinshasa-megacity-threat-congo-river.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>ICC Unseals Arrest Warrants for Two Venezuelan Security Chiefs Over Torture and Rape</title>
       <link>https://wireminute.com/s/icc-unseals-arrest-warrants-venezuela-security-officials-torture-rape.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 23:01:37 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-tesla-assisted-driving-eu-wide-approval-vote-january-rollout.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Twelve More Women Accuse West Ham Co-Owner David Sullivan of Sexual Misconduct</title>
-      <link>https://wireminute.com/s/west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.html</guid>
-      <description>Twelve more women have accused West Ham United co-owner David Sullivan of sexual abuse and predatory behaviour, taking the number of public accusers to 19, in claims he categorically denies.</description>
-      <pubDate>Tue, 15 Dec 2026 22:42:24 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
