@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:18:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:49:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mudslide Buries Hillside Homes in Peru Andes, Killing 13 With Four Missing</title>
+      <link>https://wireminute.com/s/peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.html</guid>
+      <description>A torrent of mud and rock swept down a rain soaked slope in Peru central Andes on Wednesday night, burying homes in the Ascension district of Huancavelica and killing at least 13 people, with four others still missing.</description>
+      <pubDate>Thu, 17 Dec 2026 21:49:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Hid Troops in Gulf Hotels and Likely Broke War Laws, Rights Group Says</title>
       <link>https://wireminute.com/s/us-hid-troops-gulf-hotels-likely-broke-war-laws-amnesty.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 02:12:28 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-cuba-pardons-709-prisoners-christmas-us-pressure.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>One Blood Draw, About 100 Cancers: US Approves First Multi-Cancer Screening Test</title>
-      <link>https://wireminute.com/s/fda-approves-galleri-first-multi-cancer-blood-test-100-types-799.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/fda-approves-galleri-first-multi-cancer-blood-test-100-types-799.html</guid>
-      <description>United States regulators have approved Galleri, a prescription blood test that looks for signals from about 100 cancer types and subtypes in a single draw, the first test of its kind to win that approval.</description>
-      <pubDate>Wed, 16 Dec 2026 01:38:48 GMT</pubDate>
-      <category>Health</category>
-      <enclosure url="https://wireminute.com/images/thumb-fda-approves-galleri-first-multi-cancer-blood-test-100-types-799.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
