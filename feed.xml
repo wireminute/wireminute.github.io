@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:23:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:11:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ICC Unseals Arrest Warrants for Two Venezuelan Security Chiefs Over Torture and Rape</title>
+      <link>https://wireminute.com/s/icc-unseals-arrest-warrants-venezuela-security-officials-torture-rape.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/icc-unseals-arrest-warrants-venezuela-security-officials-torture-rape.html</guid>
+      <description>The International Criminal Court has made public arrest warrants for two senior Venezuelan security officials accused of crimes against humanity, including torture, rape and persecution of opponents of former president Nicolas Maduro.</description>
+      <pubDate>Thu, 17 Dec 2026 19:11:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-icc-unseals-arrest-warrants-venezuela-security-officials-torture-rape.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Senate Overrides Trump&apos;s Epstein Veto, Making Files Bill Law in Rare Rebuke</title>
       <link>https://wireminute.com/s/trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 22:42:24 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-west-ham-co-owner-david-sullivan-12-more-women-sexual-misconduct-claims.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Michigan Sues Meta, Says Scam Ads Were Projected to Bring In $16 Billion</title>
-      <link>https://wireminute.com/s/michigan-sues-meta-scam-ads-16-billion-projection.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/michigan-sues-meta-scam-ads-16-billion-projection.html</guid>
-      <description>Michigan has sued Meta and Instagram, accusing the company of knowingly profiting from fraudulent advertisements on Facebook and Instagram while telling users it was fighting scams.</description>
-      <pubDate>Tue, 15 Dec 2026 22:23:48 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-michigan-sues-meta-scam-ads-16-billion-projection.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
