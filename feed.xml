@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:22:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tanker Sinks Off Djibouti After Projectile Strike, Four Crew Missing</title>
+      <link>https://wireminute.com/s/tanker-sinks-off-djibouti-four-crew-missing-likely-houthi-attack.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/tanker-sinks-off-djibouti-four-crew-missing-likely-houthi-attack.html</guid>
+      <description>A Saudi-linked oil products tanker has sunk in the Gulf of Aden after being hit by an unknown projectile off Djibouti, leaving four of its 23 crew missing and a search under way near the Bab al-Mandeb strait.</description>
+      <pubDate>Thu, 17 Dec 2026 00:22:07 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-tanker-sinks-off-djibouti-four-crew-missing-likely-houthi-attack.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Samsung to Pour Up to $133 Billion Into US Chips, Adding Three More Texas Factories</title>
       <link>https://wireminute.com/s/samsung-raise-us-chip-investment-133-billion-three-more-texas-fabs.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 20:30:38 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-largest-prisoner-exchange-500-each-first-day.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Anthropic Co-Founder Says AI Singularity Began This Summer, Experts Push Back</title>
-      <link>https://wireminute.com/s/anthropic-jack-clark-singularity-began-summer.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/anthropic-jack-clark-singularity-began-summer.html</guid>
-      <description>Anthropic co-founder Jack Clark told a London audience that the long predicted moment when machines outpace human understanding is already under way, a claim other specialists quickly challenged.</description>
-      <pubDate>Tue, 15 Dec 2026 20:03:42 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-anthropic-jack-clark-singularity-began-summer.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
