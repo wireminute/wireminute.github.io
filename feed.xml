@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:49:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:22:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>California Sues Trump Administration Over $2.26 Billion Medicaid Freeze for Home Care</title>
+      <link>https://wireminute.com/s/california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.html</guid>
+      <description>California has sued the Trump administration over about 2.26 billion dollars in frozen Medicaid money, calling the hold on home care funding for roughly 900,000 people unlawful and politically driven.</description>
+      <pubDate>Thu, 17 Dec 2026 22:22:58 GMT</pubDate>
+      <category>Health</category>
+      <enclosure url="https://wireminute.com/images/thumb-california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mudslide Buries Hillside Homes in Peru Andes, Killing 13 With Four Missing</title>
       <link>https://wireminute.com/s/peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 19:08:44 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-openai-banks-resist-expanding-credit-facility-ipo.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba to Free 709 Prisoners in Christmas Pardons as US Pressure Mounts</title>
-      <link>https://wireminute.com/s/cuba-pardons-709-prisoners-christmas-us-pressure.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cuba-pardons-709-prisoners-christmas-us-pressure.html</guid>
-      <description>Cuba has announced presidential pardons for 709 people in custody as a Christmas gesture, without saying whether anyone jailed over political dissent is among those who will walk free.</description>
-      <pubDate>Wed, 16 Dec 2026 02:12:28 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-cuba-pardons-709-prisoners-christmas-us-pressure.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
