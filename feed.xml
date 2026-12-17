@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:06:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:29:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthi Projectile Hits Saudi Power Plant in Jazan, Cutting Power to Homes</title>
+      <link>https://wireminute.com/s/houthi-projectile-hits-jazan-power-plant-saudi-outage.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthi-projectile-hits-jazan-power-plant-saudi-outage.html</guid>
+      <description>A projectile fired by Yemen&apos;s Houthis struck a power plant in Saudi Arabia&apos;s southern Jazan region, briefly cutting electricity to homes in the area, Saudi officials said on Thursday.</description>
+      <pubDate>Thu, 17 Dec 2026 01:29:47 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthi-projectile-hits-jazan-power-plant-saudi-outage.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Italy Bans Social Media for Under-13s, Parent-Linked Accounts Only Until 15</title>
       <link>https://wireminute.com/s/italy-bans-social-media-under-13-parent-linked-accounts-15.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 15 Dec 2026 21:21:32 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-kushner-witkoff-refuse-say-russia-illegally-invaded-ukraine.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UK Opens Leak Inquiry After Ambassador Says Trump Putin Friendship Blocks Ukraine Peace</title>
-      <link>https://wireminute.com/s/uk-ambassador-leak-inquiry-trump-putin-friendship-blocking-ukraine-peace.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/uk-ambassador-leak-inquiry-trump-putin-friendship-blocking-ukraine-peace.html</guid>
-      <description>Britain has opened a leak inquiry after a private memo from its ambassador in Washington surfaced, warning that President Donald Trump&apos;s friendship with Russian President Vladimir Putin is holding back an end to the war in Ukraine.</description>
-      <pubDate>Tue, 15 Dec 2026 21:09:10 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-uk-ambassador-leak-inquiry-trump-putin-friendship-blocking-ukraine-peace.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
