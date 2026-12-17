@@ -23422,6 +23422,20 @@ function sameImgNearDup(a, ta, b, tb){
   }
   for (i = 0; i < ka.length; i++) if (tb[ka[i]]) inter++;
   var small = Math.min(ka.length, kb.length);
+  /* Watchdog fix 2026-12-18 (04:12 PKT run, human-eye pass): the same
+     Lutnick hearing story sat side-by-side on the homepage and as
+     Technology hero + next story ("US commerce secretary rejects blame
+     for Nvidia chips going to China in fiery hearing" vs "Lutnick faces
+     calls to quit as he rejects blame for Nvidia chip smuggling in fiery
+     hearing", browser-verified ~04:05 PKT) - identical photo, identical
+     timestamp and a byte-identical summary, but only 5 shared content
+     words (0.45 of the shorter title), under every bar here. Identical
+     photo + identical non-trivial summary is the same wire story
+     reworded, whatever the titles share; the figures guard above still
+     refuses conflicting numbers. Mirrored in tools/regen_snapshot.mjs
+     (which now extracts and applies sameImgNearDup too). */
+  var sa = (a.summary || "").trim(), sb = (b.summary || "").trim();
+  if (sa.length >= 40 && sa === sb) return true;
   if (inter >= 3 && inter / small >= 0.6) return true;
   /* Watchdog fix 2026-12-12 (08:57 PKT run, human-eye pass): the same IMF
      building photo sat under two headlines on the homepage and Facebook
@@ -24414,6 +24428,7 @@ function refreshOpenArticle(){
 }
 
 /* ---------- Instant first paint: localStorage cache / snapshot ---------- */
+/* Watchdog fix 2026-12-18 (04:12 PKT run): cache v97->v98, Lutnick duplicate-story sameImgNearDup summary fix; cached copies carry both twins. */
 /* Watchdog fix 2026-12-18 (03:42 PKT run): cache v96->v97, yrzgk4 Epstein brand-card IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */
 /* Watchdog fix 2026-12-17 (18:42 PKT run): cache v95->v96, PPP/PML-N + CM Maryam soft-hero IMAGE_OVERRIDES fixes ride in baked snapshot, cached copies would resurface. */
 /* Watchdog fix 2026-12-16 (17:27 PKT run): cache v82->v83, Newcastle stadium BREAKING-graphic IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */
@@ -24485,7 +24500,7 @@ function saveCache(){
         /* Watchdog fix 2026-12-13 (08:42 PKT run): cache v49->v50, "Islamabad's Moscow outreach" hero was B&W columnist portrait with grey offset block; IMAGE_OVERRIDES_BY_TITLE fix (sharp Commons Shehbaz-Putin handshake, President of Russia CC BY 4.0) rides in baked snapshot, cached copies would resurface. */
         /* Watchdog fix 2026-12-12 (17:55 PKT run): cache v47->v48, APP/Radio Pakistan attribution fix in cleanBodyText; cached Bajaur copy would resurface. */
         /* Watchdog fix 2026-12-12 (13:27 PKT run): cache v46->v47, Khawaja Asif blurred hero + Gaza protester-photo IMAGE_OVERRIDES fixes ride in baked snapshot, cached copies would resurface. */
-    var raw = localStorage.getItem("wm_cache_v97");
+    var raw = localStorage.getItem("wm_cache_v98");
       if (raw){
         var c = JSON.parse(raw);
         if (c && c.stories){
@@ -24495,7 +24510,7 @@ function saveCache(){
     } catch (e2) {}
     merged = dedupeNearDup(merged); /* watchdog fix 2026-11-26: never persist near-duplicate twins into wm_cache_v7 (see dedupeNearDup) */
     merged.sort(function(a, b){ return b.time - a.time; });
-    localStorage.setItem("wm_cache_v97", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
+    localStorage.setItem("wm_cache_v98", JSON.stringify({ at: Date.now(), stories: serializeStories(merged.slice(0, 120)) }));
     try { localStorage.removeItem("wm_cache_v1"); localStorage.removeItem("wm_cache_v2"); localStorage.removeItem("wm_cache_v3"); localStorage.removeItem("wm_cache_v4"); localStorage.removeItem("wm_cache_v5"); localStorage.removeItem("wm_cache_v6"); localStorage.removeItem("wm_cache_v7"); localStorage.removeItem("wm_cache_v8"); localStorage.removeItem("wm_cache_v9"); localStorage.removeItem("wm_cache_v10"); localStorage.removeItem("wm_cache_v11"); localStorage.removeItem("wm_cache_v12"); localStorage.removeItem("wm_cache_v13"); localStorage.removeItem("wm_cache_v14"); localStorage.removeItem("wm_cache_v15"); localStorage.removeItem("wm_cache_v16"); localStorage.removeItem("wm_cache_v22"); localStorage.removeItem("wm_cache_v23"); localStorage.removeItem("wm_cache_v24"); localStorage.removeItem("wm_cache_v25"); localStorage.removeItem("wm_cache_v26"); localStorage.removeItem("wm_cache_v27"); localStorage.removeItem("wm_cache_v28"); localStorage.removeItem("wm_cache_v29"); localStorage.removeItem("wm_cache_v30"); localStorage.removeItem("wm_cache_v31"); localStorage.removeItem("wm_cache_v32"); localStorage.removeItem("wm_cache_v33"); localStorage.removeItem("wm_cache_v38"); localStorage.removeItem("wm_cache_v39"); localStorage.removeItem("wm_cache_v40"); localStorage.removeItem("wm_cache_v41"); localStorage.removeItem("wm_cache_v42"); localStorage.removeItem("wm_cache_v43"); localStorage.removeItem("wm_cache_v44"); localStorage.removeItem("wm_cache_v45"); localStorage.removeItem("wm_cache_v46"); localStorage.removeItem("wm_cache_v47"); localStorage.removeItem("wm_cache_v48"); localStorage.removeItem("wm_cache_v49"); localStorage.removeItem("wm_cache_v50"); localStorage.removeItem("wm_cache_v51"); localStorage.removeItem("wm_cache_v53"); localStorage.removeItem("wm_cache_v54"); localStorage.removeItem("wm_cache_v55"); localStorage.removeItem("wm_cache_v56"); localStorage.removeItem("wm_cache_v57"); localStorage.removeItem("wm_cache_v58"); localStorage.removeItem("wm_cache_v65"); localStorage.removeItem("wm_cache_v66"); localStorage.removeItem("wm_cache_v67"); localStorage.removeItem("wm_cache_v68"); localStorage.removeItem("wm_cache_v69"); localStorage.removeItem("wm_cache_v73"); localStorage.removeItem("wm_cache_v75"); localStorage.removeItem("wm_cache_v76"); localStorage.removeItem("wm_cache_v77"); localStorage.removeItem("wm_cache_v78"); localStorage.removeItem("wm_cache_v82"); localStorage.removeItem("wm_cache_v83"); localStorage.removeItem("wm_cache_v84"); localStorage.removeItem("wm_cache_v85"); localStorage.removeItem("wm_cache_v86"); localStorage.removeItem("wm_cache_v87"); localStorage.removeItem("wm_cache_v88"); localStorage.removeItem("wm_cache_v89"); localStorage.removeItem("wm_cache_v90"); localStorage.removeItem("wm_cache_v91"); localStorage.removeItem("wm_cache_v92"); localStorage.removeItem("wm_cache_v94"); localStorage.removeItem("wm_cache_v95"); /* Watchdog fix 2026-12-17 (18:12 PKT run): cache v94->v95, grammar-hole excerpt fix in cleanBodyText; cached copies would resurface. */ /* Watchdog fix 2026-12-17 (16:57 PKT run): cache v92->v93, Djibouti tanker soft-map hero IMAGE_OVERRIDES_BY_TITLE fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-17 (15:12 PKT run): cache v91->v92, Nvidia-chips + Tunisia brand-card IMAGE_OVERRIDES_BY_TITLE fixes ride in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-17 (12:27 PKT run): cache v90->v91, duplicate burned-in-text collage under both 2027-outlook headlines IMAGE_OVERRIDES_BY_TITLE fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-17 (09:27 PKT run): cache v89->v90, Water-treaties grey-block headshot-graphic hero IMAGE_OVERRIDES_BY_TITLE fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-17 (07:12 PKT run): cache v88->v89, ul3qh1 Sara Duterte brand-card IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-17 (04:42 PKT run): cache v87->v88, Schlotterbeck GOSSIP burned-in-text IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-17 (03:27 PKT run): cache v86->v87, Latvian watermarked-hero IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-16 (21:42 PKT run): cache v85->v86, tribal-protesters brand-card IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-16 (20:42 PKT run): cache v84->v85, Supreme Court/Carroll brand-card hero IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-16 (18:42 PKT run): cache v83->v84, Fauji Fertiliser SC soft-hero IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-16 (17:27 PKT run): cache v82->v83, Newcastle stadium BREAKING-graphic IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-16 (10:12 PKT run): cache v78->v79, PTV blurred-logo IMAGE_OVERRIDES_BY_TITLE fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-16 (04:42 PKT run): cache v77->v78, Willock GOSSIP burned-in-text IMAGE_OVERRIDES_BY_TITLE fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (23:12 PKT run): cache v76->v77, Haiti UN-rights-chief brand-card hero fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (15:42 PKT run): cache v69->v70, Pressley BREAKING-graphic hero + duplicate car-finance photo fixes ride in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (14:42 PKT run): cache v68->v69, Milwaukee/Qatar-LNG brand-card hero fixes ride in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (11:12 PKT run): cache v67->v68, grey-block graphic hero fix rides in baked snapshot, cached copies would resurface. */ /* Watchdog fix 2026-12-15 (09:42 PKT run): cache v66->v67, the SPORTS-filed flying-taxi copy in cached stories would resurface with its old section. */ } catch (e2) {}
   } catch (e) {}
 }
@@ -24538,7 +24553,7 @@ function bootData(){
   /* Watchdog fix 2026-12-14 (16:12 PKT run): cache v61->v62, retitled Shehbaz apex hero (yrnan0) soft screengrab IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */
   /* Watchdog fix 2026-12-14 (15:42 PKT run): cache v60->v61, State Bank lead + Shehbaz apex soft/pixelated feed photos IMAGE_OVERRIDES fix rides in baked snapshot, cached copies would resurface. */
   try {
-    var raw = localStorage.getItem("wm_cache_v97");
+    var raw = localStorage.getItem("wm_cache_v98");
     if (raw){
       var c = JSON.parse(raw);
       if (c && c.stories && c.stories.length && (c.at || 0) > snapAt){
