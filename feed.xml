@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:41:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:32:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ukraine Hits Putin&apos;s Crimea Bridge Again as Traffic Is Suspended</title>
+      <link>https://wireminute.com/s/ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.html</guid>
+      <description>Ukraine has attacked Russia&apos;s bridge to Crimea again, the peninsula&apos;s Moscow installed governor confirmed on Friday, with traffic suspended over the 19 kilometre crossing weeks after strikes brought part of it down.</description>
+      <pubDate>Fri, 18 Dec 2026 08:32:07 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lutnick Says Alice Huang Will Be Indicted Very Soon, Then the Attorney General Pushes Back</title>
       <link>https://wireminute.com/s/lutnick-expects-alice-huang-indicted-very-soon-blanche-pushes-back-nvidia-hearing.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 22:46:03 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-india-eu-sign-mother-of-all-deals-free-trade-agreement-brussels.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Five Big US Banks Cut Trump and Others Over Politics, Prosecutor Says, but Broke No Law</title>
-      <link>https://wireminute.com/s/pirro-report-five-banks-debanked-trump-political-religious-views.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/pirro-report-five-banks-debanked-trump-political-religious-views.html</guid>
-      <description>A federal prosecutor in Washington says five of America&apos;s biggest banks denied services to President Donald Trump and other customers because of their political or religious views, yet broke no federal law in doing so.</description>
-      <pubDate>Wed, 16 Dec 2026 22:07:57 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-pirro-report-five-banks-debanked-trump-political-religious-views.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
