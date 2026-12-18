@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:17:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:39:15 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Blacklists 47 More Firms in Nvidia Chip Crackdown, Megaspeed Indonesia Named</title>
+      <link>https://wireminute.com/s/us-blacklists-47-entities-megaspeed-indonesia-nvidia-chip-crackdown.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-blacklists-47-entities-megaspeed-indonesia-nvidia-chip-crackdown.html</guid>
+      <description>The United States has added 47 companies and individuals across 12 countries to its trade blacklist, widening a crackdown on the alleged diversion of advanced Nvidia AI chips, with an Indonesian arm of cloud firm Megaspeed among those named.</description>
+      <pubDate>Fri, 18 Dec 2026 21:39:15 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-blacklists-47-entities-megaspeed-indonesia-nvidia-chip-crackdown.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Say They Hit Refineries and Power Stations Across Saudi Arabia</title>
       <link>https://wireminute.com/s/houthis-claim-energy-attacks-across-saudi-arabia-jazan-power-station-fire.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 01:06:20 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-italy-bans-social-media-under-13-parent-linked-accounts-15.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Embassies in Saudi Arabia, Kuwait and Bahrain Warn Americans as Iran and Houthi Threats Rise</title>
-      <link>https://wireminute.com/s/us-embassies-saudi-kuwait-bahrain-warn-americans-iran-houthi-threats.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-embassies-saudi-kuwait-bahrain-warn-americans-iran-houthi-threats.html</guid>
-      <description>The United States embassies in Saudi Arabia, Kuwait and Bahrain have told Americans across the Middle East to exercise heightened vigilance, warning that hostilities involving Iran and Yemen&apos;s Houthis could escalate rapidly.</description>
-      <pubDate>Thu, 17 Dec 2026 00:42:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-embassies-saudi-kuwait-bahrain-warn-americans-iran-houthi-threats.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
