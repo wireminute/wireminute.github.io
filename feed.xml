@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:10:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:25:01 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Egypt to Train Gaza&apos;s New Police Force, Starting With 400 Recruits</title>
+      <link>https://wireminute.com/s/egypt-train-new-gaza-police-force-board-of-peace-400-recruits.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/egypt-train-new-gaza-police-force-board-of-peace-400-recruits.html</guid>
+      <description>Egypt has agreed to train recruits for a new civilian police force for Gaza, with about 400 vetted Palestinians expected to begin a 10 week course in mid January.</description>
+      <pubDate>Fri, 18 Dec 2026 01:25:01 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-egypt-train-new-gaza-police-force-board-of-peace-400-recruits.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>OpenAI Pushes Its First Smart Speaker to Spring 2027</title>
       <link>https://wireminute.com/s/openai-delays-first-smart-speaker-march-april-2027-business-use.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 20:37:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-pentagon-hundreds-troops-guantanamo-training-trump-cuba-pressure.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Google Locks Away New Cyber AI After It Finds 140 Hidden Chrome Flaws</title>
-      <link>https://wireminute.com/s/google-gemini-titanium-cyber-model-140-chromium-flaws.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/google-gemini-titanium-cyber-model-140-chromium-flaws.html</guid>
-      <description>Google has unveiled a powerful new artificial intelligence model built only for cyber defence, and says it uncovered 140 previously unknown flaws in the software behind its Chrome browser.</description>
-      <pubDate>Wed, 16 Dec 2026 20:19:58 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-google-gemini-titanium-cyber-model-140-chromium-flaws.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
