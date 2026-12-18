@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:10:04 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI Pushes Its First Smart Speaker to Spring 2027</title>
+      <link>https://wireminute.com/s/openai-delays-first-smart-speaker-march-april-2027-business-use.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/openai-delays-first-smart-speaker-march-april-2027-business-use.html</guid>
+      <description>OpenAI&apos;s first hardware product, a screenless smart speaker expected to cost more than $300, will not arrive before March or April 2027, months later than the company had hoped.</description>
+      <pubDate>Fri, 18 Dec 2026 01:10:04 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-openai-delays-first-smart-speaker-march-april-2027-business-use.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Film About Hind Rajab&apos;s Final Hours Makes Oscars Shortlist</title>
       <link>https://wireminute.com/s/hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 20:19:58 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-google-gemini-titanium-cyber-model-140-chromium-flaws.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UN Renews Golan Force After Shell Kills Four Peacekeepers as Israel Halts Artillery Fire</title>
-      <link>https://wireminute.com/s/four-un-peacekeepers-killed-israeli-shell-southern-syria.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/four-un-peacekeepers-killed-israeli-shell-southern-syria.html</guid>
-      <description>The United Nations Security Council voted unanimously on Thursday to renew the Golan peacekeeping force for six more months, a day after an Israeli shell killed four Nepalese peacekeepers in southern Syria and Israel halted artillery fire pending an inquiry.</description>
-      <pubDate>Wed, 16 Dec 2026 20:02:35 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-four-un-peacekeepers-killed-israeli-shell-southern-syria.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
