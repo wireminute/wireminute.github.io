@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:44:12 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Japan Approves Record $410 Billion Defence Plan Built Around Drones and Weapons Exports</title>
+      <link>https://wireminute.com/s/japan-approves-record-410-billion-defence-plan-drones-weapons-exports.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/japan-approves-record-410-billion-defence-plan-drones-weapons-exports.html</guid>
+      <description>Japan has approved a record five-year defence programme worth about $410 billion, betting on drones, artificial intelligence and a far larger arms industry as it prepares for a long conflict.</description>
+      <pubDate>Fri, 18 Dec 2026 22:44:12 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-japan-approves-record-410-billion-defence-plan-drones-weapons-exports.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Bondi Inquiry Finds Gun Licence Process Flawed, Urges 74 Changes Across Australia</title>
       <link>https://wireminute.com/s/australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 02:33:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-security-council-deadlock-secretary-general-successor-guterres.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sara Duterte Ousted and Barred for Life as 15 Senators Vote Guilty</title>
-      <link>https://wireminute.com/s/sara-duterte-impeachment-verdict-philippines-senate-vote.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sara-duterte-impeachment-verdict-philippines-senate-vote.html</guid>
-      <description>Philippine Vice President Sara Duterte has been convicted, removed from office and permanently barred from public office after 15 senator-judges voted guilty in her impeachment trial.</description>
-      <pubDate>Thu, 17 Dec 2026 01:49:08 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-sara-duterte-impeachment-verdict-philippines-senate-vote.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
