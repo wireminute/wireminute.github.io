@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:07:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apple&apos;s $110.7 Million Patent Bill Cut to Just $2 by US Judge</title>
+      <link>https://wireminute.com/s/apple-110-million-patent-verdict-cut-to-two-dollars.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/apple-110-million-patent-verdict-cut-to-two-dollars.html</guid>
+      <description>A federal judge in Delaware has reduced a $110.7 million patent verdict against Apple to a nominal $2, ruling that the jury award rested on the value of a wider bundle of technology than the single patent Apple was found to infringe.</description>
+      <pubDate>Fri, 18 Dec 2026 19:07:25 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-apple-110-million-patent-verdict-cut-to-two-dollars.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trains Resume on Crimea Bridge Hours After Fresh Ukrainian Strike</title>
       <link>https://wireminute.com/s/ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 23:19:12 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-google-pay-record-1bn-ftc-settlement-ai-children-schools.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>India and EU Sign &apos;Mother of All Deals&apos; Free Trade Pact for Two Billion People</title>
-      <link>https://wireminute.com/s/india-eu-sign-mother-of-all-deals-free-trade-agreement-brussels.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/india-eu-sign-mother-of-all-deals-free-trade-agreement-brussels.html</guid>
-      <description>India and the European Union signed a landmark free trade agreement in Brussels on Wednesday, sealing nearly two decades of talks on a pact covering almost two billion people and about a quarter of global output.</description>
-      <pubDate>Wed, 16 Dec 2026 22:46:03 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-india-eu-sign-mother-of-all-deals-free-trade-agreement-brussels.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
