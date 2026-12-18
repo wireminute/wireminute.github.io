@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:58:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:18:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bondi Inquiry Finds Gun Licence Process Flawed, Urges 74 Changes Across Australia</title>
+      <link>https://wireminute.com/s/australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.html</guid>
+      <description>A royal commission into antisemitism in Australia has found the process that gave one of the Bondi Beach gunmen a firearms licence was flawed, while saying there is no reasonable basis to conclude intelligence failures allowed the attack.</description>
+      <pubDate>Fri, 18 Dec 2026 22:18:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Luigi Mangione Gets More Than 35 Years for Killing Health Insurance Chief</title>
       <link>https://wireminute.com/s/luigi-mangione-sentenced-35-years-health-ceo-killing.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 01:49:08 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sara-duterte-impeachment-verdict-philippines-senate-vote.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Projectile Hits Saudi Power Plant in Jazan, Cutting Power to Homes</title>
-      <link>https://wireminute.com/s/houthi-projectile-hits-jazan-power-plant-saudi-outage.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-projectile-hits-jazan-power-plant-saudi-outage.html</guid>
-      <description>A projectile fired by Yemen&apos;s Houthis struck a power plant in Saudi Arabia&apos;s southern Jazan region, briefly cutting electricity to homes in the area, Saudi officials said on Thursday.</description>
-      <pubDate>Thu, 17 Dec 2026 01:29:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-projectile-hits-jazan-power-plant-saudi-outage.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
