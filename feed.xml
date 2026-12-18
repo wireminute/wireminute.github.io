@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:59:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:48:36 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Film About Hind Rajab&apos;s Final Hours Makes Oscars Shortlist</title>
+      <link>https://wireminute.com/s/hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.html</guid>
+      <description>A 32 minute Dutch short film about five year old Hind Rajab has reached the Oscars shortlist, carrying the Gaza child&apos;s story back onto the world&apos;s biggest film stage.</description>
+      <pubDate>Fri, 18 Dec 2026 00:48:36 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Newsweek Sues OpenAI in First Publisher Class Action, Seeking $150,000 Per Article</title>
       <link>https://wireminute.com/s/newsweek-sues-openai-first-publisher-class-action-150000-per-article.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 16 Dec 2026 20:02:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-four-un-peacekeepers-killed-israeli-shell-southern-syria.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Conjoined Twins Die in Gaza Days After Birth as Evacuation for Surgery Never Came</title>
-      <link>https://wireminute.com/s/gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.html</guid>
-      <description>Newborn conjoined twins have died in Gaza City days after their birth, after doctors said the specialist operation they needed could not be done inside the territory and an urgent transfer abroad never happened.</description>
-      <pubDate>Wed, 16 Dec 2026 19:45:40 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-conjoined-twins-die-awaiting-evacuation-al-shifa.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
