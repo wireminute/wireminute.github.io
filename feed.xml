@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:39:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:58:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Luigi Mangione Gets More Than 35 Years for Killing Health Insurance Chief</title>
+      <link>https://wireminute.com/s/luigi-mangione-sentenced-35-years-health-ceo-killing.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/luigi-mangione-sentenced-35-years-health-ceo-killing.html</guid>
+      <description>Luigi Mangione has been sentenced to 35 years and four months in federal prison for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson on a Manhattan sidewalk.</description>
+      <pubDate>Fri, 18 Dec 2026 21:58:06 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-luigi-mangione-sentenced-35-years-health-ceo-killing.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Blacklists 47 More Firms in Nvidia Chip Crackdown, Megaspeed Indonesia Named</title>
       <link>https://wireminute.com/s/us-blacklists-47-entities-megaspeed-indonesia-nvidia-chip-crackdown.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 01:29:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthi-projectile-hits-jazan-power-plant-saudi-outage.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Italy Bans Social Media for Under-13s, Parent-Linked Accounts Only Until 15</title>
-      <link>https://wireminute.com/s/italy-bans-social-media-under-13-parent-linked-accounts-15.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/italy-bans-social-media-under-13-parent-linked-accounts-15.html</guid>
-      <description>Italy has banned children under 13 from holding social media accounts, joining a growing global push to keep younger children off online platforms over concerns about their mental health.</description>
-      <pubDate>Thu, 17 Dec 2026 01:06:20 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-italy-bans-social-media-under-13-parent-linked-accounts-15.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
