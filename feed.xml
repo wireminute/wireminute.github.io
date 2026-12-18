@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:01:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:18:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cuba Says Its Economy Will Shrink 12 Percent as the US Adds Fresh Sanctions</title>
+      <link>https://wireminute.com/s/cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.html</guid>
+      <description>Cuba has warned its economy is on course to contract by 12 percent this year, a deeper fall than during the pandemic, as Washington announced another round of sanctions aimed at the island’s banks, factories and energy firms.</description>
+      <pubDate>Fri, 18 Dec 2026 23:18:38 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UN Votes to End Nearly 50 Years of Peacekeeping in Lebanon, With Troops Out by End of 2027</title>
       <link>https://wireminute.com/s/un-votes-end-nearly-50-years-peacekeeping-lebanon-troops-out-2027.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 19:11:50 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-icc-unseals-arrest-warrants-venezuela-security-officials-torture-rape.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Epstein Survivors Sue Justice Department Hours After Congress Overrides Trump Veto</title>
-      <link>https://wireminute.com/s/trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.html</guid>
-      <description>Four Epstein survivors sued the US Justice Department on Thursday, hours after Congress made a new Epstein files law over President Donald Trump&apos;s veto, accusing officials of exposing victims&apos; identities while still withholding records.</description>
-      <pubDate>Thu, 17 Dec 2026 05:23:07 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-vetoes-epstein-files-bill-minutes-before-deadline-override-vote.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
