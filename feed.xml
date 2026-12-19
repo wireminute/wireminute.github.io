@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:39:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:57:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Justin Timberlake Says He Was Abused at Age Three in Church Daycare</title>
+      <link>https://wireminute.com/s/justin-timberlake-abused-age-three-church-daycare-documentary.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/justin-timberlake-abused-age-three-church-daycare-documentary.html</guid>
+      <description>Justin Timberlake has spoken publicly for the first time about being sexually abused as a three year old at a church daycare centre in Tennessee.</description>
+      <pubDate>Sat, 19 Dec 2026 00:57:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-justin-timberlake-abused-age-three-church-daycare-documentary.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Girl in Hope T-Shirt Among 15 Dead as Dinghy Hits Rocks off Lampedusa</title>
       <link>https://wireminute.com/s/lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 20:23:24 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-fifa-revamps-peace-prize-after-trump-award-backlash-no-2026-winner.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Hits Eight Oil Tankers in a Day, a Record Since the War Began</title>
-      <link>https://wireminute.com/s/iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.html</guid>
-      <description>Iran struck at least eight oil tankers across the Gulf within 24 hours on Thursday, the largest number of tanker attacks in a single day since the war with the United States and Israel began in February, maritime security sources said.</description>
-      <pubDate>Thu, 17 Dec 2026 20:11:07 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
