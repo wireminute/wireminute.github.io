@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:13:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:36:42 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Netanyahu Vows to Bring Down Eisenkot Government as Tel Aviv Protest Injures Dozens of Police</title>
+      <link>https://wireminute.com/s/netanyahu-vows-bring-down-eisenkot-government-tel-aviv-protest.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-vows-bring-down-eisenkot-government-tel-aviv-protest.html</guid>
+      <description>Thousands of Benjamin Netanyahu supporters blocked Tel Aviv&apos;s main highway and clashed with police on Saturday night, in the largest protest since Prime Minister Gadi Eisenkot took office nine days ago.</description>
+      <pubDate>Sat, 19 Dec 2026 23:36:42 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-vows-bring-down-eisenkot-government-tel-aviv-protest.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Soldier Who Helped Seize Maduro Convicted Over $400,000 Polymarket Bets</title>
       <link>https://wireminute.com/s/us-soldier-convicted-polymarket-maduro-bets-400000.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 19:25:12 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-eisenkot-israel-troops-stay-gaza-very-long-time-hamas.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Apple&apos;s $110.7 Million Patent Bill Cut to Just $2 by US Judge</title>
-      <link>https://wireminute.com/s/apple-110-million-patent-verdict-cut-to-two-dollars.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/apple-110-million-patent-verdict-cut-to-two-dollars.html</guid>
-      <description>A federal judge in Delaware has reduced a $110.7 million patent verdict against Apple to a nominal $2, ruling that the jury award rested on the value of a wider bundle of technology than the single patent Apple was found to infringe.</description>
-      <pubDate>Fri, 18 Dec 2026 19:07:25 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-apple-110-million-patent-verdict-cut-to-two-dollars.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
