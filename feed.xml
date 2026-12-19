@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 22:20:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:40:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rubio Opens Door to Deporting More Than 4,400 Somali Refugees From US</title>
+      <link>https://wireminute.com/s/rubio-clears-deportation-4400-somali-refugees.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/rubio-clears-deportation-4400-somali-refugees.html</guid>
+      <description>Secretary of State Marco Rubio has ruled that Somali refugees in the United States who never obtained a green card pose a foreign policy risk, clearing the way for immigration authorities to start removing more than 4,400 people.</description>
+      <pubDate>Sat, 19 Dec 2026 22:40:53 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-rubio-clears-deportation-4400-somali-refugees.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Zaluzhnyi Quits as Ukraine Envoy to Britain, but Zelensky Office Says No Letter Arrived</title>
       <link>https://wireminute.com/s/zaluzhnyi-resigns-ukraine-ambassador-britain-zelensky.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 08:32:07 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lutnick Says Alice Huang Will Be Indicted Very Soon, Then the Attorney General Pushes Back</title>
-      <link>https://wireminute.com/s/lutnick-expects-alice-huang-indicted-very-soon-blanche-pushes-back-nvidia-hearing.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lutnick-expects-alice-huang-indicted-very-soon-blanche-pushes-back-nvidia-hearing.html</guid>
-      <description>Commerce Secretary Howard Lutnick told senators he expects Alice Huang, the former Megaspeed executive at the centre of the Nvidia chip scandal, to be indicted very soon, a claim the attorney general then publicly distanced himself from.</description>
-      <pubDate>Fri, 18 Dec 2026 02:41:42 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-lutnick-expects-alice-huang-indicted-very-soon-blanche-pushes-back-nvidia-hearing.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
