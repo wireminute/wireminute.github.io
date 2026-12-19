@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:33:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:09:01 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UN Turns to Caretaker Catherine Pollard After Failing to Choose a New Chief for the First Time Since 1961</title>
+      <link>https://wireminute.com/s/un-turns-to-caretaker-catherine-pollard-after-failing-choose-guterres-successor.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/un-turns-to-caretaker-catherine-pollard-after-failing-choose-guterres-successor.html</guid>
+      <description>The Security Council has settled on a temporary stand-in to run the United Nations from January 1, after 11 rounds of voting produced no agreed successor to Antonio Guterres.</description>
+      <pubDate>Sat, 19 Dec 2026 04:09:01 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-un-turns-to-caretaker-catherine-pollard-after-failing-choose-guterres-successor.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Canada&apos;s Top Court Bans Random Police Stops, Calling Them Racial Profiling After a Driver Was Pulled Over About 10 Times</title>
       <link>https://wireminute.com/s/canada-top-court-bans-random-police-stops-racial-profiling-luamba.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 23:27:45 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-us-stocks-surge-nasdaq-jumps-4-percent-nvidia-ai-chip-rally.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>California Sues Trump Administration Over $2.26 Billion Medicaid Freeze for Home Care</title>
-      <link>https://wireminute.com/s/california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.html</guid>
-      <description>California has sued the Trump administration over about 2.26 billion dollars in frozen Medicaid money, calling the hold on home care funding for roughly 900,000 people unlawful and politically driven.</description>
-      <pubDate>Thu, 17 Dec 2026 22:22:58 GMT</pubDate>
-      <category>Health</category>
-      <enclosure url="https://wireminute.com/images/thumb-california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
