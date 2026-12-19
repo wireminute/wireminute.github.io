@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:44:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthis Tell Ships and Workers to Leave Every Saudi Red Sea Port</title>
+      <link>https://wireminute.com/s/houthis-order-evacuation-saudi-red-sea-ports-ras-isa.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-order-evacuation-saudi-red-sea-ports-ras-isa.html</guid>
+      <description>Yemen&apos;s Houthis have told workers and shipping companies to clear Saudi Arabia&apos;s Red Sea ports at once, widening a threat that followed claimed strikes on three power stations in Jazan and coalition action against vessels at Ras Isa.</description>
+      <pubDate>Sat, 19 Dec 2026 20:12:24 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-order-evacuation-saudi-red-sea-ports-ras-isa.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>France Arrests 370 as 73,000 Protest Living Costs on Peak Christmas Shopping Day</title>
       <link>https://wireminute.com/s/france-arrests-370-cost-living-protests-christmas-shopping.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 01:10:04 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-openai-delays-first-smart-speaker-march-april-2027-business-use.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Film About Hind Rajab&apos;s Final Hours Makes Oscars Shortlist</title>
-      <link>https://wireminute.com/s/hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.html</guid>
-      <description>A 32 minute Dutch short film about five year old Hind Rajab has reached the Oscars shortlist, carrying the Gaza child&apos;s story back onto the world&apos;s biggest film stage.</description>
-      <pubDate>Fri, 18 Dec 2026 00:48:36 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
