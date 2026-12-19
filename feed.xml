@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:38:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chile Shuts Anglo American Copper Mine for 10 Days After Spills Reach Santiago Water</title>
+      <link>https://wireminute.com/s/chile-shuts-anglo-american-los-bronces-copper-mine-ten-days-spills.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/chile-shuts-anglo-american-los-bronces-copper-mine-ten-days-spills.html</guid>
+      <description>Chile has ordered Anglo American to halt its Los Bronces copper mine for 10 days after repeated discharges fouled a river feeding Santiago and forced drinking water plants to stop taking in supplies.</description>
+      <pubDate>Sat, 19 Dec 2026 20:38:57 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-chile-shuts-anglo-american-los-bronces-copper-mine-ten-days-spills.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Tell Ships and Workers to Leave Every Saudi Red Sea Port</title>
       <link>https://wireminute.com/s/houthis-order-evacuation-saudi-red-sea-ports-ras-isa.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 01:25:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-egypt-train-new-gaza-police-force-board-of-peace-400-recruits.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>OpenAI Pushes Its First Smart Speaker to Spring 2027</title>
-      <link>https://wireminute.com/s/openai-delays-first-smart-speaker-march-april-2027-business-use.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/openai-delays-first-smart-speaker-march-april-2027-business-use.html</guid>
-      <description>OpenAI&apos;s first hardware product, a screenless smart speaker expected to cost more than $300, will not arrive before March or April 2027, months later than the company had hoped.</description>
-      <pubDate>Fri, 18 Dec 2026 01:10:04 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-openai-delays-first-smart-speaker-march-april-2027-business-use.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
