@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:13:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:33:12 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Canada&apos;s Top Court Bans Random Police Stops, Calling Them Racial Profiling After a Driver Was Pulled Over About 10 Times</title>
+      <link>https://wireminute.com/s/canada-top-court-bans-random-police-stops-racial-profiling-luamba.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/canada-top-court-bans-random-police-stops-racial-profiling-luamba.html</guid>
+      <description>Canada&apos;s highest court has struck down a Quebec law that let police stop drivers for no reason, ruling the power enables racial profiling and violates constitutional rights.</description>
+      <pubDate>Sat, 19 Dec 2026 03:33:12 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-canada-top-court-bans-random-police-stops-racial-profiling-luamba.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Sara Duterte Accepts Her Removal, Tells Supporters Not to Protest and Calls Herself a Private Citizen Fighting Politicians</title>
       <link>https://wireminute.com/s/sara-duterte-accepts-removal-asks-supporters-not-protest-private-citizen.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 22:22:58 GMT</pubDate>
       <category>Health</category>
       <enclosure url="https://wireminute.com/images/thumb-california-sues-trump-administration-2-26-billion-medicaid-freeze-home-care.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Peru Mudslide Death Toll Rises to 21 as Search Goes On in the Andes</title>
-      <link>https://wireminute.com/s/peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.html</guid>
-      <description>Rescue teams in Peru central Andes have recovered 21 bodies from the mud and rock that buried hillside homes in Huancavelica, officials said on Friday, with 11 people still listed as missing.</description>
-      <pubDate>Thu, 17 Dec 2026 21:49:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-peru-mudslide-huancavelica-13-killed-four-missing-homes-buried.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
