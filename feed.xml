@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:13:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:39:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Girl in Hope T-Shirt Among 15 Dead as Dinghy Hits Rocks off Lampedusa</title>
+      <link>https://wireminute.com/s/lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.html</guid>
+      <description>Fifteen people, eight women and seven children, have died after a rubber dinghy carrying 49 migrants struck rocks off the Italian island of Lampedusa in the dark.</description>
+      <pubDate>Sat, 19 Dec 2026 00:39:07 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Firefighters Who Set Chile Fires That Killed 138 Jailed for Up to 38 Years</title>
       <link>https://wireminute.com/s/chile-firefighters-jailed-38-years-arson-killed-138.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 17 Dec 2026 20:11:07 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-hits-eight-oil-tankers-single-day-record-gulf-hormuz.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nigeria Goes Dark Again as Grid Collapses Twice in 24 Hours</title>
-      <link>https://wireminute.com/s/nigeria-grid-collapses-second-time-24-hours-sabotage-probe.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nigeria-grid-collapses-second-time-24-hours-sabotage-probe.html</guid>
-      <description>Nigeria was plunged into a nationwide blackout on Thursday for the second time in less than 24 hours, and the grid operator says sabotage or outside interference cannot be ruled out.</description>
-      <pubDate>Thu, 17 Dec 2026 19:51:56 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-nigeria-grid-collapses-second-time-24-hours-sabotage-probe.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
