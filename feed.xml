@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 22:40:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:13:46 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Soldier Who Helped Seize Maduro Convicted Over $400,000 Polymarket Bets</title>
+      <link>https://wireminute.com/s/us-soldier-convicted-polymarket-maduro-bets-400000.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-soldier-convicted-polymarket-maduro-bets-400000.html</guid>
+      <description>A United States special forces soldier who took part in the raid that captured Nicolas Maduro has been convicted of wire fraud after using what jurors found was confidential government information to win more than $400,000 betting on the Venezuelan leader&apos;s fall.</description>
+      <pubDate>Sat, 19 Dec 2026 23:13:46 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-soldier-convicted-polymarket-maduro-bets-400000.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Rubio Opens Door to Deporting More Than 4,400 Somali Refugees From US</title>
       <link>https://wireminute.com/s/rubio-clears-deportation-4400-somali-refugees.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 19:07:25 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-apple-110-million-patent-verdict-cut-to-two-dollars.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trains Resume on Crimea Bridge Hours After Fresh Ukrainian Strike</title>
-      <link>https://wireminute.com/s/ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.html</guid>
-      <description>Rail traffic across the bridge linking Crimea to Russia resumed on Friday afternoon, hours after an overnight Ukrainian attack forced a suspension, and officials said nobody was hurt.</description>
-      <pubDate>Fri, 18 Dec 2026 08:32:07 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-hits-crimea-bridge-again-traffic-suspended-rail-arch.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
