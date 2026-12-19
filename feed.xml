@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:08:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:44:33 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>France Arrests 370 as 73,000 Protest Living Costs on Peak Christmas Shopping Day</title>
+      <link>https://wireminute.com/s/france-arrests-370-cost-living-protests-christmas-shopping.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/france-arrests-370-cost-living-protests-christmas-shopping.html</guid>
+      <description>French police arrested 370 people on Saturday as about 73,000 demonstrators protested the cost of living across the country, with 70,000 officers deployed to guard city centres on the last big shopping weekend before Christmas.</description>
+      <pubDate>Sat, 19 Dec 2026 19:44:33 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-france-arrests-370-cost-living-protests-christmas-shopping.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>China Cancels Dune: Part Three Premiere After Costume Designer&apos;s Dalai Lama Remark</title>
       <link>https://wireminute.com/s/china-cancels-dune-part-three-premiere-dalai-lama-costume-row.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 00:48:36 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hind-rajab-short-film-close-your-eyes-hind-oscars-shortlist.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Newsweek Sues OpenAI in First Publisher Class Action, Seeking $150,000 Per Article</title>
-      <link>https://wireminute.com/s/newsweek-sues-openai-first-publisher-class-action-150000-per-article.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/newsweek-sues-openai-first-publisher-class-action-150000-per-article.html</guid>
-      <description>A major American news magazine has taken OpenAI to court on behalf of publishers everywhere, in the first class action of its kind over the articles used to train ChatGPT.</description>
-      <pubDate>Thu, 17 Dec 2026 23:59:51 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-newsweek-sues-openai-first-publisher-class-action-150000-per-article.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
