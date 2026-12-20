@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:58:20 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Magnitude 5.7 Earthquake Shakes Eastern Turkiye, Five Injured and 74 Aftershocks Follow</title>
+      <link>https://wireminute.com/s/magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.html</guid>
+      <description>A shallow magnitude 5.7 earthquake struck Van province in eastern Turkiye shortly after midnight, injuring five people, partly damaging two houses and setting off dozens of aftershocks across five provinces.</description>
+      <pubDate>Sun, 20 Dec 2026 03:58:20 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Avengers Doomsday Smashes Box Office Records With $533 Million Before Its First Weekend Ends</title>
       <link>https://wireminute.com/s/avengers-doomsday-box-office-record-533-million-opening.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 23:18:38 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two Killed in Israeli Strike in Southern Lebanon as UN Peacekeepers Prepare to Leave</title>
-      <link>https://wireminute.com/s/un-votes-end-nearly-50-years-peacekeeping-lebanon-troops-out-2027.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/un-votes-end-nearly-50-years-peacekeeping-lebanon-troops-out-2027.html</guid>
-      <description>Two people were killed in an Israeli drone strike in southern Lebanon on Friday, a day after the United Nations Security Council set the terms for withdrawing its peacekeeping force from the south during 2027.</description>
-      <pubDate>Fri, 18 Dec 2026 23:01:30 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-un-votes-end-nearly-50-years-peacekeeping-lebanon-troops-out-2027.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
