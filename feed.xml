@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:03:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:30:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SpaceX to Attempt First Catch of Both Starship Stages on One Flight</title>
+      <link>https://wireminute.com/s/spacex-starship-flight-16-dual-catch-attempt.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/spacex-starship-flight-16-dual-catch-attempt.html</guid>
+      <description>SpaceX is counting down to a Starship launch from Texas that aims to bring both halves of the giant rocket back to the same tower arms, a recovery feat no orbital launcher has achieved.</description>
+      <pubDate>Sun, 20 Dec 2026 19:30:24 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-spacex-starship-flight-16-dual-catch-attempt.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iranian Tech Expert and Driver Killed in Car Blast Near Tehran, Suspected Assassination</title>
       <link>https://wireminute.com/s/iranian-tech-expert-driver-killed-car-blast-near-tehran.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 00:39:07 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Firefighters Who Set Chile Fires That Killed 138 Jailed for Up to 38 Years</title>
-      <link>https://wireminute.com/s/chile-firefighters-jailed-38-years-arson-killed-138.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/chile-firefighters-jailed-38-years-arson-killed-138.html</guid>
-      <description>Seven former firefighters and forestry officials have been jailed for between 20 and 38 years for deliberately starting the February 2024 fires that killed 138 people in central Chile.</description>
-      <pubDate>Sat, 19 Dec 2026 00:13:58 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-chile-firefighters-jailed-38-years-arson-killed-138.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
