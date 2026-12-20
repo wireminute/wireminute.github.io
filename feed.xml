@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:43:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Four Killed as US Hits Alleged Drug Boat in Caribbean, Third Strike in Three Days</title>
+      <link>https://wireminute.com/s/us-strike-caribbean-drug-boat-four-killed-third-three-days.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-strike-caribbean-drug-boat-four-killed-third-three-days.html</guid>
+      <description>American forces have killed four people aboard a small boat in the Caribbean Sea, the third lethal strike on an alleged drug vessel in Latin American waters in as many days.</description>
+      <pubDate>Sun, 20 Dec 2026 05:43:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-strike-caribbean-drug-boat-four-killed-third-three-days.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Magnitude 5.7 Earthquake Shakes Eastern Turkiye, Five Injured and 74 Aftershocks Follow</title>
       <link>https://wireminute.com/s/magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 23:46:33 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-drones-hit-three-ships-off-romania-captain-missing-sulina.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba Says Its Economy Will Shrink 12 Percent as the US Adds Fresh Sanctions</title>
-      <link>https://wireminute.com/s/cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.html</guid>
-      <description>Cuba has warned its economy is on course to contract by 12 percent this year, a deeper fall than during the pandemic, as Washington announced another round of sanctions aimed at the island’s banks, factories and energy firms.</description>
-      <pubDate>Fri, 18 Dec 2026 23:18:38 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-cuba-economy-shrink-12-percent-us-fresh-sanctions-havin-bank.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
