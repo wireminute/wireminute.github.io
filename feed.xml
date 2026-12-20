@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:17:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:34:18 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>One Killed, 23 Wounded in Beirut Shooting After Mass Hezbollah Rally</title>
+      <link>https://wireminute.com/s/beirut-shooting-kills-one-wounds-23-hezbollah-rally.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/beirut-shooting-kills-one-wounds-23-hezbollah-rally.html</guid>
+      <description>Gunfire as crowds left a huge Hezbollah rally in central Beirut has left one man dead and 23 people wounded, deepening fears that Lebanon&apos;s standoff over the group&apos;s weapons could slide into sectarian violence.</description>
+      <pubDate>Sun, 20 Dec 2026 20:34:18 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-beirut-shooting-kills-one-wounds-23-hezbollah-rally.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Senate Blocks $1.15 Trillion Defence Bill, Putting 65-Year Streak at Risk</title>
       <link>https://wireminute.com/s/us-senate-blocks-defence-bill-65-year-streak-risk.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 02:19:51 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rihanna-crawled-floor-gunfire-testimony-suspect-chatgpt-plan.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Threatens to Pull US Troops From South Korea, Says He Will Meet Kim Next Year</title>
-      <link>https://wireminute.com/s/trump-threatens-pull-us-troops-south-korea-meet-kim-next-year.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-threatens-pull-us-troops-south-korea-meet-kim-next-year.html</guid>
-      <description>President Donald Trump has warned South Korea that American troops could leave the peninsula unless Seoul reaches a deal on trade and the cost of keeping them there, while also saying he plans to meet North Korean leader Kim Jong Un next year.</description>
-      <pubDate>Sat, 19 Dec 2026 01:15:10 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-threatens-pull-us-troops-south-korea-meet-kim-next-year.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
