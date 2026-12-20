@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:51:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:05:59 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says Election Fraud Report Is Submitted but Stays Classified</title>
+      <link>https://wireminute.com/s/trump-election-fraud-report-submitted-classified-no-findings.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-election-fraud-report-submitted-classified-no-findings.html</guid>
+      <description>President Donald Trump says his long promised report into election fraud and outside interference in the November midterms has been handed in on time, but Americans will not see what it found, because the document remains classified for now.</description>
+      <pubDate>Sun, 20 Dec 2026 21:05:59 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-election-fraud-report-submitted-classified-no-findings.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Milwaukee Bucks Fined $15 Million and Stripped of Two First-Round Picks Over Trent Deal</title>
       <link>https://wireminute.com/s/milwaukee-bucks-fined-15-million-lose-picks-trent-cap-breach.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 03:13:29 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sara-duterte-accepts-removal-asks-supporters-not-protest-private-citizen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Asks Congress for Defence Bill to Finish the Job in Iran, Calls It a Failed Nation</title>
-      <link>https://wireminute.com/s/trump-asks-congress-defence-bill-finish-job-iran-failed-nation.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-asks-congress-defence-bill-finish-job-iran-failed-nation.html</guid>
-      <description>President Donald Trump has urged Congress to pass a defence bill that would let his administration complete its military campaign against Iran, describing the country as a failed nation with no military, no money and, within two weeks, no oil.</description>
-      <pubDate>Sat, 19 Dec 2026 02:53:09 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-asks-congress-defence-bill-finish-job-iran-failed-nation.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
