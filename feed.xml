@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:40:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:15:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Avengers Doomsday Smashes Box Office Records With $533 Million Before Its First Weekend Ends</title>
+      <link>https://wireminute.com/s/avengers-doomsday-box-office-record-533-million-opening.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/avengers-doomsday-box-office-record-533-million-opening.html</guid>
+      <description>Marvel&apos;s fifth Avengers film has collected $533 million worldwide through Friday alone, breaking North America&apos;s opening day record even as critics give it the weakest reception of any film in the series.</description>
+      <pubDate>Sun, 20 Dec 2026 03:15:00 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-avengers-doomsday-box-office-record-533-million-opening.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Intelligence Blames Russian Spy Agency for Serbia Factory Blast That Killed 16</title>
       <link>https://wireminute.com/s/us-intelligence-blames-russia-gru-serbia-explosives-factory-blast.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 23:01:30 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-votes-end-nearly-50-years-peacekeeping-lebanon-troops-out-2027.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Japan Approves Record $410 Billion Defence Plan Built Around Drones and Weapons Exports</title>
-      <link>https://wireminute.com/s/japan-approves-record-410-billion-defence-plan-drones-weapons-exports.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/japan-approves-record-410-billion-defence-plan-drones-weapons-exports.html</guid>
-      <description>Japan has approved a record five-year defence programme worth about $410 billion, betting on drones, artificial intelligence and a far larger arms industry as it prepares for a long conflict.</description>
-      <pubDate>Fri, 18 Dec 2026 22:44:12 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-japan-approves-record-410-billion-defence-plan-drones-weapons-exports.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
