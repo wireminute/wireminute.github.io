@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:11:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:40:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Intelligence Blames Russian Spy Agency for Serbia Factory Blast That Killed 16</title>
+      <link>https://wireminute.com/s/us-intelligence-blames-russia-gru-serbia-explosives-factory-blast.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-intelligence-blames-russia-gru-serbia-explosives-factory-blast.html</guid>
+      <description>American intelligence officials believe Russian military spies caused the explosions that tore through a Serbian explosives plant last weekend, an assessment that would make the disaster an act of sabotage against a country Moscow has long counted as a friend.</description>
+      <pubDate>Sun, 20 Dec 2026 02:40:40 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-intelligence-blames-russia-gru-serbia-explosives-factory-blast.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Commander Warns Americans Their Children Face Greater Danger if War Resumes</title>
       <link>https://wireminute.com/s/iran-commander-warns-americans-children-greater-risk-war-resumes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 22:44:12 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-japan-approves-record-410-billion-defence-plan-drones-weapons-exports.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bondi Inquiry Finds Gun Licence Process Flawed, Urges 74 Changes Across Australia</title>
-      <link>https://wireminute.com/s/australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.html</guid>
-      <description>A royal commission into antisemitism in Australia has found the process that gave one of the Bondi Beach gunmen a firearms licence was flawed, while saying there is no reasonable basis to conclude intelligence failures allowed the attack.</description>
-      <pubDate>Fri, 18 Dec 2026 22:18:35 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
