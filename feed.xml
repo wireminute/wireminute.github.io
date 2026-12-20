@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:30:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:58:05 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two Teenagers Held in France Over Alleged Ricin Plot Against Politicians and Media</title>
+      <link>https://wireminute.com/s/france-teens-ricin-plot-politicians-media-foiled.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/france-teens-ricin-plot-politicians-media-foiled.html</guid>
+      <description>French investigators say two teenagers aged 17 and 18 were preparing attacks on political figures and news outlets, with the Paris headquarters of the hard left France Unbowed party among the targets they considered.</description>
+      <pubDate>Sun, 20 Dec 2026 19:58:05 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-france-teens-ricin-plot-politicians-media-foiled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>SpaceX to Attempt First Catch of Both Starship Stages on One Flight</title>
       <link>https://wireminute.com/s/spacex-starship-flight-16-dual-catch-attempt.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 00:57:30 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-justin-timberlake-abused-age-three-church-daycare-documentary.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Girl in Hope T-Shirt Among 19 Dead as Lampedusa Dinghy Toll Rises</title>
-      <link>https://wireminute.com/s/lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.html</guid>
-      <description>The death toll from a dinghy that struck rocks off the Italian island of Lampedusa has risen to 19, including nine children, after rescuers recovered four more bodies on Saturday.</description>
-      <pubDate>Sat, 19 Dec 2026 00:39:07 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-lampedusa-dinghy-hits-rocks-15-dead-seven-children-hope-shirt.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
