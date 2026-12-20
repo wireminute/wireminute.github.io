@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:11:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Commander Warns Americans Their Children Face Greater Danger if War Resumes</title>
+      <link>https://wireminute.com/s/iran-commander-warns-americans-children-greater-risk-war-resumes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-commander-warns-americans-children-greater-risk-war-resumes.html</guid>
+      <description>Iran&apos;s top military commander has appealed directly to the American public, warning that another round of fighting would put their sons and daughters in uniform in even greater peril than the wars already fought.</description>
+      <pubDate>Sun, 20 Dec 2026 02:11:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-commander-warns-americans-children-greater-risk-war-resumes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jordan to Execute Three Men Over Church Funeral Shooting That Killed Nine</title>
       <link>https://wireminute.com/s/jordan-execute-three-men-karak-church-funeral-attack.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 22:18:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-australia-bondi-royal-commission-74-recommendations-gun-licence-flawed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Luigi Mangione Gets More Than 35 Years for Killing Health Insurance Chief</title>
-      <link>https://wireminute.com/s/luigi-mangione-sentenced-35-years-health-ceo-killing.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/luigi-mangione-sentenced-35-years-health-ceo-killing.html</guid>
-      <description>Luigi Mangione has been sentenced to 35 years and four months in federal prison for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson on a Manhattan sidewalk.</description>
-      <pubDate>Fri, 18 Dec 2026 21:58:06 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-luigi-mangione-sentenced-35-years-health-ceo-killing.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
