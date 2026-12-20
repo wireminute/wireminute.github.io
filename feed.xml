@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:47:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:24:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Melania Trump Demands Apology From Republican Lawmaker Over Epstein Files Claim</title>
+      <link>https://wireminute.com/s/melania-trump-demands-massie-apology-epstein-files-baseless-lies.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/melania-trump-demands-massie-apology-epstein-files-baseless-lies.html</guid>
+      <description>US First Lady Melania Trump on Saturday demanded an apology from outgoing Republican congressman Thomas Massie after he suggested, without offering proof, that the Jeffrey Epstein files contain embarrassing material about her.</description>
+      <pubDate>Sun, 20 Dec 2026 01:24:34 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-melania-trump-demands-massie-apology-epstein-files-baseless-lies.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>JD Vance Booed and Heckled at Conservative Gathering as &apos;Never Vance&apos; Chants Erupt in Phoenix</title>
       <link>https://wireminute.com/s/vance-booed-heckled-turning-point-americafest-phoenix-never-vance.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 18 Dec 2026 21:39:15 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-us-blacklists-47-entities-megaspeed-indonesia-nvidia-chip-crackdown.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Seven Killed in Saudi Strikes on Sanaa as Houthis Claim Fresh Hits on Power Stations</title>
-      <link>https://wireminute.com/s/houthis-claim-energy-attacks-across-saudi-arabia-jazan-power-station-fire.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthis-claim-energy-attacks-across-saudi-arabia-jazan-power-station-fire.html</guid>
-      <description>Seven people, including two women, were killed on Saturday when Saudi aircraft hit a roadway and fuel station on Sanaa’s northern edge, Houthi media said, while the group claimed fresh attacks on three power stations in Saudi Arabia’s southern Jazan region.</description>
-      <pubDate>Fri, 18 Dec 2026 21:17:05 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthis-claim-energy-attacks-across-saudi-arabia-jazan-power-station-fire.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
