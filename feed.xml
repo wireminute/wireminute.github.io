@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:58:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:17:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Senate Blocks $1.15 Trillion Defence Bill, Putting 65-Year Streak at Risk</title>
+      <link>https://wireminute.com/s/us-senate-blocks-defence-bill-65-year-streak-risk.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-senate-blocks-defence-bill-65-year-streak-risk.html</guid>
+      <description>Senators in Washington have refused to advance the annual defence policy bill, leaving a measure Congress has passed every year since 1961 in danger of failing for the first time.</description>
+      <pubDate>Sun, 20 Dec 2026 20:17:38 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-senate-blocks-defence-bill-65-year-streak-risk.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Two Teenagers Held in France Over Alleged Ricin Plot Against Politicians and Media</title>
       <link>https://wireminute.com/s/france-teens-ricin-plot-politicians-media-foiled.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 01:15:10 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-threatens-pull-us-troops-south-korea-meet-kim-next-year.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Justin Timberlake Says He Was Abused at Age Three in Church Daycare</title>
-      <link>https://wireminute.com/s/justin-timberlake-abused-age-three-church-daycare-documentary.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/justin-timberlake-abused-age-three-church-daycare-documentary.html</guid>
-      <description>Justin Timberlake has spoken publicly for the first time about being sexually abused as a three year old at a church daycare centre in Tennessee.</description>
-      <pubDate>Sat, 19 Dec 2026 00:57:30 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-justin-timberlake-abused-age-three-church-daycare-documentary.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
