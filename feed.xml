@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:18:46 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wawrinka Bids Farewell With Federer, Murray and Monfils in Geneva</title>
+      <link>https://wireminute.com/s/stan-wawrinka-farewell-geneva-federer-murray-monfils.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/stan-wawrinka-farewell-geneva-federer-murray-monfils.html</guid>
+      <description>Stan Wawrinka closed his 24 year tennis career on Saturday night in Geneva, beating Gael Monfils in a one set singles match and then joining Roger Federer to defeat Monfils and Andy Murray in front of about 10,000 home fans.</description>
+      <pubDate>Sun, 20 Dec 2026 22:18:46 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-stan-wawrinka-farewell-geneva-federer-murray-monfils.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Citizenship Applicants Must Now List Five Years of Social Media</title>
       <link>https://wireminute.com/s/us-citizenship-applicants-list-five-years-social-media-handles.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 04:09:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-turns-to-caretaker-catherine-pollard-after-failing-choose-guterres-successor.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Canada&apos;s Top Court Bans Random Police Stops, Calling Them Racial Profiling After a Driver Was Pulled Over About 10 Times</title>
-      <link>https://wireminute.com/s/canada-top-court-bans-random-police-stops-racial-profiling-luamba.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/canada-top-court-bans-random-police-stops-racial-profiling-luamba.html</guid>
-      <description>Canada&apos;s highest court has struck down a Quebec law that let police stop drivers for no reason, ruling the power enables racial profiling and violates constitutional rights.</description>
-      <pubDate>Sat, 19 Dec 2026 03:33:12 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-canada-top-court-bans-random-police-stops-racial-profiling-luamba.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
