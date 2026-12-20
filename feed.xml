@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:43:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:03:01 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iranian Tech Expert and Driver Killed in Car Blast Near Tehran, Suspected Assassination</title>
+      <link>https://wireminute.com/s/iranian-tech-expert-driver-killed-car-blast-near-tehran.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iranian-tech-expert-driver-killed-car-blast-near-tehran.html</guid>
+      <description>A technology specialist and his driver have been killed by an exploding pickup truck west of Tehran, in a blast Iranian state linked media are calling a targeted assassination while officials say the cause is still unconfirmed.</description>
+      <pubDate>Sun, 20 Dec 2026 19:03:01 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iranian-tech-expert-driver-killed-car-blast-near-tehran.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Four Killed as US Hits Alleged Drug Boat in Caribbean, Third Strike in Three Days</title>
       <link>https://wireminute.com/s/us-strike-caribbean-drug-boat-four-killed-third-three-days.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 00:13:58 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-chile-firefighters-jailed-38-years-arson-killed-138.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Romania Blames Russia for Ship Attacks as Its F-16 Downs Another Drone</title>
-      <link>https://wireminute.com/s/drones-hit-three-ships-off-romania-captain-missing-sulina.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/drones-hit-three-ships-off-romania-captain-missing-sulina.html</guid>
-      <description>Romania on Saturday accused Russia of the drone attacks that struck three merchant ships off its Black Sea coast, and said its F-16 jets had shot down another drone that entered Romanian airspace over the sea.</description>
-      <pubDate>Fri, 18 Dec 2026 23:46:33 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-drones-hit-three-ships-off-romania-captain-missing-sulina.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
