@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:47:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:12:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Famine Is Projected in Three South Sudan Counties by March</title>
+      <link>https://wireminute.com/s/south-sudan-famine-projected-three-jonglei-counties-march.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/south-sudan-famine-projected-three-jonglei-counties-march.html</guid>
+      <description>Three counties in South Sudan&apos;s Jonglei State are expected to fall into famine by the end of March, United Nations agencies warned on Monday, as conflict and a failed rainy season leave millions short of food.</description>
+      <pubDate>Mon, 21 Dec 2026 23:12:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-south-sudan-famine-projected-three-jonglei-counties-march.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US House Votes 331-0 to Tighten AI Chip Exports After Nvidia Scandal</title>
       <link>https://wireminute.com/s/us-house-passes-ai-chip-export-controls-331-0-nvidia.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 19:03:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iranian-tech-expert-driver-killed-car-blast-near-tehran.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Four Killed as US Hits Alleged Drug Boat in Caribbean, Third Strike in Three Days</title>
-      <link>https://wireminute.com/s/us-strike-caribbean-drug-boat-four-killed-third-three-days.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-strike-caribbean-drug-boat-four-killed-third-three-days.html</guid>
-      <description>American forces have killed four people aboard a small boat in the Caribbean Sea, the third lethal strike on an alleged drug vessel in Latin American waters in as many days.</description>
-      <pubDate>Sun, 20 Dec 2026 05:43:29 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-strike-caribbean-drug-boat-four-killed-third-three-days.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
