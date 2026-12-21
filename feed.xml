@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:23:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:47:32 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US House Votes 331-0 to Tighten AI Chip Exports After Nvidia Scandal</title>
+      <link>https://wireminute.com/s/us-house-passes-ai-chip-export-controls-331-0-nvidia.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-house-passes-ai-chip-export-controls-331-0-nvidia.html</guid>
+      <description>The US House of Representatives has voted 331-0 to tighten controls on advanced artificial intelligence chip exports, sending the package to President Donald Trump after weeks of scrutiny over Nvidia.</description>
+      <pubDate>Mon, 21 Dec 2026 22:47:32 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-house-passes-ai-chip-export-controls-331-0-nvidia.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israeli Strikes Kill Seven in Gaza, Including Five-Year-Old in Shelter</title>
       <link>https://wireminute.com/s/israeli-strikes-gaza-kill-seven-child-shelter-eisenkot.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 05:43:29 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-strike-caribbean-drug-boat-four-killed-third-three-days.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Magnitude 5.7 Earthquake Shakes Eastern Turkiye, Five Injured and 74 Aftershocks Follow</title>
-      <link>https://wireminute.com/s/magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.html</guid>
-      <description>A shallow magnitude 5.7 earthquake struck Van province in eastern Turkiye shortly after midnight, injuring five people, partly damaging two houses and setting off dozens of aftershocks across five provinces.</description>
-      <pubDate>Sun, 20 Dec 2026 03:58:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
