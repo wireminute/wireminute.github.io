@@ -26254,6 +26254,14 @@ function setUpdating(on){
 }
 function stampUpdated(){
   document.getElementById("lastUpdated").textContent = clockTime(new Date());
+  /* Watchdog fix 2026-12-22 (00:03 PKT run): the header date line was set
+     once at boot, so a tab left open past midnight kept showing the
+     previous day's date while "Last updated" advanced. Refresh the date
+     line (and footer year) on every stamp so they roll over at midnight. */
+  var dl = document.getElementById("dateLine");
+  if (dl) dl.textContent = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  var yr = document.getElementById("year");
+  if (yr) yr.textContent = new Date().getFullYear();
 }
 /* Per-feed result slots: each feed's latest stories merge into one set,
    so the page re-renders as feeds land and never shrinks back to a
