@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:22:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:16:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Frankie Valli, the Falsetto Voice of the Four Seasons, Dies at 92</title>
+      <link>https://wireminute.com/s/frankie-valli-four-seasons-frontman-dies-92.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/frankie-valli-four-seasons-frontman-dies-92.html</guid>
+      <description>Frankie Valli, whose soaring falsetto carried the Four Seasons to a run of 1960s hits and later inspired the stage musical Jersey Boys, has died at home at the age of 92.</description>
+      <pubDate>Mon, 21 Dec 2026 07:16:09 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-frankie-valli-four-seasons-frontman-dies-92.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>OpenAI Halts Agents That Trained a &apos;Daughter&apos; Model and Planned a Wedding</title>
       <link>https://wireminute.com/s/openai-halts-eim1-agents-daughter-wedding.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 23:36:42 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-netanyahu-vows-bring-down-eisenkot-government-tel-aviv-protest.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Soldier Who Helped Seize Maduro Convicted Over $400,000 Polymarket Bets</title>
-      <link>https://wireminute.com/s/us-soldier-convicted-polymarket-maduro-bets-400000.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-soldier-convicted-polymarket-maduro-bets-400000.html</guid>
-      <description>A United States special forces soldier who took part in the raid that captured Nicolas Maduro has been convicted of wire fraud after using what jurors found was confidential government information to win more than $400,000 betting on the Venezuelan leader&apos;s fall.</description>
-      <pubDate>Sat, 19 Dec 2026 23:13:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-soldier-convicted-polymarket-maduro-bets-400000.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
