@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:28:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:43:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ukraine Says More Than 20 Strikes Cut Crimea Bridge Rail Link</title>
+      <link>https://wireminute.com/s/ukraine-20-strikes-crimea-bridge-rail-link-halted.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-20-strikes-crimea-bridge-rail-link-halted.html</guid>
+      <description>Ukraine says a multi-stage overnight operation landed more than 20 hits on the railway side of the Crimean Bridge, damaging its arch and stopping the last working transport link to the occupied peninsula.</description>
+      <pubDate>Mon, 21 Dec 2026 00:43:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-20-strikes-crimea-bridge-rail-link-halted.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Expelled From Niger, Nearly 13,000 Mahamid Arabs Shelter in Nigeria</title>
       <link>https://wireminute.com/s/mahamid-arabs-expelled-niger-flee-nigeria-13000-yobe.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 21:00:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-pushes-nearly-7-billion-arms-israel-past-democrat-holds.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Chile Shuts Anglo American Copper Mine for 10 Days After Spills Reach Santiago Water</title>
-      <link>https://wireminute.com/s/chile-shuts-anglo-american-los-bronces-copper-mine-ten-days-spills.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/chile-shuts-anglo-american-los-bronces-copper-mine-ten-days-spills.html</guid>
-      <description>Chile has ordered Anglo American to halt its Los Bronces copper mine for 10 days after repeated discharges fouled a river feeding Santiago and forced drinking water plants to stop taking in supplies.</description>
-      <pubDate>Sat, 19 Dec 2026 20:38:57 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-chile-shuts-anglo-american-los-bronces-copper-mine-ten-days-spills.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
