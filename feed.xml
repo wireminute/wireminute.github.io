@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:27:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:47:49 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Senate Confirms 103 Trump Nominees in One Vote Before Democrats Take Control</title>
+      <link>https://wireminute.com/s/us-senate-confirms-103-trump-nominees-before-democrats-take-control.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-senate-confirms-103-trump-nominees-before-democrats-take-control.html</guid>
+      <description>Republicans used their final days in control of the US Senate to confirm 103 of President Donald Trump&apos;s nominees in a single package, filling posts across the government before Democrats take over the chamber in January.</description>
+      <pubDate>Mon, 21 Dec 2026 01:47:49 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-senate-confirms-103-trump-nominees-before-democrats-take-control.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthi Drone Hits Jeddah Gas Company as Group Claims Pipeline and Port Strikes</title>
       <link>https://wireminute.com/s/houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 22:20:42 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-zaluzhnyi-resigns-ukraine-ambassador-britain-zelensky.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Three Men Pulled From Pacific Alive After US Strike on Alleged Drug Boat</title>
-      <link>https://wireminute.com/s/three-survivors-rescued-pacific-us-strike-alleged-drug-boat.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/three-survivors-rescued-pacific-us-strike-alleged-drug-boat.html</guid>
-      <description>Three men were found alive in the eastern Pacific after an American strike on a low-slung boat Washington says was running drugs, and a passing merchant ship pulled them from the water.</description>
-      <pubDate>Sat, 19 Dec 2026 21:38:52 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-three-survivors-rescued-pacific-us-strike-alleged-drug-boat.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
