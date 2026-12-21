@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:58:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:27:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthi Drone Hits Jeddah Gas Company as Group Claims Pipeline and Port Strikes</title>
+      <link>https://wireminute.com/s/houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.html</guid>
+      <description>A Houthi drone struck a liquefied petroleum gas company in Jeddah on Sunday, Saudi Arabia&apos;s coalition confirmed, while the Yemeni group claimed wider hits on two ports and a key oil pipeline pumping station.</description>
+      <pubDate>Mon, 21 Dec 2026 01:27:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Children Playing Football Among Dozens Killed in Drone Strikes on Sudan Camp</title>
       <link>https://wireminute.com/s/sudan-drone-strikes-nyala-displacement-camp-market-children-killed.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 21:38:52 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-three-survivors-rescued-pacific-us-strike-alleged-drug-boat.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba Leader Vows &apos;Hell on Earth&apos; for Any Invader After Trump Warning</title>
-      <link>https://wireminute.com/s/cuba-diaz-canel-hell-on-earth-invader-trump-warning.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cuba-diaz-canel-hell-on-earth-invader-trump-warning.html</guid>
-      <description>Cuba&apos;s President Miguel Diaz-Canel has warned that any force attacking the island would face &apos;hell on Earth&apos;, while insisting Havana wants talks with Washington, not a fight.</description>
-      <pubDate>Sat, 19 Dec 2026 21:20:06 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-cuba-diaz-canel-hell-on-earth-invader-trump-warning.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
