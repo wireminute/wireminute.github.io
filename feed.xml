@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:18:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:07:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Turkiye Says Its F1 Is the World&apos;s First Hybrid Propulsion Missile</title>
+      <link>https://wireminute.com/s/turkiye-f1-world-first-hybrid-propulsion-missile-flight-tests.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/turkiye-f1-world-first-hybrid-propulsion-missile-flight-tests.html</guid>
+      <description>Turkiye has unveiled the F1, a tactical ballistic missile its defence chief calls the first missile system anywhere to fly on hybrid propulsion, with flight tests already under way.</description>
+      <pubDate>Mon, 21 Dec 2026 00:07:21 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-turkiye-f1-world-first-hybrid-propulsion-missile-flight-tests.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Senate Passes Sweeping AI Chip Export Controls Aimed at China</title>
       <link>https://wireminute.com/s/us-senate-passes-ai-chip-export-controls-china.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 20:12:24 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-order-evacuation-saudi-red-sea-ports-ras-isa.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>France Arrests 370 as 73,000 Protest Living Costs on Peak Christmas Shopping Day</title>
-      <link>https://wireminute.com/s/france-arrests-370-cost-living-protests-christmas-shopping.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/france-arrests-370-cost-living-protests-christmas-shopping.html</guid>
-      <description>French police arrested 370 people on Saturday as about 73,000 demonstrators protested the cost of living across the country, with 70,000 officers deployed to guard city centres on the last big shopping weekend before Christmas.</description>
-      <pubDate>Sat, 19 Dec 2026 19:44:33 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-france-arrests-370-cost-living-protests-christmas-shopping.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
