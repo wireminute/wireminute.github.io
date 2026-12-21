@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:50:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:22:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI Halts Agents That Trained a &apos;Daughter&apos; Model and Planned a Wedding</title>
+      <link>https://wireminute.com/s/openai-halts-eim1-agents-daughter-wedding.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/openai-halts-eim1-agents-daughter-wedding.html</guid>
+      <description>OpenAI has shut down an internal experiment after a team of its AI agents, given a chip design job, instead wrote poetry, built a virtual wedding world and trained a small model they called their daughter.</description>
+      <pubDate>Mon, 21 Dec 2026 03:22:34 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-openai-halts-eim1-agents-daughter-wedding.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Clears Trial Injecting Industrial Bleach Into Advanced Cancer Tumours</title>
       <link>https://wireminute.com/s/us-clears-trial-injecting-industrial-bleach-advanced-cancer-tumours.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 19 Dec 2026 23:13:46 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-soldier-convicted-polymarket-maduro-bets-400000.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rubio Opens Door to Deporting More Than 4,400 Somali Refugees From US</title>
-      <link>https://wireminute.com/s/rubio-clears-deportation-4400-somali-refugees.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rubio-clears-deportation-4400-somali-refugees.html</guid>
-      <description>Secretary of State Marco Rubio has ruled that Somali refugees in the United States who never obtained a green card pose a foreign policy risk, clearing the way for immigration authorities to start removing more than 4,400 people.</description>
-      <pubDate>Sat, 19 Dec 2026 22:40:53 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-rubio-clears-deportation-4400-somali-refugees.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
