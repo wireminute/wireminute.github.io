@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:12:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:32:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Roberto Martinez Named US Men&apos;s Coach Through 2030 World Cup</title>
+      <link>https://wireminute.com/s/roberto-martinez-named-us-mens-coach-through-2030.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/roberto-martinez-named-us-mens-coach-through-2030.html</guid>
+      <description>Roberto Martinez will lead the United States men&apos;s national team through the 2030 World Cup, taking over after Mauricio Pochettino left for Manchester United.</description>
+      <pubDate>Mon, 21 Dec 2026 23:32:21 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-roberto-martinez-named-us-mens-coach-through-2030.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Famine Is Projected in Three South Sudan Counties by March</title>
       <link>https://wireminute.com/s/south-sudan-famine-projected-three-jonglei-counties-march.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 19:30:24 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-spacex-starship-flight-16-dual-catch-attempt.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Israel Denies Role in Tehran Car Blast That Killed Tech Expert and Driver</title>
-      <link>https://wireminute.com/s/iranian-tech-expert-driver-killed-car-blast-near-tehran.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iranian-tech-expert-driver-killed-car-blast-near-tehran.html</guid>
-      <description>Israel&apos;s military has denied any involvement in the car explosion west of Tehran that killed a technology specialist and his driver, as Iranian officials continue to dispute whether the blast was an assassination at all.</description>
-      <pubDate>Sun, 20 Dec 2026 19:03:01 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iranian-tech-expert-driver-killed-car-blast-near-tehran.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
