@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:02:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:23:59 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israeli Strikes Kill Seven in Gaza, Including Five-Year-Old in Shelter</title>
+      <link>https://wireminute.com/s/israeli-strikes-gaza-kill-seven-child-shelter-eisenkot.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israeli-strikes-gaza-kill-seven-child-shelter-eisenkot.html</guid>
+      <description>Israeli strikes across Gaza killed at least seven Palestinians on Monday, health officials said, including a five-year-old child sheltering with displaced families in Gaza City.</description>
+      <pubDate>Mon, 21 Dec 2026 22:23:59 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israeli-strikes-gaza-kill-seven-child-shelter-eisenkot.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Says It Downed Two US Drones Over Hormuz in One Day</title>
       <link>https://wireminute.com/s/iran-says-two-us-drones-downed-hormuz-monday.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 03:58:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-magnitude-57-earthquake-van-turkiye-five-injured-74-aftershocks.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Avengers Doomsday Smashes Box Office Records With $533 Million Before Its First Weekend Ends</title>
-      <link>https://wireminute.com/s/avengers-doomsday-box-office-record-533-million-opening.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/avengers-doomsday-box-office-record-533-million-opening.html</guid>
-      <description>Marvel&apos;s fifth Avengers film has collected $533 million worldwide through Friday alone, breaking North America&apos;s opening day record even as critics give it the weakest reception of any film in the series.</description>
-      <pubDate>Sun, 20 Dec 2026 03:15:00 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-avengers-doomsday-box-office-record-533-million-opening.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
