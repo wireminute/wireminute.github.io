@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:54:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:11:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>One Dead, Six Rescued as Six Storey Building Collapses in Konya</title>
+      <link>https://wireminute.com/s/konya-six-storey-building-collapse-one-dead-six-rescued.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/konya-six-storey-building-collapse-one-dead-six-rescued.html</guid>
+      <description>One person has died and six people have been pulled alive from the rubble after part of a six storey apartment building collapsed overnight in Konya, in central Turkiye, with rescuers in contact with two more people trapped inside.</description>
+      <pubDate>Tue, 22 Dec 2026 02:11:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-konya-six-storey-building-collapse-one-dead-six-rescued.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Poland Arrests Four Men Accused of Russian Ordered Arson Plots in Gdansk and Riga</title>
       <link>https://wireminute.com/s/poland-detains-four-russia-linked-arson-gdansk-riga.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 22:18:46 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-stan-wawrinka-farewell-geneva-federer-murray-monfils.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Citizenship Applicants Must Now List Five Years of Social Media</title>
-      <link>https://wireminute.com/s/us-citizenship-applicants-list-five-years-social-media-handles.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-citizenship-applicants-list-five-years-social-media-handles.html</guid>
-      <description>Green card holders applying to become American citizens will soon have to hand over every social media username they have used in the past five years, including accounts they have already deleted, under a tougher vetting form that becomes compulsory in January.</description>
-      <pubDate>Sun, 20 Dec 2026 21:50:15 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-citizenship-applicants-list-five-years-social-media-handles.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
