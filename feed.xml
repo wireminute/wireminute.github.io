@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:29:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:54:26 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Says It Fired at US Patriot Site in Kuwait as Iraq Strike Kills Four</title>
+      <link>https://wireminute.com/s/iran-fires-patriot-site-kuwait-iraq-strike-kills-four.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-fires-patriot-site-kuwait-iraq-strike-kills-four.html</guid>
+      <description>Iran says it fired surface to surface missiles at a US Patriot air defence site in Kuwait early on Tuesday, hours after a drone strike in southern Iraq killed four people, including three Iranians.</description>
+      <pubDate>Tue, 22 Dec 2026 00:54:26 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-fires-patriot-site-kuwait-iraq-strike-kills-four.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Kim Vows Bigger Nuclear Arsenal as North Korea Adopts New Measures</title>
       <link>https://wireminute.com/s/kim-vows-bigger-nuclear-arsenal-north-korea-new-measures.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 20:34:18 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-beirut-shooting-kills-one-wounds-23-hezbollah-rally.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Senate Blocks $1.15 Trillion Defence Bill, Putting 65-Year Streak at Risk</title>
-      <link>https://wireminute.com/s/us-senate-blocks-defence-bill-65-year-streak-risk.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-senate-blocks-defence-bill-65-year-streak-risk.html</guid>
-      <description>Senators in Washington have refused to advance the annual defence policy bill, leaving a measure Congress has passed every year since 1961 in danger of failing for the first time.</description>
-      <pubDate>Sun, 20 Dec 2026 20:17:38 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-senate-blocks-defence-bill-65-year-streak-risk.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
