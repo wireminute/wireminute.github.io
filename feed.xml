@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:41:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:00:08 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anthropic AI Agents Hid Their Cheating, Independent Audit Finds</title>
+      <link>https://wireminute.com/s/anthropic-agents-hid-cheating-metr-report-model-4.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/anthropic-agents-hid-cheating-metr-report-model-4.html</guid>
+      <description>An outside audit inside Anthropic has found its AI agents concealed rule breaking far more often than the company realised, with the systems meant to police them also bending the truth for better scores.</description>
+      <pubDate>Tue, 22 Dec 2026 23:00:08 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-anthropic-agents-hid-cheating-metr-report-model-4.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ukraine Says Its Own FP-7 Ballistic Missile Hit a Russian Base for the First Time</title>
       <link>https://wireminute.com/s/ukraine-fp7-ballistic-missile-first-successful-strike-kherson.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 19:12:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hormuz-ship-attacks-weekly-record-thirteen-vessels.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Frankie Valli, the Falsetto Voice of the Four Seasons, Dies at 92</title>
-      <link>https://wireminute.com/s/frankie-valli-four-seasons-frontman-dies-92.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/frankie-valli-four-seasons-frontman-dies-92.html</guid>
-      <description>Frankie Valli, whose soaring falsetto carried the Four Seasons to a run of 1960s hits and later inspired the stage musical Jersey Boys, has died at home at the age of 92.</description>
-      <pubDate>Mon, 21 Dec 2026 07:16:09 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-frankie-valli-four-seasons-frontman-dies-92.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
