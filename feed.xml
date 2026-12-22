@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:54:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:12:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SpaceX Catches Starship Booster on Flight 16 as Ship Circles Earth</title>
+      <link>https://wireminute.com/s/spacex-starship-flight-16-booster-caught-ship-orbit.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/spacex-starship-flight-16-booster-caught-ship-orbit.html</guid>
+      <description>SpaceX caught a returning Starship booster with its launch tower arms on Monday and sent the upper stage into orbit, setting up a first attempt to recover both halves of the rocket from the same flight.</description>
+      <pubDate>Tue, 22 Dec 2026 01:12:09 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-spacex-starship-flight-16-booster-caught-ship-orbit.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Says It Fired at US Patriot Site in Kuwait as Iraq Strike Kills Four</title>
       <link>https://wireminute.com/s/iran-fires-patriot-site-kuwait-iraq-strike-kills-four.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 20:51:02 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-milwaukee-bucks-fined-15-million-lose-picks-trent-cap-breach.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>One Killed, 23 Wounded in Beirut Shooting After Mass Hezbollah Rally</title>
-      <link>https://wireminute.com/s/beirut-shooting-kills-one-wounds-23-hezbollah-rally.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/beirut-shooting-kills-one-wounds-23-hezbollah-rally.html</guid>
-      <description>Gunfire as crowds left a huge Hezbollah rally in central Beirut has left one man dead and 23 people wounded, deepening fears that Lebanon&apos;s standoff over the group&apos;s weapons could slide into sectarian violence.</description>
-      <pubDate>Sun, 20 Dec 2026 20:34:18 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-beirut-shooting-kills-one-wounds-23-hezbollah-rally.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
