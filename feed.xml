@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:32:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:03:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bangladesh Gives Border Force Officers Sweeping Powers Ahead of Hasina Return</title>
+      <link>https://wireminute.com/s/bangladesh-gives-border-force-officers-magistracy-powers-hasina-return.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/bangladesh-gives-border-force-officers-magistracy-powers-hasina-return.html</guid>
+      <description>Bangladesh has given army officers serving in its border force nationwide magistrate powers until June, tightening security after deadly clashes before Sheikh Hasina&apos;s possible return from India.</description>
+      <pubDate>Tue, 22 Dec 2026 00:03:57 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-bangladesh-gives-border-force-officers-magistracy-powers-hasina-return.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Roberto Martinez Named US Men&apos;s Coach Through 2030 World Cup</title>
       <link>https://wireminute.com/s/roberto-martinez-named-us-mens-coach-through-2030.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 19:58:05 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-france-teens-ricin-plot-politicians-media-foiled.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX Calls Off Starship Flight 16 After Propellant Leak at Launch Pad</title>
-      <link>https://wireminute.com/s/spacex-starship-flight-16-dual-catch-attempt.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spacex-starship-flight-16-dual-catch-attempt.html</guid>
-      <description>SpaceX has stood down from Sunday&apos;s Starship Flight 16 after a leak was found in ground equipment while the giant rocket was being fuelled in Texas, delaying its bid to catch both stages of the vehicle on one mission.</description>
-      <pubDate>Sun, 20 Dec 2026 19:30:24 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-spacex-starship-flight-16-dual-catch-attempt.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
