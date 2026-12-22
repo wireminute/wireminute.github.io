@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:08:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:03:22 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Buffalo Supermarket Gunman Convicted of Hate Crimes, Now Faces Death Penalty</title>
+      <link>https://wireminute.com/s/buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.html</guid>
+      <description>A federal jury in Buffalo has convicted Payton Gendron on every hate crime and firearms charge over the 2022 supermarket massacre that killed 10 Black shoppers, opening a penalty phase that could end with a death sentence.</description>
+      <pubDate>Tue, 22 Dec 2026 04:03:22 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lauren Boebert Quits Congress 13 Days Early and Launches on Cameo</title>
       <link>https://wireminute.com/s/lauren-boebert-resigns-congress-13-days-early-cameo.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 23:18:20 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-us-senate-passes-ai-chip-export-controls-china.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>&apos;You Have Not Been Abandoned,&apos; Cardinal Tells Gaza Christians at Christmas Mass</title>
-      <link>https://wireminute.com/s/cardinal-pizzaballa-gaza-christmas-mass-not-abandoned.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/cardinal-pizzaballa-gaza-christmas-mass-not-abandoned.html</guid>
-      <description>Cardinal Pierbattista Pizzaballa told Christians in Gaza on Sunday that they had not been abandoned, leading a pre-Christmas Mass at the Holy Family Church where four children made their first Communion and two others were confirmed.</description>
-      <pubDate>Sun, 20 Dec 2026 22:46:18 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-cardinal-pizzaballa-gaza-christmas-mass-not-abandoned.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
