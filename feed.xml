@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:11:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:34:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Weighs Strikes on Cuba as Marines Head to Guantanamo for Raid Rehearsal</title>
+      <link>https://wireminute.com/s/us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.html</guid>
+      <description>American officials are stepping up planning for possible military or covert attacks on Cuba, including its drone fleet, while hundreds of Marines and special operations troops prepare to train at Guantanamo Bay.</description>
+      <pubDate>Tue, 22 Dec 2026 20:34:03 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>&apos;Proud to Be a Nazi&apos;: Israeli Students Call Palestinian Prisoners Animals in Viral Classroom Video</title>
       <link>https://wireminute.com/s/israeli-students-nazi-palestinian-prisoners-animals-classroom-video.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 01:27:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Children Playing Football Among Dozens Killed in Drone Strikes on Sudan Camp</title>
-      <link>https://wireminute.com/s/sudan-drone-strikes-nyala-displacement-camp-market-children-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sudan-drone-strikes-nyala-displacement-camp-market-children-killed.html</guid>
-      <description>Drone strikes hit a displacement camp and a market in Nyala, in Sudan&apos;s South Darfur, killing dozens of civilians and wounding hundreds, the United Nations said, with young boys playing football among the dead.</description>
-      <pubDate>Mon, 21 Dec 2026 00:58:44 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-sudan-drone-strikes-nyala-displacement-camp-market-children-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
