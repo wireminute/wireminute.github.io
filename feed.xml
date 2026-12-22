@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:04:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Peru Landslide Kills 23 as Buses Are Swept Into River in Puno</title>
+      <link>https://wireminute.com/s/peru-landslide-kills-23-buses-swept-into-river-puno.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/peru-landslide-kills-23-buses-swept-into-river-puno.html</guid>
+      <description>A night landslide in southern Peru tore away part of a major highway and pushed buses and cars into a river, killing at least 23 people, including five children, and injuring about 100 others.</description>
+      <pubDate>Tue, 22 Dec 2026 21:04:57 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-peru-landslide-kills-23-buses-swept-into-river-puno.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US Weighs Strikes on Cuba as Marines Head to Guantanamo for Raid Rehearsal</title>
       <link>https://wireminute.com/s/us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 01:47:49 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-us-senate-confirms-103-trump-nominees-before-democrats-take-control.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthi Drone Hits Jeddah Gas Company as Group Claims Pipeline and Port Strikes</title>
-      <link>https://wireminute.com/s/houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.html</guid>
-      <description>A Houthi drone struck a liquefied petroleum gas company in Jeddah on Sunday, Saudi Arabia&apos;s coalition confirmed, while the Yemeni group claimed wider hits on two ports and a key oil pipeline pumping station.</description>
-      <pubDate>Mon, 21 Dec 2026 01:27:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-hits-jeddah-gas-company-claims-pipeline-port-strikes.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
