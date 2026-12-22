@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:11:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:08:27 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lauren Boebert Quits Congress 13 Days Early and Launches on Cameo</title>
+      <link>https://wireminute.com/s/lauren-boebert-resigns-congress-13-days-early-cameo.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/lauren-boebert-resigns-congress-13-days-early-cameo.html</guid>
+      <description>Colorado Republican Lauren Boebert resigned from the US House of Representatives with immediate effect on Monday, ending her third term 13 days early after losing her reelection bid last month, and quickly surfaced on the paid video message platform Cameo.</description>
+      <pubDate>Tue, 22 Dec 2026 03:08:27 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-lauren-boebert-resigns-congress-13-days-early-cameo.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Six Detained After Konya Building Collapse Kills One, With Search Still Under Way</title>
       <link>https://wireminute.com/s/konya-six-storey-building-collapse-one-dead-six-rescued.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 22:46:18 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-cardinal-pizzaballa-gaza-christmas-mass-not-abandoned.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Wawrinka Bids Farewell With Federer, Murray and Monfils in Geneva</title>
-      <link>https://wireminute.com/s/stan-wawrinka-farewell-geneva-federer-murray-monfils.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/stan-wawrinka-farewell-geneva-federer-murray-monfils.html</guid>
-      <description>Stan Wawrinka closed his 24 year tennis career on Saturday night in Geneva, beating Gael Monfils in a one set singles match and then joining Roger Federer to defeat Monfils and Andy Murray in front of about 10,000 home fans.</description>
-      <pubDate>Sun, 20 Dec 2026 22:18:46 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-stan-wawrinka-farewell-geneva-federer-murray-monfils.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
