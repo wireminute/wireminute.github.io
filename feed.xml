@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:12:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:36:10 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NASA Releases Final Mars Images From Odyssey After 25 Years in Orbit</title>
+      <link>https://wireminute.com/s/nasa-mars-odyssey-final-images-25-year-mission-ends.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nasa-mars-odyssey-final-images-25-year-mission-ends.html</guid>
+      <description>NASA has released the last pictures sent home by its 2001 Mars Odyssey orbiter, closing a 25 year mission that mapped the Red Planet and relayed data for six surface missions.</description>
+      <pubDate>Tue, 22 Dec 2026 01:36:10 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-nasa-mars-odyssey-final-images-25-year-mission-ends.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>SpaceX Catches Starship Booster on Flight 16 as Ship Circles Earth</title>
       <link>https://wireminute.com/s/spacex-starship-flight-16-booster-caught-ship-orbit.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 21:05:59 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-election-fraud-report-submitted-classified-no-findings.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Milwaukee Bucks Fined $15 Million and Stripped of Two First-Round Picks Over Trent Deal</title>
-      <link>https://wireminute.com/s/milwaukee-bucks-fined-15-million-lose-picks-trent-cap-breach.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/milwaukee-bucks-fined-15-million-lose-picks-trent-cap-breach.html</guid>
-      <description>Milwaukee has been hit with one of the heaviest salary cap punishments in league history after investigators found the club secretly promised guard Gary Trent Jr a richer contract a year before signing him to it.</description>
-      <pubDate>Sun, 20 Dec 2026 20:51:02 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-milwaukee-bucks-fined-15-million-lose-picks-trent-cap-breach.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
