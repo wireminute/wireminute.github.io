@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:20:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:42:22 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tankers Hit Off Iraq and UAE as Oil Jumps and Iran Vows Revenge</title>
+      <link>https://wireminute.com/s/tankers-hit-off-iraq-uae-oil-jumps-iran-vows-revenge.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/tankers-hit-off-iraq-uae-oil-jumps-iran-vows-revenge.html</guid>
+      <description>Four or more crude carriers have been struck off Iraq and the United Arab Emirates this week, pushing crude prices sharply higher as Tehran promised revenge for a deadly strike inside Iraq that it blamed on Washington.</description>
+      <pubDate>Tue, 22 Dec 2026 23:42:22 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-tankers-hit-off-iraq-uae-oil-jumps-iran-vows-revenge.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Eisenkot Meets Trump at Mar-a-Lago for First Face-to-Face Talks on Iran</title>
       <link>https://wireminute.com/s/eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 20:04:41 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-iran-hope-certificate-democrats-block-defence-bill.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Dozens Killed as Gold Mine Shaft Collapses in Eastern Sudan</title>
-      <link>https://wireminute.com/s/sudan-gold-mine-collapse-kassala-dozens-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sudan-gold-mine-collapse-kassala-dozens-killed.html</guid>
-      <description>At least 35 miners were killed when a shaft collapsed at a gold mine in Kassala state in eastern Sudan, the state mining company said, while workers who survived put the death toll higher.</description>
-      <pubDate>Mon, 21 Dec 2026 19:47:55 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-sudan-gold-mine-collapse-kassala-dozens-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
