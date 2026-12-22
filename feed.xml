@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:40:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:20:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SpaceX Catches Both Halves of Starship in First Full Recovery of an Orbital Rocket</title>
+      <link>https://wireminute.com/s/spacex-catches-both-starship-stages-first-full-recovery-flight-16.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/spacex-catches-both-starship-stages-first-full-recovery-flight-16.html</guid>
+      <description>SpaceX has recovered an entire orbital rocket for the first time, catching Starship upper stage Ship 43 in its Texas launch tower on Tuesday, a day after the same arms grabbed the booster that launched it.</description>
+      <pubDate>Tue, 22 Dec 2026 22:20:29 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-spacex-catches-both-starship-stages-first-full-recovery-flight-16.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hegseth Summoned to Face Senate Over Iran War on January 12</title>
       <link>https://wireminute.com/s/hegseth-summoned-senate-iran-war-hearing-january-12.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 03:22:34 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-openai-halts-eim1-agents-daughter-wedding.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Clears Trial Injecting Industrial Bleach Into Advanced Cancer Tumours</title>
-      <link>https://wireminute.com/s/us-clears-trial-injecting-industrial-bleach-advanced-cancer-tumours.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-clears-trial-injecting-industrial-bleach-advanced-cancer-tumours.html</guid>
-      <description>US regulators have allowed a first human trial that will inject a 2 percent chlorine dioxide solution, a chemical used as industrial bleach, directly into the tumours of people with advanced cancer.</description>
-      <pubDate>Mon, 21 Dec 2026 02:50:15 GMT</pubDate>
-      <category>Health</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-clears-trial-injecting-industrial-bleach-advanced-cancer-tumours.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
