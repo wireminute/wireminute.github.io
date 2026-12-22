@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:24:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:45:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Administration Sells Red Cross Headquarters to His Library Foundation for $25 Million</title>
+      <link>https://wireminute.com/s/trump-sells-red-cross-headquarters-library-foundation-25-million.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-sells-red-cross-headquarters-library-foundation-25-million.html</guid>
+      <description>President Donald Trump has confirmed that his administration agreed to sell the American Red Cross headquarters in Washington to his presidential library foundation for $25 million, less than a quarter of its assessed value.</description>
+      <pubDate>Tue, 22 Dec 2026 19:45:06 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-sells-red-cross-headquarters-library-foundation-25-million.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Strike on Sanaa Camp Kills 17 as Houthis and Yemen Government Trade Blame</title>
       <link>https://wireminute.com/s/sanaa-camp-strike-kills-17-houthis-yemen-government-trade-blame.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 00:43:30 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ukraine-20-strikes-crimea-bridge-rail-link-halted.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Expelled From Niger, Nearly 13,000 Mahamid Arabs Shelter in Nigeria</title>
-      <link>https://wireminute.com/s/mahamid-arabs-expelled-niger-flee-nigeria-13000-yobe.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/mahamid-arabs-expelled-niger-flee-nigeria-13000-yobe.html</guid>
-      <description>Nearly 13,000 Mahamid Arabs have crossed into northeastern Nigeria after Niger ordered the minority community to leave by December 31, a mass expulsion the UN refugee agency warns could leave thousands stateless.</description>
-      <pubDate>Mon, 21 Dec 2026 00:28:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-mahamid-arabs-expelled-niger-flee-nigeria-13000-yobe.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
