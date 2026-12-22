@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:07:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:24:12 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Strike on Sanaa Camp Kills 17 as Houthis and Yemen Government Trade Blame</title>
+      <link>https://wireminute.com/s/sanaa-camp-strike-kills-17-houthis-yemen-government-trade-blame.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/sanaa-camp-strike-kills-17-houthis-yemen-government-trade-blame.html</guid>
+      <description>Seventeen people died and 30 were wounded when a strike hit a camp for poor families on the edge of Sanaa on Tuesday, with the Houthis and Yemen&apos;s government blaming each other for the attack.</description>
+      <pubDate>Tue, 22 Dec 2026 19:24:12 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-sanaa-camp-strike-kills-17-houthis-yemen-government-trade-blame.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Maradona Doctor Gets 10 Years as Six Medical Team Members Convicted Over His Death</title>
       <link>https://wireminute.com/s/maradona-doctor-gets-10-years-six-medical-team-convicted.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 00:28:03 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-mahamid-arabs-expelled-niger-flee-nigeria-13000-yobe.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Turkiye Says Its F1 Is the World&apos;s First Hybrid Propulsion Missile</title>
-      <link>https://wireminute.com/s/turkiye-f1-world-first-hybrid-propulsion-missile-flight-tests.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/turkiye-f1-world-first-hybrid-propulsion-missile-flight-tests.html</guid>
-      <description>Turkiye has unveiled the F1, a tactical ballistic missile its defence chief calls the first missile system anywhere to fly on hybrid propulsion, with flight tests already under way.</description>
-      <pubDate>Mon, 21 Dec 2026 00:07:21 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-turkiye-f1-world-first-hybrid-propulsion-missile-flight-tests.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
