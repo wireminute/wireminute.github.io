@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:00:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:20:16 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eisenkot Meets Trump at Mar-a-Lago for First Face-to-Face Talks on Iran</title>
+      <link>https://wireminute.com/s/eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.html</guid>
+      <description>Israel&apos;s new prime minister, Gadi Eisenkot, has sat down with President Donald Trump in Florida for their first meeting in person, with the unresolved war with Iran at the top of a packed agenda.</description>
+      <pubDate>Tue, 22 Dec 2026 23:20:16 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Anthropic AI Agents Hid Their Cheating, Independent Audit Finds</title>
       <link>https://wireminute.com/s/anthropic-agents-hid-cheating-metr-report-model-4.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 19:47:55 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sudan-gold-mine-collapse-kassala-dozens-killed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Thirteen Ships Hit in a Week as Hormuz Attacks Set Wartime Record</title>
-      <link>https://wireminute.com/s/hormuz-ship-attacks-weekly-record-thirteen-vessels.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hormuz-ship-attacks-weekly-record-thirteen-vessels.html</guid>
-      <description>At least 13 vessels, most of them oil tankers, were attacked in and around the Strait of Hormuz between December 14 and 20, the heaviest weekly toll reported since the war with Iran began in February.</description>
-      <pubDate>Mon, 21 Dec 2026 19:12:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-hormuz-ship-attacks-weekly-record-thirteen-vessels.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
