@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:36:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:54:38 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Poland Arrests Four Men Accused of Russian Ordered Arson Plots in Gdansk and Riga</title>
+      <link>https://wireminute.com/s/poland-detains-four-russia-linked-arson-gdansk-riga.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/poland-detains-four-russia-linked-arson-gdansk-riga.html</guid>
+      <description>Poland says its internal security agency has detained four Polish men accused of carrying out and preparing arson attacks ordered by Russian military intelligence, one in Latvia and another stopped before it could begin in Gdansk.</description>
+      <pubDate>Tue, 22 Dec 2026 01:54:38 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-poland-detains-four-russia-linked-arson-gdansk-riga.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>NASA Releases Final Mars Images From Odyssey After 25 Years in Orbit</title>
       <link>https://wireminute.com/s/nasa-mars-odyssey-final-images-25-year-mission-ends.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 20 Dec 2026 21:50:15 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-citizenship-applicants-list-five-years-social-media-handles.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Says Election Fraud Report Is Submitted but Stays Classified</title>
-      <link>https://wireminute.com/s/trump-election-fraud-report-submitted-classified-no-findings.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-election-fraud-report-submitted-classified-no-findings.html</guid>
-      <description>President Donald Trump says his long promised report into election fraud and outside interference in the November midterms has been handed in on time, but Americans will not see what it found, because the document remains classified for now.</description>
-      <pubDate>Sun, 20 Dec 2026 21:05:59 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-election-fraud-report-submitted-classified-no-findings.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
