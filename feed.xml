@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:57:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:20:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Saudi Air Defences Shoot Down Five Houthi Drones Aimed at Riyadh in One Day</title>
+      <link>https://wireminute.com/s/saudi-shoots-down-five-houthi-drones-riyadh-one-day.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/saudi-shoots-down-five-houthi-drones-riyadh-one-day.html</guid>
+      <description>Saudi air defences intercepted five drones launched by Yemen&apos;s Houthis towards the Riyadh region on Wednesday, including a wave of four brought down late in the evening, the Saudi-led coalition said.</description>
+      <pubDate>Wed, 23 Dec 2026 23:20:09 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-saudi-shoots-down-five-houthi-drones-riyadh-one-day.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Chile Moves to Keep Los Bronces Copper Mine Shut as Anglo American Chief Testifies Over River Spills</title>
       <link>https://wireminute.com/s/chile-keeps-los-bronces-copper-mine-shut-ceo-testifies-spills.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 20:11:22 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israeli-students-nazi-palestinian-prisoners-animals-classroom-video.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Administration Sells Red Cross Headquarters to His Library Foundation for $25 Million</title>
-      <link>https://wireminute.com/s/trump-sells-red-cross-headquarters-library-foundation-25-million.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-sells-red-cross-headquarters-library-foundation-25-million.html</guid>
-      <description>President Donald Trump has confirmed that his administration agreed to sell the American Red Cross headquarters in Washington to his presidential library foundation for $25 million, less than a quarter of its assessed value.</description>
-      <pubDate>Tue, 22 Dec 2026 19:45:06 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-sells-red-cross-headquarters-library-foundation-25-million.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
