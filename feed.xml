@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:42:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:04:36 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UK Demands Immediate Release of Jimmy Lai After Hospital Reports</title>
+      <link>https://wireminute.com/s/jimmy-lai-hospitalised-uk-demands-immediate-release-hong-kong.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/jimmy-lai-hospitalised-uk-demands-immediate-release-hong-kong.html</guid>
+      <description>Britain has demanded the immediate release of jailed Hong Kong media tycoon Jimmy Lai after reports that the 79-year-old British citizen was taken from prison to hospital.</description>
+      <pubDate>Wed, 23 Dec 2026 03:04:36 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-jimmy-lai-hospitalised-uk-demands-immediate-release-hong-kong.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Clint Eastwood, Dirty Harry Star and Oscar-Winning Director, Dies at 96</title>
       <link>https://wireminute.com/s/clint-eastwood-dirty-harry-star-oscar-director-dies-96.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 23:12:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-south-sudan-famine-projected-three-jonglei-counties-march.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US House Votes 331-0 to Tighten AI Chip Exports After Nvidia Scandal</title>
-      <link>https://wireminute.com/s/us-house-passes-ai-chip-export-controls-331-0-nvidia.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-house-passes-ai-chip-export-controls-331-0-nvidia.html</guid>
-      <description>The US House of Representatives has voted 331-0 to tighten controls on advanced artificial intelligence chip exports, sending the package to President Donald Trump after weeks of scrutiny over Nvidia.</description>
-      <pubDate>Mon, 21 Dec 2026 22:47:32 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-house-passes-ai-chip-export-controls-331-0-nvidia.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
