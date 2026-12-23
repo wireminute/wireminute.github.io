@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:40:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:58:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Brazil Police Raid Eight States Over Plot to Attack Lula Inauguration</title>
+      <link>https://wireminute.com/s/brazil-police-foil-attack-plot-lula-inauguration-brasilia.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/brazil-police-foil-attack-plot-lula-inauguration-brasilia.html</guid>
+      <description>Brazilian police raided addresses in eight states on Wednesday to break up a network they say was preparing violent attacks in Brasilia around President Luiz Inacio Lula da Silva&apos;s inauguration on January 5.</description>
+      <pubDate>Wed, 23 Dec 2026 21:58:34 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-brazil-police-foil-attack-plot-lula-inauguration-brasilia.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Paraguay Declares Climate Catastrophe as 200,000 Flee Floods, Peru Toll Hits 54</title>
       <link>https://wireminute.com/s/paraguay-climate-catastrophe-200000-displaced-peru-landslide-toll-54.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 04:03:22 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lauren Boebert Quits Congress 13 Days Early and Launches on Cameo</title>
-      <link>https://wireminute.com/s/lauren-boebert-resigns-congress-13-days-early-cameo.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lauren-boebert-resigns-congress-13-days-early-cameo.html</guid>
-      <description>Colorado Republican Lauren Boebert resigned from the US House of Representatives with immediate effect on Monday, ending her third term 13 days early after losing her reelection bid last month, and quickly surfaced on the paid video message platform Cameo.</description>
-      <pubDate>Tue, 22 Dec 2026 03:08:27 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-lauren-boebert-resigns-congress-13-days-early-cameo.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
