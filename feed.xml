@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:16:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:42:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Drones Hit Three Oil Tankers off Basra as Iraq Disputes Export Halt</title>
+      <link>https://wireminute.com/s/drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.html</guid>
+      <description>Three oil tankers were struck by drones in Iraqi waters off Basra on Wednesday, and officials gave conflicting accounts of whether the attacks stopped Iraq exporting crude.</description>
+      <pubDate>Wed, 23 Dec 2026 20:42:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tesla Hands First Cybercab to a Private Buyer, and It Drove Itself Home</title>
       <link>https://wireminute.com/s/tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 01:36:10 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-nasa-mars-odyssey-final-images-25-year-mission-ends.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX Catches Starship Booster on Flight 16 as Ship Circles Earth</title>
-      <link>https://wireminute.com/s/spacex-starship-flight-16-booster-caught-ship-orbit.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spacex-starship-flight-16-booster-caught-ship-orbit.html</guid>
-      <description>SpaceX caught a returning Starship booster with its launch tower arms on Monday and sent the upper stage into orbit, setting up a first attempt to recover both halves of the rocket from the same flight.</description>
-      <pubDate>Tue, 22 Dec 2026 01:12:09 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-spacex-starship-flight-16-booster-caught-ship-orbit.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
