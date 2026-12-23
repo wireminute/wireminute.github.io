@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:34:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:58:02 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seven Killed as Russian Missiles Hit Kyiv and Zaporizhzhia Before Christmas Truce</title>
+      <link>https://wireminute.com/s/russia-strikes-kyiv-zaporizhzhia-seven-killed-christmas-ceasefire.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russia-strikes-kyiv-zaporizhzhia-seven-killed-christmas-ceasefire.html</guid>
+      <description>Russian strikes killed at least seven people in Kyiv and Zaporizhzhia on Tuesday evening, hours before a Christmas ceasefire was due to begin.</description>
+      <pubDate>Wed, 23 Dec 2026 00:58:02 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russia-strikes-kyiv-zaporizhzhia-seven-killed-christmas-ceasefire.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Las Vegas Finally Lands an NBA Team in a $13 Billion Expansion Deal</title>
       <link>https://wireminute.com/s/nba-las-vegas-expansion-team-13-billion-walton-laurie-2029.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 21:25:10 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-malaysia-coalition-quits-anwar-government-snap-election-risk.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX Shares Worth $308 Land in Children&apos;s Trump Accounts a Day Early</title>
-      <link>https://wireminute.com/s/spacex-shares-land-childrens-trump-accounts-308.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spacex-shares-land-childrens-trump-accounts-308.html</guid>
-      <description>Donated SpaceX stock has begun showing up in claimed Trump Accounts for American children, a day sooner than Elon Musk had led families to expect, with each certificate showing two shares valued at $308 in total.</description>
-      <pubDate>Mon, 21 Dec 2026 20:50:43 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-spacex-shares-land-childrens-trump-accounts-308.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
