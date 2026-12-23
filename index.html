@@ -25725,6 +25725,19 @@ function cleanBodyText(raw){
        .replace(/\b(?:state broadcaster )?Radio Pakistan reported that\b/g, "Reports say that")
        .replace(/,\s*according to (?:state broadcaster )?Radio Pakistan,\s*/g, ", ")
        .replace(/^\s*according to (?:state broadcaster )?Radio Pakistan,\s*([a-z])/g, function(m, c){ return c.toUpperCase(); });
+  /* Watchdog fix 2026-12-23 (10:42 PKT run, human-eye pass): the Karachi
+     sea-turtle feed story rendered its photo caption as full-size body
+     text after the article ("Header image: This photograph taken on
+     December 2, 2026 shows newly hatched green turtles..."), breaking
+     the credit-placement rule (a credit/caption is only ever the
+     article's last element, small muted grey, never body text). Feed
+     photo captions are boilerplate, not reporting: drop a paragraph
+     that opens with "Header image:" / "Header photo:" / "Cover image:",
+     and the same caption trailing at the very end of the body. Runs in
+     cleanBodyText so snapshot, cached and live-feed copies all heal;
+     regen_snapshot.mjs extracts this function verbatim. */
+  s = s.replace(/(^|\u00b6\s*)(?:Header image|Header photo|Cover image)\s*:[^\u00b6]*(?=\u00b6|$)/gi, "$1")
+       .replace(/\s*(?:Header image|Header photo|Cover image)\s*:[^\u00b6]*$/i, "");
   s = scrubPublisherSentences(s);
   /* Watchdog fix 2026-12-11: the 2026-12-10 one-sentence fallback in
      scrubPublisherSentences strips only the outlet name, leaving a
