@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:31:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:00:12 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>China Weighs Rare Earth Export Ban in Retaliation for US Chip Bill</title>
+      <link>https://wireminute.com/s/china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.html</guid>
+      <description>China is considering sweeping new limits on rare earth exports, and possibly a complete ban, as it prepares to answer fresh American legislation aimed at cutting its access to advanced artificial intelligence chips and the machines that make them.</description>
+      <pubDate>Wed, 23 Dec 2026 20:00:12 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>SpaceX Says Retail Starlink Minis Were Widely Used for Unauthorized Drone Flights in Ukraine</title>
       <link>https://wireminute.com/s/spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 00:54:26 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-fires-patriot-site-kuwait-iraq-strike-kills-four.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Kim Vows Bigger Nuclear Arsenal as North Korea Adopts New Measures</title>
-      <link>https://wireminute.com/s/kim-vows-bigger-nuclear-arsenal-north-korea-new-measures.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/kim-vows-bigger-nuclear-arsenal-north-korea-new-measures.html</guid>
-      <description>Kim Jong Un says North Korea has taken fresh steps to strengthen its nuclear forces and will keep expanding them, closing the door again on calls to give the weapons up.</description>
-      <pubDate>Tue, 22 Dec 2026 00:29:52 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-kim-vows-bigger-nuclear-arsenal-north-korea-new-measures.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
