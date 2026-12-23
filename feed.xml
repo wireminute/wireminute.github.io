@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:58:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:15:08 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>8,500 South Korean Students March on Parliament Over Chief Justice Impeachment</title>
+      <link>https://wireminute.com/s/south-korea-students-march-parliament-chief-justice-impeachment.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/south-korea-students-march-parliament-chief-justice-impeachment.html</guid>
+      <description>Thousands of South Korean university students marched through Seoul on Wednesday night to protest parliament&apos;s impeachment of Supreme Court Chief Justice Jo Hee-de, in the largest campus demonstration since the crisis over martial law two years ago.</description>
+      <pubDate>Wed, 23 Dec 2026 22:15:08 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-south-korea-students-march-parliament-chief-justice-impeachment.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Brazil Police Raid Eight States Over Plot to Attack Lula Inauguration</title>
       <link>https://wireminute.com/s/brazil-police-foil-attack-plot-lula-inauguration-brasilia.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 19:07:34 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-maradona-doctor-gets-10-years-six-medical-team-convicted.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Buffalo Supermarket Gunman Convicted of Hate Crimes, Now Faces Death Penalty</title>
-      <link>https://wireminute.com/s/buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.html</guid>
-      <description>A federal jury in Buffalo has convicted Payton Gendron on every hate crime and firearms charge over the 2022 supermarket massacre that killed 10 Black shoppers, opening a penalty phase that could end with a death sentence.</description>
-      <pubDate>Tue, 22 Dec 2026 04:03:22 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-buffalo-supermarket-gunman-convicted-hate-crimes-faces-death-penalty.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
