@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:04:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:33:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Strongest El Nino Since 1950 Will Peak in January, UN Weather Agency Warns</title>
+      <link>https://wireminute.com/s/exceptional-el-nino-peak-january-strongest-since-1950-wmo.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/exceptional-el-nino-peak-january-strongest-since-1950-wmo.html</guid>
+      <description>The current El Nino is the most powerful since modern records began in 1950 and will reach its peak in January before staying very strong through March, the United Nations weather agency has warned.</description>
+      <pubDate>Wed, 23 Dec 2026 03:33:40 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-exceptional-el-nino-peak-january-strongest-since-1950-wmo.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UK Demands Immediate Release of Jimmy Lai After Hospital Reports</title>
       <link>https://wireminute.com/s/jimmy-lai-hospitalised-uk-demands-immediate-release-hong-kong.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 23:32:21 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-roberto-martinez-named-us-mens-coach-through-2030.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Famine Is Projected in Three South Sudan Counties by March</title>
-      <link>https://wireminute.com/s/south-sudan-famine-projected-three-jonglei-counties-march.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/south-sudan-famine-projected-three-jonglei-counties-march.html</guid>
-      <description>Three counties in South Sudan&apos;s Jonglei State are expected to fall into famine by the end of March, United Nations agencies warned on Monday, as conflict and a failed rainy season leave millions short of food.</description>
-      <pubDate>Mon, 21 Dec 2026 23:12:35 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-south-sudan-famine-projected-three-jonglei-counties-march.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
