@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:42:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:10 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Arrest Warrants Hit Lebanon&apos;s Ex-PM and Generals Over Beirut Port Blast</title>
+      <link>https://wireminute.com/s/beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.html</guid>
+      <description>Six years after the Beirut port explosion killed at least 220 people, a Lebanese judge has ordered the arrest of a former prime minister and senior generals, and sent a former president&apos;s file to parliament.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:10 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tankers Hit Off Iraq and UAE as Oil Jumps and Iran Vows Revenge</title>
       <link>https://wireminute.com/s/tankers-hit-off-iraq-uae-oil-jumps-iran-vows-revenge.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 20:26:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sudan-survivors-return-al-hilaliya-rsf-water-poisoning-claims.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Says Democrats Gave Iran a &apos;Hope Certificate&apos; by Blocking Defence Bill</title>
-      <link>https://wireminute.com/s/trump-iran-hope-certificate-democrats-block-defence-bill.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-iran-hope-certificate-democrats-block-defence-bill.html</guid>
-      <description>President Donald Trump accused Democrats on Monday of handing Iran a &apos;hope certificate&apos; after the Senate failed to advance the annual defence bill, warning the setback would cost the United States time and lives in its war with Tehran.</description>
-      <pubDate>Mon, 21 Dec 2026 20:04:41 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-iran-hope-certificate-democrats-block-defence-bill.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
