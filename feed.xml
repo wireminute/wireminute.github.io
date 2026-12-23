@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:15:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:35:20 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Blizzards, Tornadoes and Floods Hit US Christmas Travel, One Dead in Texas</title>
+      <link>https://wireminute.com/s/us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.html</guid>
+      <description>A vast winter storm stretching more than 1,000 miles across the United States has snarled Christmas travel with blizzard conditions in the Midwest, tornadoes in the South and flooding rain heading for the East Coast, after a Texas tornado killed one person.</description>
+      <pubDate>Wed, 23 Dec 2026 22:35:20 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>8,500 South Korean Students March on Parliament Over Chief Justice Impeachment</title>
       <link>https://wireminute.com/s/south-korea-students-march-parliament-chief-justice-impeachment.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 19:24:12 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sanaa-camp-strike-kills-17-houthis-yemen-government-trade-blame.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Maradona Doctor Gets 10 Years as Six Medical Team Members Convicted Over His Death</title>
-      <link>https://wireminute.com/s/maradona-doctor-gets-10-years-six-medical-team-convicted.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/maradona-doctor-gets-10-years-six-medical-team-convicted.html</guid>
-      <description>An Argentine court has convicted all six members of Diego Maradona&apos;s medical team over the football legend&apos;s death in 2020, giving his personal doctor the longest sentence at 10 years in prison.</description>
-      <pubDate>Tue, 22 Dec 2026 19:07:34 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-maradona-doctor-gets-10-years-six-medical-team-convicted.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
