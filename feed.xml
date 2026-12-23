@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:34:05 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Las Vegas Finally Lands an NBA Team in a $13 Billion Expansion Deal</title>
+      <link>https://wireminute.com/s/nba-las-vegas-expansion-team-13-billion-walton-laurie-2029.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nba-las-vegas-expansion-team-13-billion-walton-laurie-2029.html</guid>
+      <description>The NBA has voted unanimously to put an expansion team in Las Vegas from the 2029-30 season, ending a decades-long wait with a $13 billion deal fronted by Nancy Walton Laurie, the Walmart heiress, alongside her husband Bill.</description>
+      <pubDate>Wed, 23 Dec 2026 00:34:05 GMT</pubDate>
+      <category>Sports</category>
+      <enclosure url="https://wireminute.com/images/thumb-nba-las-vegas-expansion-team-13-billion-walton-laurie-2029.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Arrest Warrants Hit Lebanon&apos;s Ex-PM and Generals Over Beirut Port Blast</title>
       <link>https://wireminute.com/s/beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 21 Dec 2026 20:50:43 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-spacex-shares-land-childrens-trump-accounts-308.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sudan Survivors Return to Town Where Fighters Are Accused of Poisoning Wells</title>
-      <link>https://wireminute.com/s/sudan-survivors-return-al-hilaliya-rsf-water-poisoning-claims.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/sudan-survivors-return-al-hilaliya-rsf-water-poisoning-claims.html</guid>
-      <description>Survivors returning to al-Hilaliya in Sudan&apos;s Gezira state two years after fleeing a siege say they found looted homes and mass loss, as a rights group alleges paramilitary fighters deliberately poisoned the town&apos;s drinking water.</description>
-      <pubDate>Mon, 21 Dec 2026 20:26:09 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-sudan-survivors-return-al-hilaliya-rsf-water-poisoning-claims.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
