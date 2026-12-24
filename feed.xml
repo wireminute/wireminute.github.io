@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:38:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Suicide Bomber Kills 27 at Funeral Prayers in Pakistan&apos;s Khyber</title>
+      <link>https://wireminute.com/s/suicide-bomber-kills-27-funeral-prayers-khyber-qambar-khel.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/suicide-bomber-kills-27-funeral-prayers-khyber-qambar-khel.html</guid>
+      <description>A suicide bomber blew himself up among mourners finishing funeral prayers in a village in Pakistan&apos;s Khyber district on Thursday, killing at least 27 people in one of the country&apos;s deadliest attacks in recent years.</description>
+      <pubDate>Thu, 24 Dec 2026 21:38:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-suicide-bomber-kills-27-funeral-prayers-khyber-qambar-khel.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Stuck Connector Halts Christmas Eve Spacewalk to Fix Space Station Cooling</title>
       <link>https://wireminute.com/s/astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 02:22:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-bolivia-floods-trap-35-gold-miners-mapiri-six-dead-450-families.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Rules Out Immediate Iran Strikes After First Talks With Eisenkot</title>
-      <link>https://wireminute.com/s/trump-no-immediate-iran-plan-eisenkot-mar-a-lago-military-aid.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-no-immediate-iran-plan-eisenkot-mar-a-lago-military-aid.html</guid>
-      <description>President Donald Trump said there is no immediate plan for fresh military action against Iran after meeting Israel&apos;s new leader Gadi Eisenkot in person for the first time at his Florida estate.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:34 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-no-immediate-iran-plan-eisenkot-mar-a-lago-military-aid.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
