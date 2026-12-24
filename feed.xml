@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:16:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:37:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Five Reported Killed as Two Vehicles Explode in Iraq&apos;s Jurf al-Sakhar</title>
+      <link>https://wireminute.com/s/five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.html</guid>
+      <description>Five people were reported killed when two pickup trucks exploded on Thursday night in Jurf al-Sakhar, south of Baghdad, with officials and security sources giving sharply different accounts of what happened.</description>
+      <pubDate>Thu, 24 Dec 2026 23:37:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Apollo 8 Photo May Show 1968 China Nuclear Fireball, AI Search Suggests</title>
       <link>https://wireminute.com/s/apollo-8-photo-may-show-1968-china-nuclear-fireball.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 19:31:28 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Finland Finds Wreckage of Object Shot Down Near Russian Border, Origin Still Unknown</title>
-      <link>https://wireminute.com/s/finland-shoots-down-unmanned-object-russian-border-first-since-wwii.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/finland-shoots-down-unmanned-object-russian-border-first-since-wwii.html</guid>
-      <description>Finnish search teams have found the wreckage of the unmanned object shot down over central Finland on Wednesday, but officials still cannot say whether it was a drone or a missile, or where it came from.</description>
-      <pubDate>Wed, 23 Dec 2026 19:08:02 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-finland-shoots-down-unmanned-object-russian-border-first-since-wwii.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
