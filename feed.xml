@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:21:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:35:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stuck Connector Halts Christmas Eve Spacewalk to Fix Space Station Cooling</title>
+      <link>https://wireminute.com/s/astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.html</guid>
+      <description>Two astronauts spent more than six hours outside the International Space Station on Christmas Eve trying to free a failed cooling pump, only for a jammed connector to leave the repair unfinished and the seven people aboard relying on a single cooling loop.</description>
+      <pubDate>Thu, 24 Dec 2026 20:35:00 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Khalifa Haftar Hands Command of Libya&apos;s East to Son Saddam</title>
       <link>https://wireminute.com/s/khalifa-haftar-hands-command-son-saddam-libya-east.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 02:00:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-no-immediate-iran-plan-eisenkot-mar-a-lago-military-aid.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine Toll Rises to 19 as Kyiv Road Strike Kills Five Before Christmas Truce</title>
-      <link>https://wireminute.com/s/russia-strikes-kyiv-zaporizhzhia-seven-killed-christmas-ceasefire.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russia-strikes-kyiv-zaporizhzhia-seven-killed-christmas-ceasefire.html</guid>
-      <description>Russian attacks across Ukraine have killed at least 19 people since Tuesday night, officials said on Wednesday, after a strike on a busy Kyiv road killed five more people with a Christmas truce only hours away.</description>
-      <pubDate>Wed, 23 Dec 2026 00:58:02 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russia-strikes-kyiv-zaporizhzhia-seven-killed-christmas-ceasefire.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
