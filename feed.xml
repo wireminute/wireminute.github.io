@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:20:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:59:20 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US and China Extend Trade Truce by Six Months to July 2027</title>
+      <link>https://wireminute.com/s/us-china-extend-trade-truce-six-months-july-2027.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-china-extend-trade-truce-six-months-july-2027.html</guid>
+      <description>The United States and China have agreed to keep their trade truce in place for another six months, pushing its expiry from January 10 to July 10, 2027, Treasury Secretary Scott Bessent announced on Wednesday.</description>
+      <pubDate>Wed, 23 Dec 2026 23:59:20 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-china-extend-trade-truce-six-months-july-2027.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Saudi Air Defences Shoot Down Five Houthi Drones Aimed at Riyadh in One Day</title>
       <link>https://wireminute.com/s/saudi-shoots-down-five-houthi-drones-riyadh-one-day.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 20:34:03 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>&apos;Proud to Be a Nazi&apos;: Israeli Students Call Palestinian Prisoners Animals in Viral Classroom Video</title>
-      <link>https://wireminute.com/s/israeli-students-nazi-palestinian-prisoners-animals-classroom-video.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israeli-students-nazi-palestinian-prisoners-animals-classroom-video.html</guid>
-      <description>A classroom argument in Tel Aviv has gone viral after Israeli students called Palestinian prisoners animals and one said he would be proud to be a Nazi toward Arabs.</description>
-      <pubDate>Tue, 22 Dec 2026 20:11:22 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israeli-students-nazi-palestinian-prisoners-animals-classroom-video.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
