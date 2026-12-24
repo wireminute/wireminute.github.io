@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:38:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:03:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Taxi Bomb Kills Three and Wounds Seven Near Damascus Checkpoint</title>
+      <link>https://wireminute.com/s/taxi-bomb-kills-three-wounds-seven-damascus-mezzeh-checkpoint.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/taxi-bomb-kills-three-wounds-seven-damascus-mezzeh-checkpoint.html</guid>
+      <description>A bomb hidden in a taxi exploded near a security checkpoint in Damascus&apos;s Mezzeh district on Thursday, killing three people and wounding seven others in a neighbourhood of embassies and United Nations offices.</description>
+      <pubDate>Thu, 24 Dec 2026 22:03:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-taxi-bomb-kills-three-wounds-seven-damascus-mezzeh-checkpoint.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Suicide Bomber Kills 27 at Funeral Prayers in Pakistan&apos;s Khyber</title>
       <link>https://wireminute.com/s/suicide-bomber-kills-27-funeral-prayers-khyber-qambar-khel.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 02:42:13 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-clint-eastwood-dirty-harry-star-oscar-director-dies-96.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>At Least 25 Miners Pulled Alive From Flooded Bolivia Gold Mine, One Dead</title>
-      <link>https://wireminute.com/s/bolivia-floods-trap-35-gold-miners-mapiri-six-dead-450-families.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/bolivia-floods-trap-35-gold-miners-mapiri-six-dead-450-families.html</guid>
-      <description>Rescuers pulled at least 25 miners alive from a flooded Bolivian gold mine on Wednesday night, ending nearly two days underground for men trapped when a swollen river poured mud and debris into the workings.</description>
-      <pubDate>Wed, 23 Dec 2026 02:22:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-bolivia-floods-trap-35-gold-miners-mapiri-six-dead-450-families.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
