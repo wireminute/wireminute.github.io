@@ -1769,7 +1769,7 @@ var storyAliases = {};
 /* Publisher-name data for the cleaning layer's scrub step (declared
    here, before ORIGINALS, because var assignments are not hoisted and
    the ORIGINALS map below already calls the cleaners). */
-var PUBLISHER_ALT = "Al Jazeera|Associated Press|AP News|Press Trust of India|The Guardian|Financial Times|Fox News|Sky News|The News|Bloomberg|Reuters|BBC Sport|BBC News|BBC|CNN|AFP|CNBC|Dawn|PTI|AP|FT|Sarawak Tribune|BigGo|InvestingLive|Kaohoon|Washington Post|Phys\\.org|UrduPoint|The Nation \\(Pakistan\\s*\\)|collectSPACE|Iowa Now|Profit by Pakistan Today|Pakistan Today|The Hindu|The Statesman|IANS|TASS"; /* watchdog fix 2026-12-20: The Statesman + IANS added. Watchdog fix 2026-12-23 (15:42 PKT run): Business hero excerpt showed "Russia's state-run news agency TASS" - scrub list lacked TASS. */
+var PUBLISHER_ALT = "Geo News|Geo TV|Al Jazeera|Associated Press|AP News|Press Trust of India|The Guardian|Financial Times|Fox News|Sky News|The News|Bloomberg|Reuters|BBC Sport|BBC News|BBC|CNN|AFP|CNBC|Dawn|PTI|AP|FT|Sarawak Tribune|BigGo|InvestingLive|Kaohoon|Washington Post|Phys\\.org|UrduPoint|The Nation \\(Pakistan\\s*\\)|collectSPACE|Iowa Now|Profit by Pakistan Today|Pakistan Today|The Hindu|The Statesman|IANS|TASS"; /* watchdog fix 2026-12-20: The Statesman + IANS added. Watchdog fix 2026-12-23 (15:42 PKT run): Business hero excerpt showed "Russia's state-run news agency TASS" - scrub list lacked TASS. */
 var PUBLISHER_NAME_RE = new RegExp("\\b(?:" + PUBLISHER_ALT + ")(?!\\w)", "i");
 /* WireMinute original reporting: our own articles, written in-house.
    They lead the site; the live feed below them is only a headline stream. */
