@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:05:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:03:41 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta Smart Glasses Sales Banned in Netherlands Over Secret Filming Fears</title>
+      <link>https://wireminute.com/s/meta-smart-glasses-sales-banned-netherlands-secret-filming.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/meta-smart-glasses-sales-banned-netherlands-secret-filming.html</guid>
+      <description>A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands at once, saying the discreet devices make it too easy to film people without them knowing.</description>
+      <pubDate>Thu, 24 Dec 2026 19:03:41 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-meta-smart-glasses-sales-banned-netherlands-secret-filming.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Two Indian Crew Missing, Three Hurt on Tanker Off Oman as Trump Warns Iran</title>
       <link>https://wireminute.com/s/trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 23:42:22 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-tankers-hit-off-iraq-uae-oil-jumps-iran-vows-revenge.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Eisenkot Meets Trump at Mar-a-Lago for First Face-to-Face Talks on Iran</title>
-      <link>https://wireminute.com/s/eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.html</guid>
-      <description>Israel&apos;s new prime minister, Gadi Eisenkot, has sat down with President Donald Trump in Florida for their first meeting in person, with the unresolved war with Iran at the top of a packed agenda.</description>
-      <pubDate>Tue, 22 Dec 2026 23:20:16 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
