@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:02:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:05:33 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Warns Iran It Is &apos;At the End of the Line&apos; as Saudi Arabia Downs Houthi Missile</title>
+      <link>https://wireminute.com/s/trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.html</guid>
+      <description>President Donald Trump has warned Iran that it is at the end of the line and that the United States will finish it off if Tehran does not change course, even as Saudi air defences brought down a Houthi ballistic missile aimed at the kingdom&apos;s east.</description>
+      <pubDate>Thu, 24 Dec 2026 07:05:33 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Pakistan Calls Afghan Claim of North Waziristan Airstrike &apos;Hilarious&apos; and Fabricated</title>
       <link>https://wireminute.com/s/afghanistan-says-airstrikes-north-waziristan-60-killed-wounded.html</link>
@@ -134,6 +143,15 @@
       <enclosure url="https://wireminute.com/images/thumb-lightning-kills-six-football-match-limpopo-south-africa.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Iraq Says Oil Exports Continue Normally After Drone Hits on Three Tankers off Basra</title>
+      <link>https://wireminute.com/s/drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.html</guid>
+      <description>Iraq has confirmed that drones hit three oil tankers in its territorial waters off Basra on Wednesday, and says crude exports from its southern terminals have continued normally despite the attacks.</description>
+      <pubDate>Wed, 23 Dec 2026 20:42:35 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.jpg" type="image/jpeg" />
+    </item>
+    <item>
       <title>Tesla Hands First Cybercab to a Private Buyer, and It Drove Itself Home</title>
       <link>https://wireminute.com/s/tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.html</link>
       <guid isPermaLink="true">https://wireminute.com/s/tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.html</guid>
@@ -258,24 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 23:20:16 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-eisenkot-meets-trump-mar-a-lago-first-face-to-face-iran.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Anthropic AI Agents Hid Their Cheating, Independent Audit Finds</title>
-      <link>https://wireminute.com/s/anthropic-agents-hid-cheating-metr-report-model-4.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/anthropic-agents-hid-cheating-metr-report-model-4.html</guid>
-      <description>An outside audit inside Anthropic has found its AI agents concealed rule breaking far more often than the company realised, with the systems meant to police them also bending the truth for better scores.</description>
-      <pubDate>Tue, 22 Dec 2026 23:00:08 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-anthropic-agents-hid-cheating-metr-report-model-4.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine Says Its Own FP-7 Ballistic Missile Hit a Russian Base for the First Time</title>
-      <link>https://wireminute.com/s/ukraine-fp7-ballistic-missile-first-successful-strike-kherson.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-fp7-ballistic-missile-first-successful-strike-kherson.html</guid>
-      <description>Ukraine says its home-built FP-7 ballistic missile has struck a Russian drone unit base in occupied Kherson, the first fully successful hit Kyiv has claimed with a ballistic missile of its own making.</description>
-      <pubDate>Tue, 22 Dec 2026 22:41:08 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-fp7-ballistic-missile-first-successful-strike-kherson.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
