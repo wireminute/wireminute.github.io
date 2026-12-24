@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:16:02 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apollo 8 Photo May Show 1968 China Nuclear Fireball, AI Search Suggests</title>
+      <link>https://wireminute.com/s/apollo-8-photo-may-show-1968-china-nuclear-fireball.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/apollo-8-photo-may-show-1968-china-nuclear-fireball.html</guid>
+      <description>A fading flash in three Apollo 8 frames from December 1968 may be the fireball of a Chinese hydrogen bomb test, a possibility surfaced this week after an AI model was asked to hunt for nuclear blasts photographed from space.</description>
+      <pubDate>Thu, 24 Dec 2026 23:16:02 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-apollo-8-photo-may-show-1968-china-nuclear-fireball.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nissan Shares Jump as Toyota Hybrid Talks and Honda Merger Reports Emerge</title>
       <link>https://wireminute.com/s/nissan-shares-jump-toyota-hybrid-talks-honda-merger-reports.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 19:08:02 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-finland-shoots-down-unmanned-object-russian-border-first-since-wwii.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Strongest El Nino Since 1950 Will Peak in January, UN Weather Agency Warns</title>
-      <link>https://wireminute.com/s/exceptional-el-nino-peak-january-strongest-since-1950-wmo.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/exceptional-el-nino-peak-january-strongest-since-1950-wmo.html</guid>
-      <description>The current El Nino is the most powerful since modern records began in 1950 and will reach its peak in January before staying very strong through March, the United Nations weather agency has warned.</description>
-      <pubDate>Wed, 23 Dec 2026 03:33:40 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-exceptional-el-nino-peak-january-strongest-since-1950-wmo.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
