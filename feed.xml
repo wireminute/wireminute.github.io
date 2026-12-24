@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:36:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:52:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Says Three Oil Tankers Exploded on Naval Mines in Strait of Hormuz</title>
+      <link>https://wireminute.com/s/iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.html</guid>
+      <description>Iran&apos;s Revolutionary Guards said on Thursday that naval mine blasts set three oil tankers ablaze in and around the Strait of Hormuz, a claim that named no vessel and gave no casualty details.</description>
+      <pubDate>Thu, 24 Dec 2026 19:52:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Bangladesh Signs Deal With China for J-10CE Fighter Jets in $2.3 Billion Package</title>
       <link>https://wireminute.com/s/bangladesh-signs-china-deal-j10ce-fighter-jets.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 00:34:05 GMT</pubDate>
       <category>Sports</category>
       <enclosure url="https://wireminute.com/images/thumb-nba-las-vegas-expansion-team-13-billion-walton-laurie-2029.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Arrest Warrants Hit Lebanon&apos;s Ex-PM and Generals Over Beirut Port Blast</title>
-      <link>https://wireminute.com/s/beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.html</guid>
-      <description>Six years after the Beirut port explosion killed at least 220 people, a Lebanese judge has ordered the arrest of a former prime minister and senior generals, and sent a former president&apos;s file to parliament.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:10 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-beirut-port-blast-ex-pm-generals-arrest-warrants-ex-president-parliament.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
