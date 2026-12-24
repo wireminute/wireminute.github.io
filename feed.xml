@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:59:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:43:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Myanmar Orders 36-Hour Christmas Pause as Air Strikes Continue</title>
+      <link>https://wireminute.com/s/myanmar-orders-36-hour-christmas-pause-air-strikes-continue.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/myanmar-orders-36-hour-christmas-pause-air-strikes-continue.html</guid>
+      <description>Myanmar&apos;s military government has ordered its forces to stop offensive operations for 36 hours over Christmas, even as fighting and air strikes continue on several fronts in the country&apos;s civil war.</description>
+      <pubDate>Thu, 24 Dec 2026 00:43:03 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-myanmar-orders-36-hour-christmas-pause-air-strikes-continue.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>US and China Extend Trade Truce by Six Months to July 2027</title>
       <link>https://wireminute.com/s/us-china-extend-trade-truce-six-months-july-2027.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 22 Dec 2026 21:04:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-peru-landslide-kills-23-buses-swept-into-river-puno.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Weighs Strikes on Cuba as Marines Head to Guantanamo for Raid Rehearsal</title>
-      <link>https://wireminute.com/s/us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.html</guid>
-      <description>American officials are stepping up planning for possible military or covert attacks on Cuba, including its drone fleet, while hundreds of Marines and special operations troops prepare to train at Guantanamo Bay.</description>
-      <pubDate>Tue, 22 Dec 2026 20:34:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-weighs-strikes-cuba-marines-guantanamo-raid-rehearsal.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
