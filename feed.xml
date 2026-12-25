@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:37:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:18:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kinshasa Floods Kill 115 as Rivers Burst Through Congo Capital</title>
+      <link>https://wireminute.com/s/kinshasa-floods-kill-115-congo-capital-week.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/kinshasa-floods-kill-115-congo-capital-week.html</guid>
+      <description>Four days of torrential rain have killed at least 115 people in Kinshasa, with most of the deaths coming in just two days as rivers burst their banks across the Congolese capital.</description>
+      <pubDate>Fri, 25 Dec 2026 00:18:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-kinshasa-floods-kill-115-congo-capital-week.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iraq Denies Any Deaths After Two Vehicles Explode in Jurf al-Sakhar</title>
       <link>https://wireminute.com/s/five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 20:00:12 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX Says Retail Starlink Minis Were Widely Used for Unauthorized Drone Flights in Ukraine</title>
-      <link>https://wireminute.com/s/spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.html</guid>
-      <description>SpaceX has disclosed that drone flights it never approved were running widely over Starlink in Ukraine, with much of the traffic carried by small Mini terminals bought in ordinary shops rather than the military units covered by its contract.</description>
-      <pubDate>Wed, 23 Dec 2026 19:31:28 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
