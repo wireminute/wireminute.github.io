@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:18:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:50:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says He Will Decide Within Weeks on Military Action Against Cuba</title>
+      <link>https://wireminute.com/s/trump-decide-weeks-military-action-cuba-failed-nation.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-decide-weeks-military-action-cuba-failed-nation.html</guid>
+      <description>Donald Trump says Washington will decide within a fortnight or so whether military action against Cuba is needed, calling the island a failed nation and saying his top diplomat has been talking to Havana a lot.</description>
+      <pubDate>Fri, 25 Dec 2026 00:50:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-decide-weeks-military-action-cuba-failed-nation.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Kinshasa Floods Kill 115 as Rivers Burst Through Congo Capital</title>
       <link>https://wireminute.com/s/kinshasa-floods-kill-115-congo-capital-week.html</link>
@@ -87,6 +96,15 @@
       <pubDate>Thu, 24 Dec 2026 20:21:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-khalifa-haftar-hands-command-son-saddam-libya-east.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Bessent Says Iran Is Lying About Tankers Hitting Mines in Hormuz</title>
+      <link>https://wireminute.com/s/iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.html</guid>
+      <description>US Treasury Secretary Scott Bessent has flatly rejected Iran&apos;s claim that oil tankers keep striking naval mines around Hormuz, saying the waterway remains open to shipping even as Tehran keeps raising its count of vessels it says have been hit.</description>
+      <pubDate>Thu, 24 Dec 2026 19:52:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Bangladesh Signs Deal With China for J-10CE Fighter Jets in $2.3 Billion Package</title>
@@ -258,24 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 20:16:34 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>China Weighs Rare Earth Export Ban in Retaliation for US Chip Bill</title>
-      <link>https://wireminute.com/s/china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.html</guid>
-      <description>China is considering sweeping new limits on rare earth exports, and possibly a complete ban, as it prepares to answer fresh American legislation aimed at cutting its access to advanced artificial intelligence chips and the machines that make them.</description>
-      <pubDate>Wed, 23 Dec 2026 20:00:12 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-china-weighs-rare-earth-export-ban-retaliation-us-chip-bill-match-act.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX Says Retail Starlink Minis Were Widely Used for Unauthorized Drone Flights in Ukraine</title>
-      <link>https://wireminute.com/s/spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.html</guid>
-      <description>SpaceX has disclosed that drone flights it never approved were running widely over Starlink in Ukraine, with much of the traffic carried by small Mini terminals bought in ordinary shops rather than the military units covered by its contract.</description>
-      <pubDate>Wed, 23 Dec 2026 19:31:28 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-spacex-extensive-unauthorized-starlink-drone-use-ukraine-retail-minis.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
