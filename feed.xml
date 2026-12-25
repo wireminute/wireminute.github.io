@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:26:50 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>South African Influencer Sbahle Mpisane, 33, Found Stabbed Dead in Johannesburg</title>
+      <link>https://wireminute.com/s/sbahle-mpisane-found-stabbed-johannesburg-christmas-eve.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/sbahle-mpisane-found-stabbed-johannesburg-christmas-eve.html</guid>
+      <description>Sbahle Mpisane, the South African fitness influencer and reality television star known online as FitnessBunnie, has been found dead in Johannesburg at the age of 33, with police saying she was stabbed.</description>
+      <pubDate>Fri, 25 Dec 2026 21:26:50 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-sbahle-mpisane-found-stabbed-johannesburg-christmas-eve.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Warns Iran It Will Not Be Around Very Long If It Does Not Behave</title>
       <link>https://wireminute.com/s/trump-warns-iran-not-around-very-long-christmas-eve-threat.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 01:41:03 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-us-judge-blocks-trump-deportation-4400-somali-refugees.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Catherine Pollard to Become First Woman to Lead UN as Caretaker Chief</title>
-      <link>https://wireminute.com/s/catherine-pollard-first-woman-lead-un-caretaker-chief.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/catherine-pollard-first-woman-lead-un-caretaker-chief.html</guid>
-      <description>Guyanese diplomat Catherine Pollard will become the first woman to lead the United Nations in its 81-year history, after member states approved her as caretaker secretary-general for two months from January 1.</description>
-      <pubDate>Thu, 24 Dec 2026 01:21:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-catherine-pollard-first-woman-lead-un-caretaker-chief.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
