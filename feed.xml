@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:37:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ukraine Christmas Truce Nears End as Kremlin Refuses to Extend Pause</title>
+      <link>https://wireminute.com/s/ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.html</guid>
+      <description>Ukraine’s brief Christmas ceasefire is running out with Moscow refusing calls to keep the guns silent through the holidays, leaving families braced for attacks to resume.</description>
+      <pubDate>Fri, 25 Dec 2026 20:37:37 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Pakistan Shuts Al Jazeera Bureau After Row Over Mine Attack Coverage</title>
       <link>https://wireminute.com/s/pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 01:02:56 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hasina-to-return-bangladesh-december-26-land-border-aide.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Myanmar Orders 36-Hour Christmas Pause as Air Strikes Continue</title>
-      <link>https://wireminute.com/s/myanmar-orders-36-hour-christmas-pause-air-strikes-continue.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/myanmar-orders-36-hour-christmas-pause-air-strikes-continue.html</guid>
-      <description>Myanmar&apos;s military government has ordered its forces to stop offensive operations for 36 hours over Christmas, even as fighting and air strikes continue on several fronts in the country&apos;s civil war.</description>
-      <pubDate>Thu, 24 Dec 2026 00:43:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-myanmar-orders-36-hour-christmas-pause-air-strikes-continue.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
