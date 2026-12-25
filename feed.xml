@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:50:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:09:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Canada Cash Demand Jumps After Cyberattack Warning as Branches Run Short of Small Bills</title>
+      <link>https://wireminute.com/s/canada-cash-demand-jumps-cyberattack-warning-small-bills.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/canada-cash-demand-jumps-cyberattack-warning-small-bills.html</guid>
+      <description>Canada told households to keep emergency cash in case hackers knock out digital payments, and within days some bank branches were running short of the small bills people came to withdraw.</description>
+      <pubDate>Fri, 25 Dec 2026 01:09:03 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-canada-cash-demand-jumps-cyberattack-warning-small-bills.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Says He Will Decide Within Weeks on Military Action Against Cuba</title>
       <link>https://wireminute.com/s/trump-decide-weeks-military-action-cuba-failed-nation.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 20:42:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-drones-hit-three-oil-tankers-off-basra-iraq-exports-disputed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla Hands First Cybercab to a Private Buyer, and It Drove Itself Home</title>
-      <link>https://wireminute.com/s/tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.html</guid>
-      <description>Tesla has delivered its first Cybercab to a private customer in Austin, Texas, with the gold two-seat robotaxi travelling to its new owner&apos;s home with nobody on board.</description>
-      <pubDate>Wed, 23 Dec 2026 20:16:34 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-tesla-delivers-first-cybercab-private-customer-austin-drove-itself-home.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
