@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:13:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pope Leo Urges Unity at Christmas Eve Mass in a World He Calls Tangled</title>
+      <link>https://wireminute.com/s/pope-leo-christmas-eve-appeal-unity-tangled-world.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pope-leo-christmas-eve-appeal-unity-tangled-world.html</guid>
+      <description>Pope Leo XIV used Christmas Eve Mass at St Peter’s Basilica to urge people to care for one another, saying a troubled world can still untangle its problems into hope.</description>
+      <pubDate>Fri, 25 Dec 2026 03:13:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pope-leo-christmas-eve-appeal-unity-tangled-world.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Singapore Police Shoot Bus Driver After Bus Rams 45 Vehicles and Injures 21</title>
       <link>https://wireminute.com/s/singapore-police-shoot-bus-driver-rams-45-vehicles-21-injured.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 21:58:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-brazil-police-foil-attack-plot-lula-inauguration-brasilia.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Paraguay Declares Climate Catastrophe as 200,000 Flee Floods, Peru Toll Hits 61</title>
-      <link>https://wireminute.com/s/paraguay-climate-catastrophe-200000-displaced-peru-landslide-toll-54.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/paraguay-climate-catastrophe-200000-displaced-peru-landslide-toll-54.html</guid>
-      <description>Paraguay has declared a nationwide climate catastrophe after floods forced more than 200,000 people from their homes, while the confirmed death toll from a mudslide in neighbouring Peru rose to 61 with 60 people still missing.</description>
-      <pubDate>Wed, 23 Dec 2026 21:40:05 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-paraguay-climate-catastrophe-200000-displaced-peru-landslide-toll-54.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
