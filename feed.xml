@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:17:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:08:07 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>False Christmas Rice Rumour Draws Fatal Crowd Crush in Nigeria, 19 Dead</title>
+      <link>https://wireminute.com/s/nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.html</guid>
+      <description>Nineteen people died and 12 were hurt in Calabar on Christmas Day after a crowd gathered for a rice handout that police say was never taking place.</description>
+      <pubDate>Fri, 25 Dec 2026 19:08:07 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israel Says Its Own Airstrike Likely Killed Captive Soldier Tamir Nimrodi in Gaza</title>
       <link>https://wireminute.com/s/israeli-probe-tamir-nimrodi-killed-own-airstrike-gaza.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 22:57:12 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-chile-keeps-los-bronces-copper-mine-shut-ceo-testifies-spills.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Christmas Storm Cancels Nearly 700 Flights, Floods Northeast and Cuts Power to 200,000</title>
-      <link>https://wireminute.com/s/us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.html</guid>
-      <description>A vast Christmas Eve storm swept across the United States, cancelling nearly 700 flights, flooding roads in the Northeast and leaving more than 200,000 homes and businesses without power, days after the same system killed at least two people.</description>
-      <pubDate>Wed, 23 Dec 2026 22:35:20 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
