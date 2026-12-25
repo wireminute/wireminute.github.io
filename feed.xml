@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:17:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israel Says Its Own Airstrike Likely Killed Captive Soldier Tamir Nimrodi in Gaza</title>
+      <link>https://wireminute.com/s/israeli-probe-tamir-nimrodi-killed-own-airstrike-gaza.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israeli-probe-tamir-nimrodi-killed-own-airstrike-gaza.html</guid>
+      <description>An Israeli military inquiry has concluded that captive soldier Tamir Nimrodi, taken alive in October 2023, was most likely killed two days later by an Israeli airstrike in northern Gaza.</description>
+      <pubDate>Fri, 25 Dec 2026 10:17:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israeli-probe-tamir-nimrodi-killed-own-airstrike-gaza.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Jake Paul Knocked Out Cold by Cedric Doumbe in Dubai Comeback Fight</title>
       <link>https://wireminute.com/s/jake-paul-knocked-out-cedric-doumbe-dubai-comeback.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 22:35:20 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-christmas-storm-blizzards-tornadoes-travel-chaos-one-dead.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>8,500 South Korean Students March on Parliament Over Chief Justice Impeachment</title>
-      <link>https://wireminute.com/s/south-korea-students-march-parliament-chief-justice-impeachment.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/south-korea-students-march-parliament-chief-justice-impeachment.html</guid>
-      <description>Thousands of South Korean university students marched through Seoul on Wednesday night to protest parliament&apos;s impeachment of Supreme Court Chief Justice Jo Hee-de, in the largest campus demonstration since the crisis over martial law two years ago.</description>
-      <pubDate>Wed, 23 Dec 2026 22:15:08 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-south-korea-students-march-parliament-chief-justice-impeachment.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
