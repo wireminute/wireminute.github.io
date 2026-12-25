@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:08:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:28:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Wishes Merry Christmas to All but Violent Criminals, Vows Immigration Crackdown</title>
+      <link>https://wireminute.com/s/trump-christmas-message-except-criminals-immigration-crackdown.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-christmas-message-except-criminals-immigration-crackdown.html</guid>
+      <description>Donald Trump turned his Christmas Day greeting into an attack on violent crime and illegal immigration, while claiming record results for his administration on both fronts.</description>
+      <pubDate>Fri, 25 Dec 2026 19:28:03 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-christmas-message-except-criminals-immigration-crackdown.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>False Christmas Rice Rumour Draws Fatal Crowd Crush in Nigeria, 19 Dead</title>
       <link>https://wireminute.com/s/nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 23:20:09 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-saudi-shoots-down-five-houthi-drones-riyadh-one-day.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Chile Moves to Keep Los Bronces Copper Mine Shut as Anglo American Chief Testifies Over River Spills</title>
-      <link>https://wireminute.com/s/chile-keeps-los-bronces-copper-mine-shut-ceo-testifies-spills.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/chile-keeps-los-bronces-copper-mine-shut-ceo-testifies-spills.html</guid>
-      <description>Chile has moved to keep Anglo American&apos;s Los Bronces copper mine closed beyond a 10-day shutdown while the company&apos;s chief executive testified before prosecutors as a suspect in a criminal investigation into toxic spills that reached Santiago&apos;s water supply.</description>
-      <pubDate>Wed, 23 Dec 2026 22:57:12 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-chile-keeps-los-bronces-copper-mine-shut-ceo-testifies-spills.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
