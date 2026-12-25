@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:19:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:33:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russian Ballistic Missiles Hit Kyiv an Hour After Christmas Truce Expires</title>
+      <link>https://wireminute.com/s/russia-kyiv-ballistic-missiles-christmas-ceasefire-expires.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russia-kyiv-ballistic-missiles-christmas-ceasefire-expires.html</guid>
+      <description>Explosions shook Kyiv shortly after midnight on Saturday, barely an hour after the two-day Christmas truce between Moscow and Kyiv ran out, with the mayor telling residents to stay in shelters.</description>
+      <pubDate>Fri, 25 Dec 2026 23:33:37 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russia-kyiv-ballistic-missiles-christmas-ceasefire-expires.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Rio Hits Its Highest Heat Alert for the First Time as Brazil Swelters at Christmas</title>
       <link>https://wireminute.com/s/rio-first-level5-heat-alert-christmas-brazil-swelters.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 19:03:41 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-meta-smart-glasses-sales-banned-netherlands-secret-filming.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two Indian Crew Missing, Three Hurt on Tanker Off Oman as Trump Warns Iran</title>
-      <link>https://wireminute.com/s/trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.html</guid>
-      <description>Two Indian crew members were missing and three were in hospital on Thursday evening after a projectile struck the Nicaragua-flagged tanker MT AL TARF at anchor off Shinas in the Gulf of Oman, India said, as a search by the Omani Coast Guard continued.</description>
-      <pubDate>Thu, 24 Dec 2026 07:05:33 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
