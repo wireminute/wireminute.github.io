@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:28:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:47:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Suspected AI Hack Exposes Data of 860,000 Travellers in South Korea</title>
+      <link>https://wireminute.com/s/south-korea-suspected-ai-hack-860000-travellers-customs-data.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/south-korea-suspected-ai-hack-860000-travellers-customs-data.html</guid>
+      <description>South Korea says hackers who may have used artificial intelligence broke into its traveller customs system, putting personal details for about 860,000 people at risk.</description>
+      <pubDate>Fri, 25 Dec 2026 19:47:19 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-south-korea-suspected-ai-hack-860000-travellers-customs-data.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Wishes Merry Christmas to All but Violent Criminals, Vows Immigration Crackdown</title>
       <link>https://wireminute.com/s/trump-christmas-message-except-criminals-immigration-crackdown.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 23:59:20 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-us-china-extend-trade-truce-six-months-july-2027.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Saudi Air Defences Shoot Down Five Houthi Drones Aimed at Riyadh in One Day</title>
-      <link>https://wireminute.com/s/saudi-shoots-down-five-houthi-drones-riyadh-one-day.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/saudi-shoots-down-five-houthi-drones-riyadh-one-day.html</guid>
-      <description>Saudi air defences intercepted five drones launched by Yemen&apos;s Houthis towards the Riyadh region on Wednesday, including a wave of four brought down late in the evening, the Saudi-led coalition said.</description>
-      <pubDate>Wed, 23 Dec 2026 23:20:09 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-saudi-shoots-down-five-houthi-drones-riyadh-one-day.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
