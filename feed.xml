@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:31:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:53:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says He Will Sign China AI Chip Bill Despite Trade War Warning</title>
+      <link>https://wireminute.com/s/trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.html</guid>
+      <description>Donald Trump says he will approve sweeping new limits on advanced American chips reaching China, even while warning that the law could create serious problems and invite retaliation from Beijing.</description>
+      <pubDate>Fri, 25 Dec 2026 01:53:24 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Rejects France Supermarket Cyberattack Claim as Macron Demands Hostile Acts End</title>
       <link>https://wireminute.com/s/iran-rejects-france-supermarket-cyberattack-claim-macron-call.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 21:22:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ukraine-russia-christmas-ceasefire-begins-48-hour-truce.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Six Dead, Up to 16 Injured After Lightning Hits South Africa Football Tournament</title>
-      <link>https://wireminute.com/s/lightning-kills-six-football-match-limpopo-south-africa.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/lightning-kills-six-football-match-limpopo-south-africa.html</guid>
-      <description>Six people died and up to 16 others were injured when lightning struck during a community football tournament in South Africa’s northern Limpopo province, forcing organisers to cancel the rest of the event.</description>
-      <pubDate>Wed, 23 Dec 2026 20:59:13 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-lightning-kills-six-football-match-limpopo-south-africa.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
