@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:27:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:19:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rio Hits Its Highest Heat Alert for the First Time as Brazil Swelters at Christmas</title>
+      <link>https://wireminute.com/s/rio-first-level5-heat-alert-christmas-brazil-swelters.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/rio-first-level5-heat-alert-christmas-brazil-swelters.html</guid>
+      <description>Rio de Janeiro spent Christmas under the most serious heat warning in its short alert system history, while thousands of people across the city sought treatment for problems linked to the punishing temperatures.</description>
+      <pubDate>Fri, 25 Dec 2026 23:19:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-rio-first-level5-heat-alert-christmas-brazil-swelters.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Vows to Turn US AI Infrastructure Into Ashes If War Resumes</title>
       <link>https://wireminute.com/s/iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 07:05:33 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-warns-iran-end-of-the-line-saudi-downs-houthi-missile.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Pakistan Calls Afghan Claim of North Waziristan Airstrike &apos;Hilarious&apos; and Fabricated</title>
-      <link>https://wireminute.com/s/afghanistan-says-airstrikes-north-waziristan-60-killed-wounded.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/afghanistan-says-airstrikes-north-waziristan-60-killed-wounded.html</guid>
-      <description>Pakistan has dismissed as fabricated Afghanistan&apos;s claim that its forces bombed a compound in North Waziristan and killed or wounded most of about 60 people inside, calling the account frivolous and hilarious.</description>
-      <pubDate>Thu, 24 Dec 2026 02:02:49 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-afghanistan-says-airstrikes-north-waziristan-60-killed-wounded.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
