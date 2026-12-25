@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:53:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:16:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Singapore Police Shoot Bus Driver After Bus Rams 45 Vehicles and Injures 21</title>
+      <link>https://wireminute.com/s/singapore-police-shoot-bus-driver-rams-45-vehicles-21-injured.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/singapore-police-shoot-bus-driver-rams-45-vehicles-21-injured.html</guid>
+      <description>Police in Singapore shot a bus driver who kept driving through traffic on several expressways, damaging 45 vehicles and sending 21 people to hospital before officers stopped the bus.</description>
+      <pubDate>Fri, 25 Dec 2026 02:16:06 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-singapore-police-shoot-bus-driver-rams-45-vehicles-21-injured.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Says He Will Sign China AI Chip Bill Despite Trade War Warning</title>
       <link>https://wireminute.com/s/trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 23 Dec 2026 21:40:05 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-paraguay-climate-catastrophe-200000-displaced-peru-landslide-toll-54.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine and Russia Trade Truce Violation Claims as Christmas Pause Mostly Holds</title>
-      <link>https://wireminute.com/s/ukraine-russia-christmas-ceasefire-begins-48-hour-truce.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-russia-christmas-ceasefire-begins-48-hour-truce.html</guid>
-      <description>Ukraine and Russia accused each other on Thursday of breaching their Christmas ceasefire, even as both presidents said the first holiday pause was broadly holding and no large strikes deep behind the lines had been reported.</description>
-      <pubDate>Wed, 23 Dec 2026 21:22:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-russia-christmas-ceasefire-begins-48-hour-truce.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
