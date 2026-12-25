@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:26:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:27:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Vows to Turn US AI Infrastructure Into Ashes If War Resumes</title>
+      <link>https://wireminute.com/s/iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.html</guid>
+      <description>Iran has warned that any fresh American air strikes will be answered by attacks on United States artificial intelligence sites across the region, with a senior Revolutionary Guards spokesman promising to reduce them to ashes.</description>
+      <pubDate>Fri, 25 Dec 2026 22:27:09 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>South African Influencer Sbahle Mpisane, 33, Found Stabbed Dead in Johannesburg</title>
       <link>https://wireminute.com/s/sbahle-mpisane-found-stabbed-johannesburg-christmas-eve.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 02:02:49 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-afghanistan-says-airstrikes-north-waziristan-60-killed-wounded.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Judge Blocks Trump Plan to Deport More Than 4,400 Somali Refugees</title>
-      <link>https://wireminute.com/s/us-judge-blocks-trump-deportation-4400-somali-refugees.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-judge-blocks-trump-deportation-4400-somali-refugees.html</guid>
-      <description>A federal judge in Boston has temporarily blocked President Donald Trump&apos;s administration from deporting more than 4,400 Somali refugees, freezing a policy that had given them until February 15 to leave the United States or face removal.</description>
-      <pubDate>Thu, 24 Dec 2026 01:41:03 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-judge-blocks-trump-deportation-4400-somali-refugees.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
