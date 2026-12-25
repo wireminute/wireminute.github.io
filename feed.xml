@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:47:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:13:11 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pakistan Shuts Al Jazeera Bureau After Row Over Mine Attack Coverage</title>
+      <link>https://wireminute.com/s/pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.html</guid>
+      <description>Pakistan has ended the Qatari broadcaster Al Jazeera&apos;s permission to run its Islamabad bureau, a move the network calls a serious blow to press freedom.</description>
+      <pubDate>Fri, 25 Dec 2026 20:13:11 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Suspected AI Hack Exposes Data of 860,000 Travellers in South Korea</title>
       <link>https://wireminute.com/s/south-korea-suspected-ai-hack-860000-travellers-customs-data.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 00:43:03 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-myanmar-orders-36-hour-christmas-pause-air-strikes-continue.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US and China Extend Trade Truce by Six Months to July 2027</title>
-      <link>https://wireminute.com/s/us-china-extend-trade-truce-six-months-july-2027.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-china-extend-trade-truce-six-months-july-2027.html</guid>
-      <description>The United States and China have agreed to keep their trade truce in place for another six months, pushing its expiry from January 10 to July 10, 2027, Treasury Secretary Scott Bessent announced on Wednesday.</description>
-      <pubDate>Wed, 23 Dec 2026 23:59:20 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-china-extend-trade-truce-six-months-july-2027.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
