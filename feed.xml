@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:06:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:24:27 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Says It Gave Chinese Ships Safe Passage Through Hormuz</title>
+      <link>https://wireminute.com/s/iran-chinese-ships-safe-passage-hormuz-ghalibaf.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-chinese-ships-safe-passage-hormuz-ghalibaf.html</guid>
+      <description>Iran says it took special steps to get Chinese-linked vessels safely through the Strait of Hormuz while American restrictions squeezed shipping in the Gulf.</description>
+      <pubDate>Sat, 26 Dec 2026 01:24:27 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-chinese-ships-safe-passage-hormuz-ghalibaf.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Japan Agrees Record $10 Billion Bill to Keep US Troops on Its Soil</title>
       <link>https://wireminute.com/s/japan-record-10-billion-us-troops-hosting-deal.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 21:38:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-suicide-bomber-kills-27-funeral-prayers-khyber-qambar-khel.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Stuck Connector Halts Christmas Eve Spacewalk to Fix Space Station Cooling</title>
-      <link>https://wireminute.com/s/astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.html</guid>
-      <description>Two astronauts spent more than six hours outside the International Space Station on Christmas Eve trying to free a failed cooling pump, only for a jammed connector to leave the repair unfinished and the seven people aboard relying on a single cooling loop.</description>
-      <pubDate>Thu, 24 Dec 2026 20:35:00 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-astronauts-christmas-eve-spacewalk-stuck-connector-iss-cooling.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
