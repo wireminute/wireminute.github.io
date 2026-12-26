@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:40:10 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Yemen Fuel Port Hit Again at Dawn, Second Strike in a Day</title>
+      <link>https://wireminute.com/s/ras-isa-port-hit-again-dawn-strikes-yemen-fuel-terminal.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ras-isa-port-hit-again-dawn-strikes-yemen-fuel-terminal.html</guid>
+      <description>Air attacks were reported at dawn on Saturday on two Houthi-held ports in western Yemen, a day after a vessel unloading fuel was struck and people at the terminal were killed and wounded.</description>
+      <pubDate>Sat, 26 Dec 2026 02:40:10 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ras-isa-port-hit-again-dawn-strikes-yemen-fuel-terminal.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iraqi Militia Says It Hit a US Base in Kuwait in Revenge Strike</title>
       <link>https://wireminute.com/s/kataeb-hezbollah-claims-drone-attack-us-base-kuwait.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 22:50:48 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-nissan-shares-jump-toyota-hybrid-talks-honda-merger-reports.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hackers Accessed Data of 1.1 Million People in Singapore Health Breach</title>
-      <link>https://wireminute.com/s/singapore-nhg-health-breach-11-million-people-data-accessed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/singapore-nhg-health-breach-11-million-people-data-accessed.html</guid>
-      <description>Intruders reached personal details belonging to about 1.1 million people through a Singapore public healthcare group&apos;s customer system, in a suspected artificial intelligence assisted attack disclosed on Thursday.</description>
-      <pubDate>Thu, 24 Dec 2026 22:20:24 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-singapore-nhg-health-breach-11-million-people-data-accessed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
