@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:19:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:47:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mexico Pulls 1.2 Tonnes of Suspected Cocaine From Pacific Waters</title>
+      <link>https://wireminute.com/s/mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.html</guid>
+      <description>Mexican naval forces recovered about 1.2 tonnes of suspected cocaine from the Pacific Ocean on Christmas Day, in a seizure officials valued at roughly $16 million.</description>
+      <pubDate>Sat, 26 Dec 2026 22:47:00 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israel Says Strike Targeted Hezbollah Military Chief South of Beirut</title>
       <link>https://wireminute.com/s/israel-targets-hezbollah-military-chief-bilal-abu-issa-beirut.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 19:28:03 GMT</pubDate>
       <category>Politics</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-christmas-message-except-criminals-immigration-crackdown.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>False Christmas Rice Rumour Draws Fatal Crowd Crush in Nigeria, 19 Dead</title>
-      <link>https://wireminute.com/s/nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.html</guid>
-      <description>Nineteen people died and 12 were hurt in Calabar on Christmas Day after a crowd gathered for a rice handout that police say was never taking place.</description>
-      <pubDate>Fri, 25 Dec 2026 19:08:07 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-nigeria-calabar-christmas-rice-rumour-crowd-crush-19-dead.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
