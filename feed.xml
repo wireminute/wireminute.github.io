@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:15:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:04:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Says Five Oil Tankers Hit Mines and Caught Fire Around Hormuz</title>
+      <link>https://wireminute.com/s/iran-says-five-oil-tankers-hit-mines-hormuz-saturday.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-says-five-oil-tankers-hit-mines-hormuz-saturday.html</guid>
+      <description>Iran says five oil tankers it called violators blew up and burned after striking naval mines in and around the Strait of Hormuz, the latest in a series of similar claims that have not been independently confirmed and named no vessels.</description>
+      <pubDate>Sat, 26 Dec 2026 19:04:34 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-says-five-oil-tankers-hit-mines-hormuz-saturday.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Boko Haram Attack Kills 56 Chadian Soldiers Near Lake Chad</title>
       <link>https://wireminute.com/s/boko-haram-kills-56-chadian-soldiers-lake-chad.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 00:18:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-kinshasa-floods-kill-115-congo-capital-week.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iraq Denies Any Deaths After Two Vehicles Explode in Jurf al-Sakhar</title>
-      <link>https://wireminute.com/s/five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.html</guid>
-      <description>Iraq&apos;s security media chief says nobody was killed when two pickup trucks exploded in Jurf al-Sakhar on Thursday night, directly contradicting security sources who said five people died in an attack on vehicles linked to Kataib Hezbollah.</description>
-      <pubDate>Thu, 24 Dec 2026 23:37:29 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-five-reported-killed-two-vehicles-explode-jurf-al-sakhar-iraq.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
