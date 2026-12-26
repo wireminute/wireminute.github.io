@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:29:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:44:51 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Turkey Moves Hamas Chief al-Hayya to Fortified Istanbul Facility Over Assassination Fears</title>
+      <link>https://wireminute.com/s/turkey-moves-hamas-chief-al-hayya-fortified-istanbul-facility-assassination-fears.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/turkey-moves-hamas-chief-al-hayya-fortified-istanbul-facility-assassination-fears.html</guid>
+      <description>Turkey moved Hamas leader Khalil al-Hayya into a heavily fortified facility in Istanbul and cut his electronic communications after warning him of a possible Israeli assassination plot, according to a Palestinian official who knows about the move.</description>
+      <pubDate>Sat, 26 Dec 2026 20:44:51 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-turkey-moves-hamas-chief-al-hayya-fortified-istanbul-facility-assassination-fears.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hezbollah Supporters Block Beirut Airport Roads as Christmas Pause Ends</title>
       <link>https://wireminute.com/s/hezbollah-supporters-block-beirut-airport-roads-christmas-pause-ends.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 02:16:06 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-singapore-police-shoot-bus-driver-rams-45-vehicles-21-injured.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Says He Will Sign China AI Chip Bill Despite Trade War Warning</title>
-      <link>https://wireminute.com/s/trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.html</guid>
-      <description>Donald Trump says he will approve sweeping new limits on advanced American chips reaching China, even while warning that the law could create serious problems and invite retaliation from Beijing.</description>
-      <pubDate>Fri, 25 Dec 2026 01:53:24 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-will-sign-china-ai-chip-bill-despite-trade-war-warning.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
