@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:59:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:15:37 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iraqi Militia Says It Hit a US Base in Kuwait in Revenge Strike</title>
+      <link>https://wireminute.com/s/kataeb-hezbollah-claims-drone-attack-us-base-kuwait.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/kataeb-hezbollah-claims-drone-attack-us-base-kuwait.html</guid>
+      <description>Kataeb Hezbollah says its fighters attacked an American base in Kuwait on Thursday, the group&apos;s first claimed strike since April, in answer to a deadly hit on its men in Iraq.</description>
+      <pubDate>Sat, 26 Dec 2026 02:15:37 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-kataeb-hezbollah-claims-drone-attack-us-base-kuwait.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israeli Officer Filmed Telling Class to Shoot Children Aged Four</title>
       <link>https://wireminute.com/s/israeli-officer-filmed-telling-class-shoot-children-four-ben-hamo.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 22:20:24 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-singapore-nhg-health-breach-11-million-people-data-accessed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Taxi Bomb Kills Three and Wounds Seven Near Damascus Checkpoint</title>
-      <link>https://wireminute.com/s/taxi-bomb-kills-three-wounds-seven-damascus-mezzeh-checkpoint.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/taxi-bomb-kills-three-wounds-seven-damascus-mezzeh-checkpoint.html</guid>
-      <description>A bomb hidden in a taxi exploded near a security checkpoint in Damascus&apos;s Mezzeh district on Thursday, killing three people and wounding seven others in a neighbourhood of embassies and United Nations offices.</description>
-      <pubDate>Thu, 24 Dec 2026 22:03:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-taxi-bomb-kills-three-wounds-seven-damascus-mezzeh-checkpoint.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
