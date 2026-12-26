@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:35:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:54:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iraq Puts Forces on Highest Alert After Militia Warns Residents Away From US Embassy</title>
+      <link>https://wireminute.com/s/iraq-highest-alert-kataib-hezbollah-us-embassy-threat.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iraq-highest-alert-kataib-hezbollah-us-embassy-threat.html</guid>
+      <description>Iraq placed its military and security forces on their highest state of alert on Saturday after the Iran backed Kataib Hezbollah militia told Baghdad residents to keep away from the United States embassy.</description>
+      <pubDate>Sat, 26 Dec 2026 21:54:21 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iraq-highest-alert-kataib-hezbollah-us-embassy-threat.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Paraguay Urges All 7,500 Residents of Alberdi to Leave as River Keeps Rising</title>
       <link>https://wireminute.com/s/paraguay-evacuates-alberdi-7500-el-nino-river-rises.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 10:17:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israeli-probe-tamir-nimrodi-killed-own-airstrike-gaza.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Jake Paul Knocked Out Cold by Cedric Doumbe in Dubai Comeback Fight</title>
-      <link>https://wireminute.com/s/jake-paul-knocked-out-cedric-doumbe-dubai-comeback.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/jake-paul-knocked-out-cedric-doumbe-dubai-comeback.html</guid>
-      <description>Jake Paul was knocked out in the sixth round by Cedric Doumbe in Dubai early on Friday, a brutal end to his first fight in a year.</description>
-      <pubDate>Fri, 25 Dec 2026 07:08:05 GMT</pubDate>
-      <category>Sports</category>
-      <enclosure url="https://wireminute.com/images/thumb-jake-paul-knocked-out-cedric-doumbe-dubai-comeback.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
