@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:12:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:31:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>German Dubbing Actors Fear an AI Clause Could Dub Them Out of Existence</title>
+      <link>https://wireminute.com/s/german-dubbing-actors-ai-training-contract-fight.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/german-dubbing-actors-ai-training-contract-fight.html</guid>
+      <description>Hundreds of German dubbing actors have spent months resisting a streaming contract they believe could let artificial intelligence learn from their recordings and eventually take their work.</description>
+      <pubDate>Sat, 26 Dec 2026 00:31:00 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-german-dubbing-actors-ai-training-contract-fight.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Northern Cyprus to Get Pro-Reunification Government as Coalition Deal Is Sealed</title>
       <link>https://wireminute.com/s/northern-cyprus-pro-reunification-coalition-government.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 24 Dec 2026 20:21:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-khalifa-haftar-hands-command-son-saddam-libya-east.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bessent Says Iran Is Lying About Tankers Hitting Mines in Hormuz</title>
-      <link>https://wireminute.com/s/iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.html</guid>
-      <description>US Treasury Secretary Scott Bessent has flatly rejected Iran&apos;s claim that oil tankers keep striking naval mines around Hormuz, saying the waterway remains open to shipping even as Tehran keeps raising its count of vessels it says have been hit.</description>
-      <pubDate>Thu, 24 Dec 2026 19:52:53 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-says-three-oil-tankers-exploded-mines-hormuz-thursday.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
