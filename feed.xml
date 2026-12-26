@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:47:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:10:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seven Killed, 60 Wounded as Drone Hits Taiz School Sheltering Displaced Families</title>
+      <link>https://wireminute.com/s/houthi-drone-strike-taiz-school-seven-killed-60-wounded.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthi-drone-strike-taiz-school-seven-killed-60-wounded.html</guid>
+      <description>Seven civilians were killed and 60 wounded on Saturday when a drone struck a school sheltering displaced people in Taiz, Yemen, in an attack the government blamed on the Houthis.</description>
+      <pubDate>Sat, 26 Dec 2026 23:10:44 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthi-drone-strike-taiz-school-seven-killed-60-wounded.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Mexico Pulls 1.2 Tonnes of Suspected Cocaine From Pacific Waters</title>
       <link>https://wireminute.com/s/mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 19:47:19 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-south-korea-suspected-ai-hack-860000-travellers-customs-data.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Wishes Merry Christmas to All but Violent Criminals, Vows Immigration Crackdown</title>
-      <link>https://wireminute.com/s/trump-christmas-message-except-criminals-immigration-crackdown.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-christmas-message-except-criminals-immigration-crackdown.html</guid>
-      <description>Donald Trump turned his Christmas Day greeting into an attack on violent crime and illegal immigration, while claiming record results for his administration on both fronts.</description>
-      <pubDate>Fri, 25 Dec 2026 19:28:03 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-christmas-message-except-criminals-immigration-crackdown.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
