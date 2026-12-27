@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:08:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:50:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthis Fire 14 Ballistic Missiles at Besieged Taiz, Yemen Says</title>
+      <link>https://wireminute.com/s/houthis-fire-14-ballistic-missiles-besieged-taiz-yemen-says.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-fire-14-ballistic-missiles-besieged-taiz-yemen-says.html</guid>
+      <description>Yemen&apos;s government says Houthi forces fired 14 ballistic missiles and several explosive drones at the besieged city of Taiz within a single day, with one missile landing in a market on its northwestern edge.</description>
+      <pubDate>Sun, 27 Dec 2026 22:50:23 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-fire-14-ballistic-missiles-besieged-taiz-yemen-says.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Student Movement Candidate Saicic Wins Serbia Presidential Election in Landslide</title>
       <link>https://wireminute.com/s/serbia-student-movement-saicic-wins-presidential-election-landslide.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 07:15:45 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-boko-haram-kills-56-chadian-soldiers-lake-chad.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Navy Ship Filmed Off Cuba as Strike Fears Deepen</title>
-      <link>https://wireminute.com/s/us-navy-ship-filmed-off-cuba-strike-fears-deepen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-navy-ship-filmed-off-cuba-strike-fears-deepen.html</guid>
-      <description>Passengers on a cruise ship filmed a large United States Navy vessel close to Cuba&apos;s northern coast over Christmas, a sighting that has sharpened anxiety on the island about a possible American attack.</description>
-      <pubDate>Sat, 26 Dec 2026 03:27:42 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-navy-ship-filmed-off-cuba-strike-fears-deepen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
