@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:07:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:25:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Congo Ebola Cases Pass 14,000 as Death Toll Reaches 7,066</title>
+      <link>https://wireminute.com/s/congo-ebola-cases-pass-14000-deaths-7066.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/congo-ebola-cases-pass-14000-deaths-7066.html</guid>
+      <description>Confirmed Ebola infections in the Democratic Republic of Congo have crossed 14,000, and just over half of those patients have died, in the country&apos;s fastest growing and deadliest outbreak on record.</description>
+      <pubDate>Sun, 27 Dec 2026 19:25:40 GMT</pubDate>
+      <category>Health</category>
+      <enclosure url="https://wireminute.com/images/thumb-congo-ebola-cases-pass-14000-deaths-7066.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Putin Says He Trusts Trump and Hopes Ukraine Peace Comes Soon</title>
       <link>https://wireminute.com/s/putin-says-he-trusts-trump-hopes-ukraine-peace-soon.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 00:31:00 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-german-dubbing-actors-ai-training-contract-fight.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Northern Cyprus to Get Pro-Reunification Government as Coalition Deal Is Sealed</title>
-      <link>https://wireminute.com/s/northern-cyprus-pro-reunification-coalition-government.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/northern-cyprus-pro-reunification-coalition-government.html</guid>
-      <description>Two parties that want Cyprus reunited have agreed to govern together in the island&apos;s Turkish Cypriot north, putting both its government and its presidency behind a federal settlement for the first time since 2019.</description>
-      <pubDate>Sat, 26 Dec 2026 00:12:59 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-northern-cyprus-pro-reunification-coalition-government.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
