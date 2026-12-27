@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:33:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:05:56 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>31 Police Injured as Netanyahu Supporters Clash With Officers in Tel Aviv</title>
+      <link>https://wireminute.com/s/netanyahu-supporters-clash-police-tel-aviv-31-officers-injured.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-supporters-clash-police-tel-aviv-31-officers-injured.html</guid>
+      <description>Thousands of supporters of former prime minister Benjamin Netanyahu rallied against Israel’s new government in Tel Aviv on Saturday night, then broke through police lines and blocked a main highway in clashes that left 31 officers injured and 29 people arrested.</description>
+      <pubDate>Sun, 27 Dec 2026 00:05:56 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-supporters-clash-police-tel-aviv-31-officers-injured.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russian Drone Crashes in Poland as Finland Reports Another Airspace Violation</title>
       <link>https://wireminute.com/s/russian-drone-crashes-poland-finland-airspace-violation.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 20:37:37 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Pakistan Shuts Al Jazeera Bureau After Row Over Mine Attack Coverage</title>
-      <link>https://wireminute.com/s/pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.html</guid>
-      <description>Pakistan has ended the Qatari broadcaster Al Jazeera&apos;s permission to run its Islamabad bureau, a move the network calls a serious blow to press freedom.</description>
-      <pubDate>Fri, 25 Dec 2026 20:13:11 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-pakistan-shuts-al-jazeera-islamabad-bureau-mine-attack-coverage-row.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
