@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:50:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:27:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Refuses to Sign AI Chip Export Bill but Lets It Become Law</title>
+      <link>https://wireminute.com/s/trump-refuses-sign-ai-chip-export-bill-let-become-law.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-refuses-sign-ai-chip-export-bill-let-become-law.html</guid>
+      <description>President Donald Trump says he will not put his name to a sweeping law tightening exports of advanced AI chips, yet he will also not block it, so the restrictions still take effect on January 1.</description>
+      <pubDate>Sun, 27 Dec 2026 23:27:57 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-refuses-sign-ai-chip-export-bill-let-become-law.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Fire 14 Ballistic Missiles at Besieged Taiz, Yemen Says</title>
       <link>https://wireminute.com/s/houthis-fire-14-ballistic-missiles-besieged-taiz-yemen-says.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 19:04:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-says-five-oil-tankers-hit-mines-hormuz-saturday.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Boko Haram Attack Kills 56 Chadian Soldiers Near Lake Chad</title>
-      <link>https://wireminute.com/s/boko-haram-kills-56-chadian-soldiers-lake-chad.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/boko-haram-kills-56-chadian-soldiers-lake-chad.html</guid>
-      <description>Chad says 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a military patrol near the Niger border, in one of the heaviest losses its forces have suffered in the Lake Chad region in recent years.</description>
-      <pubDate>Sat, 26 Dec 2026 07:15:45 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-boko-haram-kills-56-chadian-soldiers-lake-chad.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
