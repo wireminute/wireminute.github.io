@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:41:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:08:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Student Movement Candidate Saicic Wins Serbia Presidential Election in Landslide</title>
+      <link>https://wireminute.com/s/serbia-student-movement-saicic-wins-presidential-election-landslide.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/serbia-student-movement-saicic-wins-presidential-election-landslide.html</guid>
+      <description>Serbia&apos;s student movement says its candidate Radomir Saicic has won the presidency by a huge margin, completing a political takeover that began on the streets and toppled Aleksandar Vucic two months ago.</description>
+      <pubDate>Sun, 27 Dec 2026 22:08:25 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-serbia-student-movement-saicic-wins-presidential-election-landslide.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Claim Four Attacks on Saudi Power Stations and Jeddah Port</title>
       <link>https://wireminute.com/s/houthis-claim-four-attacks-saudi-power-stations-jeddah-port.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 03:27:42 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-navy-ship-filmed-off-cuba-strike-fears-deepen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Yemen Fuel Port Hit Again at Dawn, Second Strike in a Day</title>
-      <link>https://wireminute.com/s/ras-isa-port-hit-again-dawn-strikes-yemen-fuel-terminal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ras-isa-port-hit-again-dawn-strikes-yemen-fuel-terminal.html</guid>
-      <description>Air attacks were reported at dawn on Saturday on two Houthi-held ports in western Yemen, a day after a vessel unloading fuel was struck and people at the terminal were killed and wounded.</description>
-      <pubDate>Sat, 26 Dec 2026 02:40:10 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ras-isa-port-hit-again-dawn-strikes-yemen-fuel-terminal.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
