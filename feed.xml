@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:48:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:20:17 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russian Strikes Kill at Least 13 Across Ukraine Days After Christmas Ceasefire</title>
+      <link>https://wireminute.com/s/russian-strikes-kill-13-across-ukraine-after-christmas-ceasefire.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-kill-13-across-ukraine-after-christmas-ceasefire.html</guid>
+      <description>Russian drone and bomb attacks killed at least 13 people across Ukraine on Sunday, regional officials said, as fighting surged again only days after a 48-hour Christmas ceasefire ended.</description>
+      <pubDate>Sun, 27 Dec 2026 20:20:17 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-kill-13-across-ukraine-after-christmas-ceasefire.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>At Least 21 Dead in Stadium Crush Before Tiakola Concert in Cameroon Capital</title>
       <link>https://wireminute.com/s/cameroon-stadium-crush-kills-21-tiakola-concert-yaounde.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 01:24:27 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-chinese-ships-safe-passage-hormuz-ghalibaf.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Japan Agrees Record $10 Billion Bill to Keep US Troops on Its Soil</title>
-      <link>https://wireminute.com/s/japan-record-10-billion-us-troops-hosting-deal.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/japan-record-10-billion-us-troops-hosting-deal.html</guid>
-      <description>Japan will pay a record 1.66 trillion yen, about $10.25 billion, over five years toward the cost of American forces stationed in the country, an increase of more than half.</description>
-      <pubDate>Sat, 26 Dec 2026 01:06:46 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-japan-record-10-billion-us-troops-hosting-deal.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
