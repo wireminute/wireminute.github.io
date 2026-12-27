@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:20:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:37:30 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rival Protests Erupt in Bangladesh as Hasina Vows to Return on Monday</title>
+      <link>https://wireminute.com/s/rival-protests-bangladesh-hasina-monday-return-benapole.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/rival-protests-bangladesh-hasina-monday-return-benapole.html</guid>
+      <description>Thousands of Sheikh Hasina supporters blocked highways and clashed with the security presence across Bangladesh at the weekend, as rival parties massed at the Indian border to stop the ousted leader returning on Monday.</description>
+      <pubDate>Sun, 27 Dec 2026 20:37:30 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-rival-protests-bangladesh-hasina-monday-return-benapole.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russian Strikes Kill at Least 13 Across Ukraine Days After Christmas Ceasefire</title>
       <link>https://wireminute.com/s/russian-strikes-kill-13-across-ukraine-after-christmas-ceasefire.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 01:59:10 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israeli-officer-filmed-telling-class-shoot-children-four-ben-hamo.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Says It Gave Chinese Ships Safe Passage Through Hormuz</title>
-      <link>https://wireminute.com/s/iran-chinese-ships-safe-passage-hormuz-ghalibaf.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-chinese-ships-safe-passage-hormuz-ghalibaf.html</guid>
-      <description>Iran says it took special steps to get Chinese-linked vessels safely through the Strait of Hormuz while American restrictions squeezed shipping in the Gulf.</description>
-      <pubDate>Sat, 26 Dec 2026 01:24:27 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-chinese-ships-safe-passage-hormuz-ghalibaf.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
