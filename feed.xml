@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:54:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:41:31 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Moves Tanker Jets to Florida as Waltz Calls Cuba Most Isolated Ever</title>
+      <link>https://wireminute.com/s/us-moves-tanker-jets-florida-waltz-cuba-most-isolated.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-moves-tanker-jets-florida-waltz-cuba-most-isolated.html</guid>
+      <description>The United States has flown at least 16 aerial refuelling tankers into Florida bases while its United Nations ambassador warned that Cuba&apos;s government is losing its footing and stands more diplomatically isolated than at any point in its history.</description>
+      <pubDate>Sun, 27 Dec 2026 05:41:31 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-moves-tanker-jets-florida-waltz-cuba-most-isolated.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israel Releases Footage of Airstrike That Killed Gunman in Southern Syria</title>
       <link>https://wireminute.com/s/israel-releases-footage-airstrike-killed-gunman-southern-syria.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 23:19:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-rio-first-level5-heat-alert-christmas-brazil-swelters.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Vows to Turn US AI Infrastructure Into Ashes If War Resumes</title>
-      <link>https://wireminute.com/s/iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.html</guid>
-      <description>Iran has warned that any fresh American air strikes will be answered by attacks on United States artificial intelligence sites across the region, with a senior Revolutionary Guards spokesman promising to reduce them to ashes.</description>
-      <pubDate>Fri, 25 Dec 2026 22:27:09 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-vows-turn-us-ai-infrastructure-ashes-war-resumes.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
