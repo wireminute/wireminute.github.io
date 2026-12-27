@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:42:12 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dominican Republic Seizes Cuba-Bound Diesel Ship With US Help</title>
+      <link>https://wireminute.com/s/dominican-republic-seizes-cuba-bound-diesel-ship-us-help.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/dominican-republic-seizes-cuba-bound-diesel-ship-us-help.html</guid>
+      <description>Authorities in the Dominican Republic have seized 10 containers of diesel from a Comoros-flagged ship declared for Cuba, with two United States agencies helping inspect the cargo as Washington tightens its fuel squeeze on Havana.</description>
+      <pubDate>Sun, 27 Dec 2026 00:42:12 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-dominican-republic-seizes-cuba-bound-diesel-ship-us-help.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>31 Police Injured as Netanyahu Supporters Clash With Officers in Tel Aviv</title>
       <link>https://wireminute.com/s/netanyahu-supporters-clash-police-tel-aviv-31-officers-injured.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Fri, 25 Dec 2026 21:02:08 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-warns-iran-not-around-very-long-christmas-eve-threat.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine Christmas Truce Nears End as Kremlin Refuses to Extend Pause</title>
-      <link>https://wireminute.com/s/ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.html</guid>
-      <description>Ukraine’s brief Christmas ceasefire is running out with Moscow refusing calls to keep the guns silent through the holidays, leaving families braced for attacks to resume.</description>
-      <pubDate>Fri, 25 Dec 2026 20:37:37 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-christmas-truce-nears-end-kremlin-refuses-extend-pause.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
