@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:53:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:30:09 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Vows to Ban Money Transfers From US to Somalia</title>
+      <link>https://wireminute.com/s/trump-vows-ban-money-transfers-somalia-remittances.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-vows-ban-money-transfers-somalia-remittances.html</guid>
+      <description>President Donald Trump says he will use an executive order to stop money being sent from the United States to Somalia, a flow that supports a large share of households in one of the world&apos;s poorest countries.</description>
+      <pubDate>Mon, 28 Dec 2026 00:30:09 GMT</pubDate>
+      <category>Politics</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-vows-ban-money-transfers-somalia-remittances.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Police Officer Shot Dead in Bangladesh Riots as Hasina Return Looms</title>
       <link>https://wireminute.com/s/police-officer-killed-bangladesh-riots-hasina-return.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 19:51:50 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-two-women-killed-24-injured-riyadh-intercepted-houthi-missile-debris.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Zelenskyy Warns Russia Is Stockpiling Missiles for a Massive Strike Before New Year</title>
-      <link>https://wireminute.com/s/zelenskyy-warns-russia-stockpiling-missiles-massive-strike-new-year.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/zelenskyy-warns-russia-stockpiling-missiles-massive-strike-new-year.html</guid>
-      <description>President Volodymyr Zelenskyy says Ukrainian intelligence shows Moscow is gathering missiles for another large attack in the final days of the year, hours after strikes resumed when the Christmas ceasefire expired.</description>
-      <pubDate>Sat, 26 Dec 2026 19:31:36 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-zelenskyy-warns-russia-stockpiling-missiles-massive-strike-new-year.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
