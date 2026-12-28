@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:23:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:47:08 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Six Injured in Targeted Shooting at California Sikh Temple, Suspect Detained</title>
+      <link>https://wireminute.com/s/six-injured-targeted-shooting-california-sikh-temple.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/six-injured-targeted-shooting-california-sikh-temple.html</guid>
+      <description>Six people were taken to hospital after shots were fired while hundreds gathered at a California Sikh temple, in what deputies called a targeted attack with no motive yet established.</description>
+      <pubDate>Mon, 28 Dec 2026 20:47:08 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-six-injured-targeted-shooting-california-sikh-temple.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Tells Macron to Focus on the French Revolution After Cuba Strike Row</title>
       <link>https://wireminute.com/s/trump-tells-macron-focus-french-revolution-cuba-strikes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 04:13:42 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-protesters-rip-down-shah-rukh-khan-king-posters-scene-cut.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Dominican Republic Seizes Cuba-Bound Diesel Ship With US Help</title>
-      <link>https://wireminute.com/s/dominican-republic-seizes-cuba-bound-diesel-ship-us-help.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/dominican-republic-seizes-cuba-bound-diesel-ship-us-help.html</guid>
-      <description>Authorities in the Dominican Republic have seized 10 containers of diesel from a Comoros-flagged ship declared for Cuba, with two United States agencies helping inspect the cargo as Washington tightens its fuel squeeze on Havana.</description>
-      <pubDate>Sun, 27 Dec 2026 00:42:12 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-dominican-republic-seizes-cuba-bound-diesel-ship-us-help.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
