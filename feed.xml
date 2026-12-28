@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:27:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:53:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Police Officer Shot Dead in Bangladesh Riots as Hasina Return Looms</title>
+      <link>https://wireminute.com/s/police-officer-killed-bangladesh-riots-hasina-return.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/police-officer-killed-bangladesh-riots-hasina-return.html</guid>
+      <description>Unrest across Bangladesh has left one police officer dead from gunfire and another seriously hurt, hours before ousted leader Sheikh Hasina says she will try to cross back from India on Monday.</description>
+      <pubDate>Sun, 27 Dec 2026 23:53:34 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-police-officer-killed-bangladesh-riots-hasina-return.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Refuses to Sign AI Chip Export Bill but Lets It Become Law</title>
       <link>https://wireminute.com/s/trump-refuses-sign-ai-chip-export-bill-let-become-law.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 19:31:36 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-zelenskyy-warns-russia-stockpiling-missiles-massive-strike-new-year.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Says Five Oil Tankers Hit Mines and Caught Fire Around Hormuz</title>
-      <link>https://wireminute.com/s/iran-says-five-oil-tankers-hit-mines-hormuz-saturday.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-says-five-oil-tankers-hit-mines-hormuz-saturday.html</guid>
-      <description>Iran says five oil tankers it called violators blew up and burned after striking naval mines in and around the Strait of Hormuz, the latest in a series of similar claims that have not been independently confirmed and named no vessels.</description>
-      <pubDate>Sat, 26 Dec 2026 19:04:34 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-says-five-oil-tankers-hit-mines-hormuz-saturday.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
