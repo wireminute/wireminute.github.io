@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:29:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:06:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gaza Death Toll Reaches 75,000 as Nurse Is Killed in Northern Gaza City</title>
+      <link>https://wireminute.com/s/gaza-death-toll-reaches-75000-nurse-killed.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gaza-death-toll-reaches-75000-nurse-killed.html</guid>
+      <description>The recorded Palestinian death toll in Gaza reached 75,000 on Monday, health officials said, after a nurse was shot dead in the north of Gaza City more than a year into a fragile ceasefire.</description>
+      <pubDate>Mon, 28 Dec 2026 19:06:25 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gaza-death-toll-reaches-75000-nurse-killed.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Cuba Denies Any Talks With Rubio as US Extends Flight Ban After Havana Strike</title>
       <link>https://wireminute.com/s/trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 23:10:44 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthi-drone-strike-taiz-school-seven-killed-60-wounded.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mexico Pulls 1.2 Tonnes of Suspected Cocaine From Pacific Waters</title>
-      <link>https://wireminute.com/s/mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.html</guid>
-      <description>Mexican naval forces recovered about 1.2 tonnes of suspected cocaine from the Pacific Ocean on Christmas Day, in a seizure officials valued at roughly $16 million.</description>
-      <pubDate>Sat, 26 Dec 2026 22:47:00 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
