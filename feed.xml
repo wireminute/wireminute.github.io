@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:03:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:34:47 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hasina Reaches Bangladesh Border in First Public Appearance in 28 Months</title>
+      <link>https://wireminute.com/s/hasina-lands-kolkata-heads-petrapole-border-bangladesh-return.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/hasina-lands-kolkata-heads-petrapole-border-bangladesh-return.html</guid>
+      <description>Sheikh Hasina reached the Indian side of the Petrapole border crossing on Monday and appeared in public for the first time in 28 months, pressing ahead with a return to Bangladesh despite a death sentence and a warning that she will be arrested.</description>
+      <pubDate>Mon, 28 Dec 2026 05:34:47 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-hasina-lands-kolkata-heads-petrapole-border-bangladesh-return.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Japan Hangs Man Who Murdered 19 People at Care Home for Disabled Residents</title>
       <link>https://wireminute.com/s/japan-executes-uematsu-care-home-mass-killer-nishiyama.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 22:19:26 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israel-targets-hezbollah-military-chief-bilal-abu-issa-beirut.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iraq Puts Forces on Highest Alert After Militia Warns Residents Away From US Embassy</title>
-      <link>https://wireminute.com/s/iraq-highest-alert-kataib-hezbollah-us-embassy-threat.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iraq-highest-alert-kataib-hezbollah-us-embassy-threat.html</guid>
-      <description>Iraq placed its military and security forces on their highest state of alert on Saturday after the Iran backed Kataib Hezbollah militia told Baghdad residents to keep away from the United States embassy.</description>
-      <pubDate>Sat, 26 Dec 2026 21:54:21 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iraq-highest-alert-kataib-hezbollah-us-embassy-threat.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
