@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:56:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:03:25 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Japan Hangs Man Who Murdered 19 People at Care Home for Disabled Residents</title>
+      <link>https://wireminute.com/s/japan-executes-uematsu-care-home-mass-killer-nishiyama.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/japan-executes-uematsu-care-home-mass-killer-nishiyama.html</guid>
+      <description>Japan executed two men on Monday, including Satoshi Uematsu, whose 2016 knife attack on a residential care centre killed 19 people and wounded 26 others.</description>
+      <pubDate>Mon, 28 Dec 2026 04:03:25 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-japan-executes-uematsu-care-home-mass-killer-nishiyama.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Megaspeed Charged in Singapore Over $161.8 Million Nvidia Server Transfer</title>
       <link>https://wireminute.com/s/singapore-charges-megaspeed-161-million-nvidia-servers.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 21:54:21 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iraq-highest-alert-kataib-hezbollah-us-embassy-threat.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Paraguay Urges All 7,500 Residents of Alberdi to Leave as River Keeps Rising</title>
-      <link>https://wireminute.com/s/paraguay-evacuates-alberdi-7500-el-nino-river-rises.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/paraguay-evacuates-alberdi-7500-el-nino-river-rises.html</guid>
-      <description>Paraguay has begun a precautionary evacuation of Alberdi, a riverside town of 7,500 people, before El Nino driven flooding can sever its only road out.</description>
-      <pubDate>Sat, 26 Dec 2026 21:35:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-paraguay-evacuates-alberdi-7500-el-nino-river-rises.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
