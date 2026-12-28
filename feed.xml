@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:50:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:09:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Three Explosions Rock Beirut Hezbollah Stronghold as Cause Remains Unclear</title>
+      <link>https://wireminute.com/s/three-explosions-beirut-madi-hezbollah-stronghold-cause-unclear.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/three-explosions-beirut-madi-hezbollah-stronghold-cause-unclear.html</guid>
+      <description>Three powerful blasts shook the Madi neighbourhood in Beirut’s southern suburbs early on Monday, sending residents into the streets and leaving a building ablaze, while officials gave no immediate explanation for what caused them.</description>
+      <pubDate>Mon, 28 Dec 2026 01:09:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-three-explosions-beirut-madi-hezbollah-stronghold-cause-unclear.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran to Spend Nearly 13% of Budget on Defence as Missile and Drone Production Runs Round the Clock</title>
       <link>https://wireminute.com/s/iran-defence-budget-13-percent-missile-drone-production.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 20:29:54 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hezbollah-supporters-block-beirut-airport-roads-christmas-pause-ends.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>At Least 20 Women Killed in Bauchi Christmas Gift Crowd Crush</title>
-      <link>https://wireminute.com/s/at-least-20-women-killed-bauchi-christmas-gift-crowd-crush-nigeria.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/at-least-20-women-killed-bauchi-christmas-gift-crowd-crush-nigeria.html</guid>
-      <description>At least 20 women died on Saturday when thousands of people surged through the gate of the Bauchi State Government House in northern Nigeria for an annual Christmas gift event, the state governor said.</description>
-      <pubDate>Sat, 26 Dec 2026 20:05:54 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-at-least-20-women-killed-bauchi-christmas-gift-crowd-crush-nigeria.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
