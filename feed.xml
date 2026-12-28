@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:09:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:28:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ukraine Hits Russian Missile Plant With Only Its Own Missiles for First Time, Zelensky Says</title>
+      <link>https://wireminute.com/s/ukraine-hits-russian-missile-plant-own-missiles-first-time.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-hits-russian-missile-plant-own-missiles-first-time.html</guid>
+      <description>Ukraine has struck a missile components factory inside Russia using only weapons built at home, President Volodymyr Zelensky said on Sunday, calling the overnight attack a first in the nearly five-year war.</description>
+      <pubDate>Mon, 28 Dec 2026 01:28:03 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-hits-russian-missile-plant-own-missiles-first-time.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Three Explosions Rock Beirut Hezbollah Stronghold as Cause Remains Unclear</title>
       <link>https://wireminute.com/s/three-explosions-beirut-madi-hezbollah-stronghold-cause-unclear.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 20:44:51 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-turkey-moves-hamas-chief-al-hayya-fortified-istanbul-facility-assassination-fears.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hezbollah Supporters Block Beirut Airport Roads as Christmas Pause Ends</title>
-      <link>https://wireminute.com/s/hezbollah-supporters-block-beirut-airport-roads-christmas-pause-ends.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hezbollah-supporters-block-beirut-airport-roads-christmas-pause-ends.html</guid>
-      <description>Hezbollah supporters shut the roads to Beirut airport on Saturday, forcing holiday travellers to haul their bags to the terminal on foot as protests against the Lebanese government resumed after a two-day Christmas pause.</description>
-      <pubDate>Sat, 26 Dec 2026 20:29:54 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-hezbollah-supporters-block-beirut-airport-roads-christmas-pause-ends.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
