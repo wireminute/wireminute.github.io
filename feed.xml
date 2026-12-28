@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:08:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Yemen General Leading Battle to Break Taiz Siege Killed, Houthis Claim Targeted Strike</title>
+      <link>https://wireminute.com/s/yemen-general-hamdi-shukri-killed-taiz-siege.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/yemen-general-hamdi-shukri-killed-taiz-siege.html</guid>
+      <description>Major-General Hamdi Shukri, the commander directing the push to open besieged Taiz, has been killed, with the Houthis saying they tracked him before a precise Sunday operation.</description>
+      <pubDate>Mon, 28 Dec 2026 21:08:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-yemen-general-hamdi-shukri-killed-taiz-siege.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Six Injured in Targeted Shooting at California Sikh Temple, Suspect Detained</title>
       <link>https://wireminute.com/s/six-injured-targeted-shooting-california-sikh-temple.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 04:54:14 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israel-releases-footage-airstrike-killed-gunman-southern-syria.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Protesters Rip Down Shah Rukh Khan &apos;King&apos; Posters as Makers Cut Fight Scene</title>
-      <link>https://wireminute.com/s/protesters-rip-down-shah-rukh-khan-king-posters-scene-cut.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/protesters-rip-down-shah-rukh-khan-king-posters-scene-cut.html</guid>
-      <description>Hindu groups have torn down and burned posters for Shah Rukh Khan&apos;s new film King at cinemas in several Indian states, forcing some screenings to stop even after the makers removed the fight sequence at the centre of the row.</description>
-      <pubDate>Sun, 27 Dec 2026 04:13:42 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-protesters-rip-down-shah-rukh-khan-king-posters-scene-cut.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
