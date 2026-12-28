@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:30:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:56:01 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russian Strikes Kill Eight in Ukraine as Putin Admits Missile Crossed Into Finland</title>
+      <link>https://wireminute.com/s/russian-strikes-kill-eight-ukraine-putin-finland-missile.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-kill-eight-ukraine-putin-finland-missile.html</guid>
+      <description>Russian attacks killed at least eight people across Ukraine on Monday, as President Vladimir Putin told Finland that a Russian cruise missile shot down over its territory last week had crossed the border by mistake.</description>
+      <pubDate>Mon, 28 Dec 2026 19:56:01 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-kill-eight-ukraine-putin-finland-missile.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Calls Taiwan Part of China as Taipei and Beijing React to Chip Remarks</title>
       <link>https://wireminute.com/s/trump-calls-taiwan-part-of-china-chip-bill-row.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 00:05:56 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-netanyahu-supporters-clash-police-tel-aviv-31-officers-injured.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Drone Crashes in Poland as Finland Reports Another Airspace Violation</title>
-      <link>https://wireminute.com/s/russian-drone-crashes-poland-finland-airspace-violation.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-drone-crashes-poland-finland-airspace-violation.html</guid>
-      <description>A Russian drone crossed into Poland on Saturday evening and crashed in a village near the Ukrainian border, while Finland said a Russian military aircraft had likely entered its airspace a day earlier.</description>
-      <pubDate>Sat, 26 Dec 2026 23:33:34 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-drone-crashes-poland-finland-airspace-violation.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
