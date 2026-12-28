@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:30:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:50:34 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran to Spend Nearly 13% of Budget on Defence as Missile and Drone Production Runs Round the Clock</title>
+      <link>https://wireminute.com/s/iran-defence-budget-13-percent-missile-drone-production.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-defence-budget-13-percent-missile-drone-production.html</guid>
+      <description>Iran will put almost 13 percent of its public budget into defence next year, President Masoud Pezeshkian told parliament on Sunday, promising that missile and drone factories will keep working through the night despite a war economy under severe strain.</description>
+      <pubDate>Mon, 28 Dec 2026 00:50:34 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-defence-budget-13-percent-missile-drone-production.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Vows to Ban Money Transfers From US to Somalia</title>
       <link>https://wireminute.com/s/trump-vows-ban-money-transfers-somalia-remittances.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 20:05:54 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-at-least-20-women-killed-bauchi-christmas-gift-crowd-crush-nigeria.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two Women Killed and 24 Injured in Riyadh by Debris From Intercepted Houthi Missile</title>
-      <link>https://wireminute.com/s/two-women-killed-24-injured-riyadh-intercepted-houthi-missile-debris.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/two-women-killed-24-injured-riyadh-intercepted-houthi-missile-debris.html</guid>
-      <description>Falling fragments from a cruise missile destroyed over the Saudi capital killed an Egyptian woman and a Syrian woman on Saturday and wounded 24 other people, authorities said, the capital&apos;s first fatalities from such attacks since October.</description>
-      <pubDate>Sat, 26 Dec 2026 19:51:50 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-two-women-killed-24-injured-riyadh-intercepted-houthi-missile-debris.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
