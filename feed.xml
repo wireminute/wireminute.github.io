@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:34:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:29:32 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says US Strike Destroyed Havana Port Facility, Warns Cuba Against Retaliation</title>
+      <link>https://wireminute.com/s/trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.html</guid>
+      <description>President Donald Trump said on Monday that American forces had struck a military site and naval shipyard at the Port of Havana, in a sharp escalation after days of threats against Cuba.</description>
+      <pubDate>Mon, 28 Dec 2026 07:29:32 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hasina Enters Border Check Post After Speech, Reported to Have Crossed</title>
       <link>https://wireminute.com/s/hasina-lands-kolkata-heads-petrapole-border-bangladesh-return.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sat, 26 Dec 2026 22:47:00 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-mexico-seizes-1-2-tonnes-suspected-cocaine-pacific-chiapas.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Israel Says It Killed Hezbollah Military Chief in Strike Near Beirut</title>
-      <link>https://wireminute.com/s/israel-targets-hezbollah-military-chief-bilal-abu-issa-beirut.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israel-targets-hezbollah-military-chief-bilal-abu-issa-beirut.html</guid>
-      <description>Israel said on Saturday night that an air strike near Beirut killed Bilal Abu Issa, the military chief of staff of Hezbollah, in the closest major attack on the Lebanese capital since a ceasefire took effect in June, although the group had still not confirmed his death.</description>
-      <pubDate>Sat, 26 Dec 2026 22:19:26 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israel-targets-hezbollah-military-chief-bilal-abu-issa-beirut.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
