@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:13:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:26:32 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gunmen Kill 21 in Zamfara Village Attack as Vice President Promises Security</title>
+      <link>https://wireminute.com/s/gunmen-kill-21-zamfara-village-nigeria-election-rally.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gunmen-kill-21-zamfara-village-nigeria-election-rally.html</guid>
+      <description>Armed raiders killed 21 people in a village in northwestern Nigeria on Sunday, hours before the vice president told an election rally in the same state that peace would be restored completely.</description>
+      <pubDate>Mon, 28 Dec 2026 23:26:32 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gunmen-kill-21-zamfara-village-nigeria-election-rally.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>World Condemns US Strikes on Cuba as UN, China and Russia Demand Halt</title>
       <link>https://wireminute.com/s/world-condemns-us-strikes-cuba-un-china-russia.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 08:38:24 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-tanker-hit-off-saudi-arabia-iran-two-more-burn-hormuz.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Shots Fired Inside New Jersey Mega Mall as Shoppers Flee, No Injuries Reported</title>
-      <link>https://wireminute.com/s/shots-fired-american-dream-mall-new-jersey-shoppers-flee-no-injuries.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/shots-fired-american-dream-mall-new-jersey-shoppers-flee-no-injuries.html</guid>
-      <description>Gunfire inside the American Dream mall in East Rutherford, New Jersey, sent crowds of post Christmas shoppers running for exits on Saturday night, and police said nobody was hurt even as the gunman slipped away.</description>
-      <pubDate>Sun, 27 Dec 2026 06:26:18 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-shots-fired-american-dream-mall-new-jersey-shoppers-flee-no-injuries.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
