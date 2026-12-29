@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:35:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:51:11 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Falling Trees Kill Three as East Coast Storm Buries Roads in Snow</title>
+      <link>https://wireminute.com/s/us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.html</guid>
+      <description>A fast strengthening storm tore up the United States East Coast on Monday, killing three people in falling tree incidents, dumping up to about 20 inches of snow in the Appalachians and leaving hundreds of thousands without power.</description>
+      <pubDate>Tue, 29 Dec 2026 04:51:11 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Gunmen Kill 42 in Two Attacks in Northern Mozambique, 16 Still Missing</title>
       <link>https://wireminute.com/s/mozambique-gunmen-kill-42-market-chapel-attacks-16-missing.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 22:50:23 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-houthis-fire-14-ballistic-missiles-besieged-taiz-yemen-says.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Student Movement Candidate Saicic Wins Serbia Presidential Election in Landslide</title>
-      <link>https://wireminute.com/s/serbia-student-movement-saicic-wins-presidential-election-landslide.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/serbia-student-movement-saicic-wins-presidential-election-landslide.html</guid>
-      <description>Serbia&apos;s student movement says its candidate Radomir Saicic has won the presidency by a huge margin, completing a political takeover that began on the streets and toppled Aleksandar Vucic two months ago.</description>
-      <pubDate>Sun, 27 Dec 2026 22:08:25 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-serbia-student-movement-saicic-wins-presidential-election-landslide.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
