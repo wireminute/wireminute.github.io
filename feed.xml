@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:01:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:26:32 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Accuses Cuba of Funding Black Lives Matter, Offers No Evidence</title>
+      <link>https://wireminute.com/s/trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.html</guid>
+      <description>President Donald Trump has claimed Havana bankrolled Black Lives Matter and unrest in Minnesota while defending US strikes on Cuba, but his administration has shown no proof for the charge.</description>
+      <pubDate>Tue, 29 Dec 2026 00:26:32 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>British Couple on Hunger Strike in Iran Prison Plead for World Help</title>
       <link>https://wireminute.com/s/british-couple-hunger-strike-iran-evin-prison-plea.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 19:25:40 GMT</pubDate>
       <category>Health</category>
       <enclosure url="https://wireminute.com/images/thumb-congo-ebola-cases-pass-14000-deaths-7066.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Putin Says He Trusts Trump and Hopes Ukraine Peace Comes Soon</title>
-      <link>https://wireminute.com/s/putin-says-he-trusts-trump-hopes-ukraine-peace-soon.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/putin-says-he-trusts-trump-hopes-ukraine-peace-soon.html</guid>
-      <description>Vladimir Putin says there is a personal rapport between him and Donald Trump, that he trusts the American president, and that Moscow is ready to rebuild full ties with Europe whenever European governments want that.</description>
-      <pubDate>Sun, 27 Dec 2026 19:07:47 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-putin-says-he-trusts-trump-hopes-ukraine-peace-soon.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
