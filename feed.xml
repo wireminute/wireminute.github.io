@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:52:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:58:39 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qatari Gas Carrier Bu Samra Hit in Hormuz, Crew Unhurt</title>
+      <link>https://wireminute.com/s/qatari-gas-carrier-bu-samra-hit-hormuz-crew-unhurt.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/qatari-gas-carrier-bu-samra-hit-hormuz-crew-unhurt.html</guid>
+      <description>A Qatari liquefied natural gas carrier was damaged after being struck by several unidentified objects in the Strait of Hormuz on Monday, its owner said on Tuesday, adding that nobody aboard was hurt.</description>
+      <pubDate>Tue, 29 Dec 2026 06:58:39 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-qatari-gas-carrier-bu-samra-hit-hormuz-crew-unhurt.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UN Warns Sudan Border Fighting Could Spark Wider Regional War</title>
       <link>https://wireminute.com/s/un-warns-sudan-ethiopia-border-fighting-regional-war.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 23:53:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-police-officer-killed-bangladesh-riots-hasina-return.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Refuses to Sign AI Chip Export Bill but Lets It Become Law</title>
-      <link>https://wireminute.com/s/trump-refuses-sign-ai-chip-export-bill-let-become-law.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-refuses-sign-ai-chip-export-bill-let-become-law.html</guid>
-      <description>President Donald Trump says he will not put his name to a sweeping law tightening exports of advanced AI chips, yet he will also not block it, so the restrictions still take effect on January 1.</description>
-      <pubDate>Sun, 27 Dec 2026 23:27:57 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-refuses-sign-ai-chip-export-bill-let-become-law.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
