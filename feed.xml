@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:01:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:27:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israel to Join UNICEF Board on January 1 Despite Gaza Child Deaths</title>
+      <link>https://wireminute.com/s/israel-joins-unicef-board-january-1-gaza-child-deaths.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israel-joins-unicef-board-january-1-gaza-child-deaths.html</guid>
+      <description>Israel will take a seat on the governing board of the UN children&apos;s agency UNICEF on Friday, a move drawing sharp criticism because its military remains listed by the UN for grave violations against children and nearly 22,000 Palestinian children have been killed in Gaza.</description>
+      <pubDate>Tue, 29 Dec 2026 22:27:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israel-joins-unicef-board-january-1-gaza-child-deaths.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>At Least 69 Detainees Die in a Week at RSF Prison Near Nyala</title>
       <link>https://wireminute.com/s/at-least-69-detainees-die-week-rsf-prison-nyala-sudan.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 00:50:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-defence-budget-13-percent-missile-drone-production.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Vows to Ban Money Transfers From US to Somalia</title>
-      <link>https://wireminute.com/s/trump-vows-ban-money-transfers-somalia-remittances.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-vows-ban-money-transfers-somalia-remittances.html</guid>
-      <description>President Donald Trump says he will use an executive order to stop money being sent from the United States to Somalia, a flow that supports a large share of households in one of the world&apos;s poorest countries.</description>
-      <pubDate>Mon, 28 Dec 2026 00:30:09 GMT</pubDate>
-      <category>Politics</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-vows-ban-money-transfers-somalia-remittances.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
