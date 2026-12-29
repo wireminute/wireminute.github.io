@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:26:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:01:02 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>British Couple on Hunger Strike in Iran Prison Plead for World Help</title>
+      <link>https://wireminute.com/s/british-couple-hunger-strike-iran-evin-prison-plea.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/british-couple-hunger-strike-iran-evin-prison-plea.html</guid>
+      <description>Craig and Lindsay Foreman, held in Tehran since January 2025, have joined two other foreign detainees in a desperate letter asking European governments and global bodies to secure their freedom.</description>
+      <pubDate>Tue, 29 Dec 2026 00:01:02 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-british-couple-hunger-strike-iran-evin-prison-plea.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Gunmen Kill 21 in Zamfara Village Attack as Vice President Promises Security</title>
       <link>https://wireminute.com/s/gunmen-kill-21-zamfara-village-nigeria-election-rally.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 19:07:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-putin-says-he-trusts-trump-hopes-ukraine-peace-soon.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tanker Hit Off Saudi Arabia as Iran Says Four Burn in Hormuz</title>
-      <link>https://wireminute.com/s/tanker-hit-off-saudi-arabia-iran-two-more-burn-hormuz.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/tanker-hit-off-saudi-arabia-iran-two-more-burn-hormuz.html</guid>
-      <description>An energy tanker caught fire after being struck northeast of the Saudi port of Jubail on Sunday, while Iran said four oil tankers in all had burned after hitting naval mines in and around the Strait of Hormuz.</description>
-      <pubDate>Sun, 27 Dec 2026 08:38:24 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-tanker-hit-off-saudi-arabia-iran-two-more-burn-hormuz.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
