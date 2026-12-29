@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:26:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:04:57 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More Than 10 Killed in Reported Saudi Strike on Yemen&apos;s Mocha Coast</title>
+      <link>https://wireminute.com/s/more-than-10-killed-reported-saudi-strike-mocha-yemen.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/more-than-10-killed-reported-saudi-strike-mocha-yemen.html</guid>
+      <description>A Houthi-run news agency says an attack it blamed on Saudi Arabia killed more than 10 people at Mocha, with children among the wounded and rescuers hit as they reached the scene.</description>
+      <pubDate>Tue, 29 Dec 2026 01:04:57 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-more-than-10-killed-reported-saudi-strike-mocha-yemen.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Accuses Cuba of Funding Black Lives Matter, Offers No Evidence</title>
       <link>https://wireminute.com/s/trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 19:48:35 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-cameroon-stadium-crush-kills-21-tiakola-concert-yaounde.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Congo Ebola Cases Pass 14,000 as Death Toll Reaches 7,066</title>
-      <link>https://wireminute.com/s/congo-ebola-cases-pass-14000-deaths-7066.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/congo-ebola-cases-pass-14000-deaths-7066.html</guid>
-      <description>Confirmed Ebola infections in the Democratic Republic of Congo have crossed 14,000, and just over half of those patients have died, in the country&apos;s fastest growing and deadliest outbreak on record.</description>
-      <pubDate>Sun, 27 Dec 2026 19:25:40 GMT</pubDate>
-      <category>Health</category>
-      <enclosure url="https://wireminute.com/images/thumb-congo-ebola-cases-pass-14000-deaths-7066.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
