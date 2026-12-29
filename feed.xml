@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:55:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:12:21 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Istanbul Tower Topples Toward Highway During Demolition, No One Hurt</title>
+      <link>https://wireminute.com/s/istanbul-tower-topples-highway-demolition-no-one-hurt.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/istanbul-tower-topples-highway-demolition-no-one-hurt.html</guid>
+      <description>An 11 storey block being pulled down in western Istanbul fell toward one of the city&apos;s busiest roads on Monday, scattering concrete across traffic lanes yet leaving nobody injured.</description>
+      <pubDate>Tue, 29 Dec 2026 04:12:21 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-istanbul-tower-topples-highway-demolition-no-one-hurt.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Two Dead and Ten Missing After Apartment Block Collapses in Germany</title>
       <link>https://wireminute.com/s/two-dead-ten-missing-leverkusen-apartment-collapse-germany.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Sun, 27 Dec 2026 21:02:39 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-sudan-declares-ethiopia-aggressor-state-gallabat-border-fighting.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Rival Protests Erupt in Bangladesh as Hasina Vows to Return on Monday</title>
-      <link>https://wireminute.com/s/rival-protests-bangladesh-hasina-monday-return-benapole.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/rival-protests-bangladesh-hasina-monday-return-benapole.html</guid>
-      <description>Thousands of Sheikh Hasina supporters blocked highways and clashed with the security presence across Bangladesh at the weekend, as rival parties massed at the Indian border to stop the ousted leader returning on Monday.</description>
-      <pubDate>Sun, 27 Dec 2026 20:37:30 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-rival-protests-bangladesh-hasina-monday-return-benapole.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
