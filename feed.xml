@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:23:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:41:19 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russian Strikes Trap 223 Miners Underground Hours Before New Year Truce</title>
+      <link>https://wireminute.com/s/russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.html</guid>
+      <description>Russian missile and drone attacks cut power across Kyiv and nine other Ukrainian regions on Wednesday, killing at least one person and leaving 223 miners trapped below ground in Kryvyi Rih.</description>
+      <pubDate>Wed, 30 Dec 2026 09:41:19 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>North Korea Stole Record $7 Billion in Crypto in 2026, Seoul Says</title>
       <link>https://wireminute.com/s/north-korea-record-7-billion-crypto-theft-2026-seoul.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 19:06:25 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gaza-death-toll-reaches-75000-nurse-killed.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Cuba Denies Any Talks With Rubio as US Extends Flight Ban After Havana Strike</title>
-      <link>https://wireminute.com/s/trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.html</guid>
-      <description>Cuba has denied holding any talks with Washington before, during or since the American strike on Havana, contradicting President Donald Trump, as the United States extended its ban on flights through Cuban airspace into Tuesday.</description>
-      <pubDate>Mon, 28 Dec 2026 07:29:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-says-us-struck-havana-port-destroyed-cuba-drone-missile-site.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
