@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:01:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:44:06 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says Rubio in Daily Talks With Cuba as Washington Pushes for Free Cuba</title>
+      <link>https://wireminute.com/s/trump-rubio-daily-talks-cuba-free-cuba-terms.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-rubio-daily-talks-cuba-free-cuba-terms.html</guid>
+      <description>President Donald Trump says his top diplomat Marco Rubio is speaking with Cuban figures every day, even as anger grows abroad over Monday&apos;s US strike on Havana.</description>
+      <pubDate>Wed, 30 Dec 2026 03:44:06 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-rubio-daily-talks-cuba-free-cuba-terms.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Maduro-Linked Businessman Arrested in US Over Food Aid Money Laundering Case</title>
       <link>https://wireminute.com/s/us-arrests-maduro-linked-businessman-walid-el-hage-food-aid-case.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 02:56:42 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-singapore-charges-megaspeed-161-million-nvidia-servers.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Third Nigeria Christmas Crowd Crush Kills 12 in Ebonyi, Taking Holiday Toll Past 50</title>
-      <link>https://wireminute.com/s/third-nigeria-christmas-crowd-crush-ebonyi-12-dead.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/third-nigeria-christmas-crowd-crush-ebonyi-12-dead.html</guid>
-      <description>Twelve people were killed in a crowd crush in southeastern Nigeria on Saturday, the third deadly stampede in the country in two days over the Christmas holidays, police said.</description>
-      <pubDate>Mon, 28 Dec 2026 02:13:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-third-nigeria-christmas-crowd-crush-ebonyi-12-dead.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
