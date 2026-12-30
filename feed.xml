@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:01:40 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Maduro-Linked Businessman Arrested in US Over Food Aid Money Laundering Case</title>
+      <link>https://wireminute.com/s/us-arrests-maduro-linked-businessman-walid-el-hage-food-aid-case.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-arrests-maduro-linked-businessman-walid-el-hage-food-aid-case.html</guid>
+      <description>A Venezuelan businessman tied to ousted president Nicolas Maduro has appeared in a Miami court, accused of helping skim hundreds of millions of dollars meant to feed poor families.</description>
+      <pubDate>Wed, 30 Dec 2026 02:01:40 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-arrests-maduro-linked-businessman-walid-el-hage-food-aid-case.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russia and Ukraine to Exchange 1,400 Prisoners in Final Part of Largest Swap</title>
       <link>https://wireminute.com/s/russia-ukraine-exchange-1400-prisoners-december-30-31.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 02:13:43 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-third-nigeria-christmas-crowd-crush-ebonyi-12-dead.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine Hits Russian Missile Plant With Only Its Own Missiles for First Time, Zelensky Says</title>
-      <link>https://wireminute.com/s/ukraine-hits-russian-missile-plant-own-missiles-first-time.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-hits-russian-missile-plant-own-missiles-first-time.html</guid>
-      <description>Ukraine has struck a missile components factory inside Russia using only weapons built at home, President Volodymyr Zelensky said on Sunday, calling the overnight attack a first in the nearly five-year war.</description>
-      <pubDate>Mon, 28 Dec 2026 01:28:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-hits-russian-missile-plant-own-missiles-first-time.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
