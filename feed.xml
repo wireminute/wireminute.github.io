@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:41:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:11:44 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two F-16 Jets Collide and Catch Fire at Tucson Airport, Pilots Safe</title>
+      <link>https://wireminute.com/s/two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.html</guid>
+      <description>Two United States F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona on Tuesday and both aircraft caught fire, but the pilots escaped without apparent injuries.</description>
+      <pubDate>Wed, 30 Dec 2026 10:11:44 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russian Strikes Trap 223 Miners Underground Hours Before New Year Truce</title>
       <link>https://wireminute.com/s/russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 19:30:16 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-calls-taiwan-part-of-china-chip-bill-row.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gaza Death Toll Reaches 75,000 as Nurse Is Killed in Northern Gaza City</title>
-      <link>https://wireminute.com/s/gaza-death-toll-reaches-75000-nurse-killed.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-death-toll-reaches-75000-nurse-killed.html</guid>
-      <description>The recorded Palestinian death toll in Gaza reached 75,000 on Monday, health officials said, after a nurse was shot dead in the north of Gaza City more than a year into a fragile ceasefire.</description>
-      <pubDate>Mon, 28 Dec 2026 19:06:25 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-death-toll-reaches-75000-nurse-killed.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
