@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:42:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:27:52 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Russia and Ukraine Could Return to Abu Dhabi Talks in January, Kremlin Says</title>
+      <link>https://wireminute.com/s/russia-ukraine-abu-dhabi-peace-talks-january-kremlin.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russia-ukraine-abu-dhabi-peace-talks-january-kremlin.html</guid>
+      <description>Moscow says American envoys are working to bring Russian and Ukrainian negotiators back to Abu Dhabi as early as January, after a phone call between Vladimir Putin and Donald Trump.</description>
+      <pubDate>Wed, 30 Dec 2026 22:27:52 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-abu-dhabi-peace-talks-january-kremlin.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ukraine and Russia Begin Second 48-Hour New Year Ceasefire</title>
       <link>https://wireminute.com/s/ukraine-russia-second-48-hour-new-year-ceasefire.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 03:55:06 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-two-dead-ten-missing-leverkusen-apartment-collapse-germany.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Southern Australia on Catastrophic Bushfire Alert as Melbourne Faces Extreme Danger</title>
-      <link>https://wireminute.com/s/southern-australia-catastrophic-bushfire-warning-melbourne-extreme.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/southern-australia-catastrophic-bushfire-warning-melbourne-extreme.html</guid>
-      <description>Heat, fierce winds and tinder dry country have pushed parts of Victoria and South Australia to the highest fire danger rating, with residents in the riskiest districts told to leave.</description>
-      <pubDate>Tue, 29 Dec 2026 01:59:54 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-southern-australia-catastrophic-bushfire-warning-melbourne-extreme.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
