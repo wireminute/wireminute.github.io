@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:13:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:43:23 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hacker Stole Code From Two Google Gemini AI Models in Christmas Breach</title>
+      <link>https://wireminute.com/s/hacker-stole-code-google-gemini-4-hydrogen-carbon.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/hacker-stole-code-google-gemini-4-hydrogen-carbon.html</guid>
+      <description>Google says an intruder broke into a testing system over Christmas and copied code linked to its Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models.</description>
+      <pubDate>Wed, 30 Dec 2026 06:43:23 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-hacker-stole-code-google-gemini-4-hydrogen-carbon.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Houthis Claim Attacks on Saudi Energy Sites and Warn Seven Red Sea Ports to Evacuate</title>
       <link>https://wireminute.com/s/houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 05:34:47 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hasina-lands-kolkata-heads-petrapole-border-bangladesh-return.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Japan Hangs Man Who Murdered 19 People at Care Home for Disabled Residents</title>
-      <link>https://wireminute.com/s/japan-executes-uematsu-care-home-mass-killer-nishiyama.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/japan-executes-uematsu-care-home-mass-killer-nishiyama.html</guid>
-      <description>Japan executed two men on Monday, including Satoshi Uematsu, whose 2016 knife attack on a residential care centre killed 19 people and wounded 26 others.</description>
-      <pubDate>Mon, 28 Dec 2026 04:03:25 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-japan-executes-uematsu-care-home-mass-killer-nishiyama.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
