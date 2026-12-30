@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:13:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:18:12 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spain&apos;s King Nominates Feijoo to Lead First Right-Wing Government in Eight Years</title>
+      <link>https://wireminute.com/s/spain-king-nominates-feijoo-prime-minister-vox-support.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/spain-king-nominates-feijoo-prime-minister-vox-support.html</guid>
+      <description>King Felipe VI has asked conservative leader Alberto Nunez Feijoo to form Spain&apos;s next government, putting the country on course for its first right-wing administration in eight years with the backing of the far-right Vox party.</description>
+      <pubDate>Wed, 30 Dec 2026 20:18:12 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-spain-king-nominates-feijoo-prime-minister-vox-support.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>South Korea Blocks Naver&apos;s $11 Billion Takeover of Upbit Owner Dunamu</title>
       <link>https://wireminute.com/s/south-korea-blocks-naver-11-billion-upbit-takeover-dunamu.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 00:26:32 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>British Couple on Hunger Strike in Iran Prison Plead for World Help</title>
-      <link>https://wireminute.com/s/british-couple-hunger-strike-iran-evin-prison-plea.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/british-couple-hunger-strike-iran-evin-prison-plea.html</guid>
-      <description>Craig and Lindsay Foreman, held in Tehran since January 2025, have joined two other foreign detainees in a desperate letter asking European governments and global bodies to secure their freedom.</description>
-      <pubDate>Tue, 29 Dec 2026 00:01:02 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-british-couple-hunger-strike-iran-evin-prison-plea.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
