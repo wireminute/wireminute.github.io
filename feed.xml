@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:11:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:29:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Heavy Rain Floods Gaza Displacement Tents as Winter Storm Death Toll Reaches 22</title>
+      <link>https://wireminute.com/s/gaza-rain-floods-displacement-tents-22-dead-winter-storms.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/gaza-rain-floods-displacement-tents-22-dead-winter-storms.html</guid>
+      <description>Heavy rain has flooded displacement sites across Gaza for a second day, leaving thousands of families in soaked tents while officials warn that winter storms have already killed 22 people, among them five children lost to the cold.</description>
+      <pubDate>Wed, 30 Dec 2026 10:29:13 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-gaza-rain-floods-displacement-tents-22-dead-winter-storms.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Two F-16 Jets Collide and Catch Fire at Tucson Airport, Pilots Safe</title>
       <link>https://wireminute.com/s/two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 19:56:01 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russian-strikes-kill-eight-ukraine-putin-finland-missile.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Calls Taiwan Part of China as Taipei and Beijing React to Chip Remarks</title>
-      <link>https://wireminute.com/s/trump-calls-taiwan-part-of-china-chip-bill-row.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-calls-taiwan-part-of-china-chip-bill-row.html</guid>
-      <description>President Donald Trump has described Taiwan as part of China while attacking a new American chip law, drawing a sharp rebuke from Taipei and approval from Beijing on Monday.</description>
-      <pubDate>Mon, 28 Dec 2026 19:30:16 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-calls-taiwan-part-of-china-chip-bill-row.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
