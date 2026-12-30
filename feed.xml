@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:27:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:17:35 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fed Officials Lean Toward More Rate Hikes as Inflation Fight Stalls</title>
+      <link>https://wireminute.com/s/fed-officials-lean-more-rate-hikes-inflation-stalls.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/fed-officials-lean-more-rate-hikes-inflation-stalls.html</guid>
+      <description>Almost all Federal Reserve officials expected borrowing costs to rise again in 2027 when they met in December, minutes released on Wednesday show, with most saying progress toward 2 percent inflation had stalled.</description>
+      <pubDate>Wed, 30 Dec 2026 23:17:35 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-fed-officials-lean-more-rate-hikes-inflation-stalls.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Russia and Ukraine Could Return to Abu Dhabi Talks in January, Kremlin Says</title>
       <link>https://wireminute.com/s/russia-ukraine-abu-dhabi-peace-talks-january-kremlin.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 04:12:21 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-istanbul-tower-topples-highway-demolition-no-one-hurt.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Death Toll in Leverkusen Building Collapse Rises to Seven as Resident Is Investigated</title>
-      <link>https://wireminute.com/s/two-dead-ten-missing-leverkusen-apartment-collapse-germany.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/two-dead-ten-missing-leverkusen-apartment-collapse-germany.html</guid>
-      <description>Rescuers in the western German city of Leverkusen have recovered a seventh body from a collapsed apartment block, while police investigate whether a resident deliberately set off the blast that brought it down.</description>
-      <pubDate>Tue, 29 Dec 2026 03:55:06 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-two-dead-ten-missing-leverkusen-apartment-collapse-germany.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
