@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:44:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:13:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Houthis Claim Attacks on Saudi Energy Sites and Warn Seven Red Sea Ports to Evacuate</title>
+      <link>https://wireminute.com/s/houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.html</guid>
+      <description>Yemen&apos;s Houthis say they struck energy sites and an airport inside Saudi Arabia and have told seven Saudi Red Sea ports to evacuate, a claim Riyadh has not confirmed.</description>
+      <pubDate>Wed, 30 Dec 2026 04:13:03 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Says Rubio in Daily Talks With Cuba as Washington Pushes for Free Cuba</title>
       <link>https://wireminute.com/s/trump-rubio-daily-talks-cuba-free-cuba-terms.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Mon, 28 Dec 2026 04:03:25 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-japan-executes-uematsu-care-home-mass-killer-nishiyama.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Megaspeed Charged in Singapore Over $161.8 Million Nvidia Server Transfer</title>
-      <link>https://wireminute.com/s/singapore-charges-megaspeed-161-million-nvidia-servers.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/singapore-charges-megaspeed-161-million-nvidia-servers.html</guid>
-      <description>Singapore has brought criminal charges against Megaspeed International, accusing the cloud computing firm of conspiring to move 576 servers containing Nvidia chips worth about $161.8 million.</description>
-      <pubDate>Mon, 28 Dec 2026 02:56:42 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-singapore-charges-megaspeed-161-million-nvidia-servers.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
