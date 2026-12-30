@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:18:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:07:29 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Netanyahu Says He Never Warned Trump of Cuba Drone Threat</title>
+      <link>https://wireminute.com/s/netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.html</guid>
+      <description>Benjamin Netanyahu has denied knowing anything about a Cuban danger to the United States, rejecting a report that Israeli intelligence told Washington Iran had sent attack drones to the island.</description>
+      <pubDate>Wed, 30 Dec 2026 21:07:29 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Spain&apos;s King Nominates Feijoo to Lead First Right-Wing Government in Eight Years</title>
       <link>https://wireminute.com/s/spain-king-nominates-feijoo-prime-minister-vox-support.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 01:04:57 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-more-than-10-killed-reported-saudi-strike-mocha-yemen.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Trump Accuses Cuba of Funding Black Lives Matter, Offers No Evidence</title>
-      <link>https://wireminute.com/s/trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.html</guid>
-      <description>President Donald Trump has claimed Havana bankrolled Black Lives Matter and unrest in Minnesota while defending US strikes on Cuba, but his administration has shown no proof for the charge.</description>
-      <pubDate>Tue, 29 Dec 2026 00:26:32 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-trump-accuses-cuba-funding-black-lives-matter-minnesota-unrest.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
