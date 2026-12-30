@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:07:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:42:16 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ukraine and Russia Begin Second 48-Hour New Year Ceasefire</title>
+      <link>https://wireminute.com/s/ukraine-russia-second-48-hour-new-year-ceasefire.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-russia-second-48-hour-new-year-ceasefire.html</guid>
+      <description>A second 48-hour pause in the fighting between Ukraine and Russia took effect late on Wednesday, hours after deadly strikes on both sides of the border.</description>
+      <pubDate>Wed, 30 Dec 2026 21:42:16 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-russia-second-48-hour-new-year-ceasefire.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Netanyahu Says He Never Warned Trump of Cuba Drone Threat</title>
       <link>https://wireminute.com/s/netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 01:59:54 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-southern-australia-catastrophic-bushfire-warning-melbourne-extreme.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>At Least 15 Killed in Reported Saudi Strike on Yemen&apos;s Mocha Coast</title>
-      <link>https://wireminute.com/s/more-than-10-killed-reported-saudi-strike-mocha-yemen.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/more-than-10-killed-reported-saudi-strike-mocha-yemen.html</guid>
-      <description>The reported death toll from an attack on the Red Sea port of Mocha has risen to at least 15, with children among the wounded and rescuers said to have been hit as they reached the scene.</description>
-      <pubDate>Tue, 29 Dec 2026 01:04:57 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-more-than-10-killed-reported-saudi-strike-mocha-yemen.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
