@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:42:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:57:39 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Iran Warns It Is &apos;Locked and Loaded&apos; as Trump Weighs New Strikes</title>
+      <link>https://wireminute.com/s/iran-locked-loaded-painful-war-trump-new-strikes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/iran-locked-loaded-painful-war-trump-new-strikes.html</guid>
+      <description>Iran has warned that its armed forces are ready to answer any fresh American attack, as US President Donald Trump weighs a new round of major strikes and Tehran threatens a wider, more painful war across the Middle East.</description>
+      <pubDate>Thu, 31 Dec 2026 12:57:39 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-iran-locked-loaded-painful-war-trump-new-strikes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Nine-Year-Old Roma Girl Shot Dead in Hungary After Racist Threats Were Reported</title>
       <link>https://wireminute.com/s/hungary-roma-girl-nine-shot-dead-racist-threats-zalaszentbalazs.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 06:43:23 GMT</pubDate>
       <category>Technology</category>
       <enclosure url="https://wireminute.com/images/thumb-hacker-stole-code-google-gemini-4-hydrogen-carbon.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Houthis Claim Attacks on Saudi Energy Sites and Warn Seven Red Sea Ports to Evacuate</title>
-      <link>https://wireminute.com/s/houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.html</guid>
-      <description>Yemen&apos;s Houthis say they struck energy sites and an airport inside Saudi Arabia and have told seven Saudi Red Sea ports to evacuate, a claim Riyadh has not confirmed.</description>
-      <pubDate>Wed, 30 Dec 2026 04:13:03 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-houthis-claim-saudi-energy-attacks-warn-seven-red-sea-ports.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
