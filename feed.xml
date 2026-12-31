@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:17:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:41:43 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Explosion Heard in Riyadh After Houthis Threaten Al Majdoul Tower, Alert Lifted</title>
+      <link>https://wireminute.com/s/explosion-heard-riyadh-houthis-threaten-al-majdoul-tower.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/explosion-heard-riyadh-houthis-threaten-al-majdoul-tower.html</guid>
+      <description>An explosion was heard in Riyadh early on Thursday after Yemen&apos;s Houthis told people to leave the Al Majdoul Tower, and Saudi authorities briefly warned residents near the skyscraper of a hostile aerial threat before lifting the alert about ten minutes later.</description>
+      <pubDate>Thu, 31 Dec 2026 00:41:43 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-explosion-heard-riyadh-houthis-threaten-al-majdoul-tower.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Fed Officials Lean Toward More Rate Hikes as Inflation Fight Stalls</title>
       <link>https://wireminute.com/s/fed-officials-lean-more-rate-hikes-inflation-stalls.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 04:23:22 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-hasina-turned-back-border-bangladesh-clashes-11-dead.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Istanbul Tower Topples Toward Highway During Demolition, No One Hurt</title>
-      <link>https://wireminute.com/s/istanbul-tower-topples-highway-demolition-no-one-hurt.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/istanbul-tower-topples-highway-demolition-no-one-hurt.html</guid>
-      <description>An 11 storey block being pulled down in western Istanbul fell toward one of the city&apos;s busiest roads on Monday, scattering concrete across traffic lanes yet leaving nobody injured.</description>
-      <pubDate>Tue, 29 Dec 2026 04:12:21 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-istanbul-tower-topples-highway-demolition-no-one-hurt.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
