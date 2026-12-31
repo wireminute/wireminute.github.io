@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:41:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:11:52 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Oil Jumps 5% as Trump Weighs New Strikes on Iran</title>
+      <link>https://wireminute.com/s/oil-jumps-five-percent-trump-weighs-new-iran-strikes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/oil-jumps-five-percent-trump-weighs-new-iran-strikes.html</guid>
+      <description>Oil prices surged about 5% on Thursday after reports that US President Donald Trump is seriously weighing a fresh round of major military strikes against Iran, with no final decision yet made.</description>
+      <pubDate>Thu, 31 Dec 2026 10:11:52 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-oil-jumps-five-percent-trump-weighs-new-iran-strikes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>28 Dead and 63 Missing After Avalanche Buries Kashmir Village</title>
       <link>https://wireminute.com/s/kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 02:01:40 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-arrests-maduro-linked-businessman-walid-el-hage-food-aid-case.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russia and Ukraine to Exchange 1,400 Prisoners in Final Part of Largest Swap</title>
-      <link>https://wireminute.com/s/russia-ukraine-exchange-1400-prisoners-december-30-31.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russia-ukraine-exchange-1400-prisoners-december-30-31.html</guid>
-      <description>Russia and Ukraine will exchange 1,400 prisoners of war on Wednesday and Thursday, completing the biggest swap of the nearly five-year war and bringing hundreds of families a New Year reunion.</description>
-      <pubDate>Wed, 30 Dec 2026 01:13:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-exchange-1400-prisoners-december-30-31.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
