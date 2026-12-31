@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:12:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:45:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Signs Law Locking Chinese Cars Out of America Until at Least 2042</title>
+      <link>https://wireminute.com/s/trump-signs-law-banning-chinese-cars-us-until-2042.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-signs-law-banning-chinese-cars-us-until-2042.html</guid>
+      <description>President Donald Trump has signed a law barring Chinese cars from the United States until at least 2042, shutting the world&apos;s most profitable car market to Beijing&apos;s automakers for a generation.</description>
+      <pubDate>Thu, 31 Dec 2026 06:45:13 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-signs-law-banning-chinese-cars-us-until-2042.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UN Demands Cuba Find Missing Opposition Leader Seized After US Strike</title>
       <link>https://wireminute.com/s/un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 06:58:39 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-qatari-gas-carrier-bu-samra-hit-hormuz-crew-unhurt.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UN Warns Sudan Border Fighting Could Spark Wider Regional War</title>
-      <link>https://wireminute.com/s/un-warns-sudan-ethiopia-border-fighting-regional-war.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/un-warns-sudan-ethiopia-border-fighting-regional-war.html</guid>
-      <description>The United Nations has warned that fighting along Sudan&apos;s border with Ethiopia could pull the wider Horn of Africa into conflict, after thousands of civilians fled clashes in Gedaref state and Khartoum accused its neighbour of backing paramilitary attacks.</description>
-      <pubDate>Tue, 29 Dec 2026 05:52:34 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-un-warns-sudan-ethiopia-border-fighting-regional-war.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
