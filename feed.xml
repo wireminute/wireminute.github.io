@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:27:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:57:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Child Killed in Kharkiv Car as Drone Hits During New Year Truce</title>
+      <link>https://wireminute.com/s/child-killed-kharkiv-car-drone-new-year-truce.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/child-killed-kharkiv-car-drone-new-year-truce.html</guid>
+      <description>A child died and two relatives were wounded when a drone struck their car in Kharkiv on Thursday, a killing on the first full day of a New Year ceasefire that was meant to silence the war for 48 hours.</description>
+      <pubDate>Thu, 31 Dec 2026 21:57:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-child-killed-kharkiv-car-drone-new-year-truce.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Cuba Puts Armed Vehicles and Soldiers on Havana Streets After US Strikes</title>
       <link>https://wireminute.com/s/cuba-armed-vehicles-soldiers-havana-streets-after-us-strikes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 10:29:13 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-gaza-rain-floods-displacement-tents-22-dead-winter-storms.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two F-16 Jets Collide and Catch Fire at Tucson Airport, Pilots Safe</title>
-      <link>https://wireminute.com/s/two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.html</guid>
-      <description>Two United States F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona on Tuesday and both aircraft caught fire, but the pilots escaped without apparent injuries.</description>
-      <pubDate>Wed, 30 Dec 2026 10:11:44 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
