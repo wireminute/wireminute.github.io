@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:57:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:44:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>1,400 Prisoners Home for New Year as Russia Accuses Ukraine of Breaking Truce</title>
+      <link>https://wireminute.com/s/russia-ukraine-complete-1400-prisoner-swap-truce-accusations.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/russia-ukraine-complete-1400-prisoner-swap-truce-accusations.html</guid>
+      <description>Russia and Ukraine completed a two day prisoner exchange on Thursday that sent 1,400 servicemen home for the New Year, even as Moscow accused Kyiv of repeatedly violating the holiday ceasefire now in force.</description>
+      <pubDate>Thu, 31 Dec 2026 15:44:13 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-complete-1400-prisoner-swap-truce-accusations.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iran Warns It Is &apos;Locked and Loaded&apos; as Trump Weighs New Strikes</title>
       <link>https://wireminute.com/s/iran-locked-loaded-painful-war-trump-new-strikes.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 08:23:07 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-north-korea-record-7-billion-crypto-theft-2026-seoul.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hacker Stole Code From Two Google Gemini AI Models in Christmas Breach</title>
-      <link>https://wireminute.com/s/hacker-stole-code-google-gemini-4-hydrogen-carbon.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hacker-stole-code-google-gemini-4-hydrogen-carbon.html</guid>
-      <description>Google says an intruder broke into a testing system over Christmas and copied code linked to its Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models.</description>
-      <pubDate>Wed, 30 Dec 2026 06:43:23 GMT</pubDate>
-      <category>Technology</category>
-      <enclosure url="https://wireminute.com/images/thumb-hacker-stole-code-google-gemini-4-hydrogen-carbon.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
