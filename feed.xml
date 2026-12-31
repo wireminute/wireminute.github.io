@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:13:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:44:00 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hackers Cost Woolworths $647 Million in Christmas Sales as Online Shopping Stays Shut</title>
+      <link>https://wireminute.com/s/woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.html</guid>
+      <description>Australia&apos;s biggest supermarket chain says cyberattacks wiped about A$1 billion, or $647 million, from its sales in just over three weeks, and shoppers will have to wait until late January before online orders return.</description>
+      <pubDate>Thu, 31 Dec 2026 03:44:00 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>California Storm Postpones Rose Parade as Floods Force Evacuations</title>
       <link>https://wireminute.com/s/california-storm-rose-parade-postponed-floods-evacuations.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 04:51:11 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gunmen Kill 42 in Two Attacks in Northern Mozambique, 16 Still Missing</title>
-      <link>https://wireminute.com/s/mozambique-gunmen-kill-42-market-chapel-attacks-16-missing.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/mozambique-gunmen-kill-42-market-chapel-attacks-16-missing.html</guid>
-      <description>Police have confirmed that a Christmas Day shooting at a market and an earlier raid on worshippers at a chapel together left at least 42 people dead in the country&apos;s insurgency-hit north.</description>
-      <pubDate>Tue, 29 Dec 2026 04:35:52 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-mozambique-gunmen-kill-42-market-chapel-attacks-16-missing.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
