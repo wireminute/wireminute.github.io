@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:12:59 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UN Demands Cuba Find Missing Opposition Leader Seized After US Strike</title>
+      <link>https://wireminute.com/s/un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.html</guid>
+      <description>A United Nations committee has opened an urgent case over Manuel Cuesta Morua, the Cuban opposition figure taken from his Havana home hours after the US attack on the port and not heard from since.</description>
+      <pubDate>Thu, 31 Dec 2026 04:12:59 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Hackers Cost Woolworths $647 Million in Christmas Sales as Online Shopping Stays Shut</title>
       <link>https://wireminute.com/s/woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Tue, 29 Dec 2026 05:52:34 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-warns-sudan-ethiopia-border-fighting-regional-war.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Falling Trees Kill Three as East Coast Storm Buries Roads in Snow</title>
-      <link>https://wireminute.com/s/us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.html</guid>
-      <description>A fast strengthening storm tore up the United States East Coast on Monday, killing three people in falling tree incidents, dumping up to about 20 inches of snow in the Appalachians and leaving hundreds of thousands without power.</description>
-      <pubDate>Tue, 29 Dec 2026 04:51:11 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-east-coast-storm-kills-three-falling-trees-snow-strands-drivers.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
