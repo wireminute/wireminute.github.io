@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:44:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:12:24 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Panama Ex-President Martinelli Gets 10 Years for Laundering Odebrecht Bribes</title>
+      <link>https://wireminute.com/s/panama-ex-president-martinelli-10-years-odebrecht-money-laundering.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/panama-ex-president-martinelli-10-years-odebrecht-money-laundering.html</guid>
+      <description>A court in Panama has handed former president Ricardo Martinelli a 10 year prison term for washing bribe money tied to Brazilian builder Odebrecht, a second long sentence for a man now living under asylum abroad.</description>
+      <pubDate>Thu, 31 Dec 2026 19:12:24 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-panama-ex-president-martinelli-10-years-odebrecht-money-laundering.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>1,400 Prisoners Home for New Year as Russia Accuses Ukraine of Breaking Truce</title>
       <link>https://wireminute.com/s/russia-ukraine-complete-1400-prisoner-swap-truce-accusations.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 09:41:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>North Korea Stole Record $7 Billion in Crypto in 2026, Seoul Says</title>
-      <link>https://wireminute.com/s/north-korea-record-7-billion-crypto-theft-2026-seoul.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/north-korea-record-7-billion-crypto-theft-2026-seoul.html</guid>
-      <description>North Korean hackers took a record $7 billion in cryptocurrency from overseas firms this year, South Korea&apos;s spy agency says, with one huge exchange breach making up most of the total.</description>
-      <pubDate>Wed, 30 Dec 2026 08:23:07 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-north-korea-record-7-billion-crypto-theft-2026-seoul.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
