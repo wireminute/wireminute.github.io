@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:03:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:36:41 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>One Palestinian Killed Every Six Hours in 2026, Israeli Rights Group Says</title>
+      <link>https://wireminute.com/s/israel-killed-palestinian-every-six-hours-2026-btselem.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/israel-killed-palestinian-every-six-hours-2026-btselem.html</guid>
+      <description>Israel killed 1,535 Palestinians in Gaza and the occupied West Bank during 2026, an average of four people a day, the Israeli rights group B&apos;Tselem reported.</description>
+      <pubDate>Thu, 31 Dec 2026 08:36:41 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-israel-killed-palestinian-every-six-hours-2026-btselem.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Al Jazeera Cameraman Killed as Second Drone Hits His Sudan Hotel Room</title>
       <link>https://wireminute.com/s/al-jazeera-cameraman-killed-drone-strike-sudan-hotel.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 00:42:02 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-palestinian-american-father-hatem-mohtaseb-held-ofer-prison-no-charge.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Israel to Join UNICEF Board on January 1 Despite Gaza Child Deaths</title>
-      <link>https://wireminute.com/s/israel-joins-unicef-board-january-1-gaza-child-deaths.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/israel-joins-unicef-board-january-1-gaza-child-deaths.html</guid>
-      <description>Israel will take a seat on the governing board of the UN children&apos;s agency UNICEF on Friday, a move drawing sharp criticism because its military remains listed by the UN for grave violations against children and nearly 22,000 Palestinian children have been killed in Gaza.</description>
-      <pubDate>Tue, 29 Dec 2026 22:27:43 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-israel-joins-unicef-board-january-1-gaza-child-deaths.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
