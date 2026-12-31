@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:36:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:41:31 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Around 60 Feared Buried as Avalanche Hits Kashmir Village</title>
+      <link>https://wireminute.com/s/kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.html</guid>
+      <description>An avalanche struck the remote GG Sheikh village in the Gurez area of India-administered Kashmir early on Thursday, with the regional chief minister warning the death toll could reach about 60.</description>
+      <pubDate>Thu, 31 Dec 2026 09:41:31 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>One Palestinian Killed Every Six Hours in 2026, Israeli Rights Group Says</title>
       <link>https://wireminute.com/s/israel-killed-palestinian-every-six-hours-2026-btselem.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 01:13:19 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-exchange-1400-prisoners-december-30-31.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Lawmakers Demand Release of Palestinian-American Father Held Without Charge in Ofer Prison</title>
-      <link>https://wireminute.com/s/palestinian-american-father-hatem-mohtaseb-held-ofer-prison-no-charge.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/palestinian-american-father-hatem-mohtaseb-held-ofer-prison-no-charge.html</guid>
-      <description>Hatem Mohtaseb, a Palestinian-American father from Southern California, has been held in Israel&apos;s Ofer Prison without charge since Sunday, his pregnant wife says, prompting US lawmakers to demand his immediate release.</description>
-      <pubDate>Wed, 30 Dec 2026 00:42:02 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-palestinian-american-father-hatem-mohtaseb-held-ofer-prison-no-charge.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
