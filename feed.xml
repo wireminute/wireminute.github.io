@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:57:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:12:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thousands Stranded in Cuba as Trump Vows to Get Americans Out</title>
+      <link>https://wireminute.com/s/trump-working-get-stranded-americans-out-cuba.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-working-get-stranded-americans-out-cuba.html</guid>
+      <description>President Donald Trump said on Thursday that Washington is trying to bring home Americans stuck in Cuba, four days after US strikes on Havana disrupted flights and left thousands with no clear way off the island.</description>
+      <pubDate>Thu, 31 Dec 2026 22:12:58 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-working-get-stranded-americans-out-cuba.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Child Killed in Kharkiv Car as Drone Hits During New Year Truce</title>
       <link>https://wireminute.com/s/child-killed-kharkiv-car-drone-new-year-truce.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 12:43:07 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-bangladesh-army-crackdown-hasina-failed-return-17-dead.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Heavy Rain Floods Gaza Displacement Tents as Winter Storm Death Toll Reaches 22</title>
-      <link>https://wireminute.com/s/gaza-rain-floods-displacement-tents-22-dead-winter-storms.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gaza-rain-floods-displacement-tents-22-dead-winter-storms.html</guid>
-      <description>Heavy rain has flooded displacement sites across Gaza for a second day, leaving thousands of families in soaked tents while officials warn that winter storms have already killed 22 people, among them five children lost to the cold.</description>
-      <pubDate>Wed, 30 Dec 2026 10:29:13 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-gaza-rain-floods-displacement-tents-22-dead-winter-storms.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
