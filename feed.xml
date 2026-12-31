@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:12:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:27:05 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cuba Puts Armed Vehicles and Soldiers on Havana Streets After US Strikes</title>
+      <link>https://wireminute.com/s/cuba-armed-vehicles-soldiers-havana-streets-after-us-strikes.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/cuba-armed-vehicles-soldiers-havana-streets-after-us-strikes.html</guid>
+      <description>Havana residents woke on Thursday to armed vehicles, anti-aircraft batteries and rifle-carrying soldiers at key points across the capital, a rare street deployment three days after American strikes near the port.</description>
+      <pubDate>Thu, 31 Dec 2026 19:27:05 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-cuba-armed-vehicles-soldiers-havana-streets-after-us-strikes.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Panama Ex-President Martinelli Gets 10 Years for Laundering Odebrecht Bribes</title>
       <link>https://wireminute.com/s/panama-ex-president-martinelli-10-years-odebrecht-money-laundering.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 10:11:44 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-two-f-16-jets-collide-catch-fire-tucson-airport-pilots-safe.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russian Strikes Trap 223 Miners Underground Hours Before New Year Truce</title>
-      <link>https://wireminute.com/s/russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.html</guid>
-      <description>Russian missile and drone attacks cut power across Kyiv and nine other Ukrainian regions on Wednesday, killing at least one person and leaving 223 miners trapped below ground in Kryvyi Rih.</description>
-      <pubDate>Wed, 30 Dec 2026 09:41:19 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russian-strikes-trap-223-miners-kryvyi-rih-kyiv-new-year-truce.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
