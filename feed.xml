@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:12:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:28:03 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US Chip Curbs on China Become Law as Trump Lets Bill Take Effect Unsigned</title>
+      <link>https://wireminute.com/s/us-chip-curbs-china-law-trump-no-signature-trade-tensions.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/us-chip-curbs-china-law-trump-no-signature-trade-tensions.html</guid>
+      <description>Tough new American restrictions on China&apos;s access to advanced computer chips have become law after President Donald Trump declined to sign the measure but also chose not to veto it, setting up a fresh test of the trade truce between the world&apos;s two largest economies.</description>
+      <pubDate>Fri, 01 Jan 2027 22:28:03 GMT</pubDate>
+      <category>Technology</category>
+      <enclosure url="https://wireminute.com/images/thumb-us-chip-curbs-china-law-trump-no-signature-trade-tensions.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>UN Peacekeepers Begin Leaving Southern Lebanon After 48 Years as Mandate Ends</title>
       <link>https://wireminute.com/s/unifil-begins-withdrawal-lebanon-mandate-ends-2027.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 10:11:52 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-oil-jumps-five-percent-trump-weighs-new-iran-strikes.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Kashmir Avalanche Death Toll Rises to 72 as Rescue Halts in Gurez</title>
-      <link>https://wireminute.com/s/kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.html</guid>
-      <description>The death toll from a series of avalanches in the Gurez sector of India administered Kashmir has risen to 72, with ten people still missing and rescue work paused by darkness and bad weather, officials said on Friday.</description>
-      <pubDate>Thu, 31 Dec 2026 09:41:31 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-kashmir-avalanche-sixty-feared-buried-gg-sheikh-village.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
