@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:12:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:26:18 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pakistan Warns Afghan Taliban of Retribution for Harbouring Militants</title>
+      <link>https://wireminute.com/s/pakistan-warns-afghan-taliban-retribution-harbouring-militants.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/pakistan-warns-afghan-taliban-retribution-harbouring-militants.html</guid>
+      <description>Pakistan&apos;s top military spokesman has warned Afghanistan&apos;s Taliban rulers that there will be retribution if they keep sheltering armed groups that attack across the border.</description>
+      <pubDate>Fri, 01 Jan 2027 10:26:18 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-pakistan-warns-afghan-taliban-retribution-harbouring-militants.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>China Vows Countermeasures After US Bans Chinese Cars Until 2042</title>
       <link>https://wireminute.com/s/china-vows-countermeasures-us-law-banning-chinese-cars-2042.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 21:42:16 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-ukraine-russia-second-48-hour-new-year-ceasefire.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Netanyahu Says He Never Warned Trump of Cuba Drone Threat</title>
-      <link>https://wireminute.com/s/netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.html</guid>
-      <description>Benjamin Netanyahu has denied knowing anything about a Cuban danger to the United States, rejecting a report that Israeli intelligence told Washington Iran had sent attack drones to the island.</description>
-      <pubDate>Wed, 30 Dec 2026 21:07:29 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
