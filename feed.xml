@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:57:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:13:17 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Xi Urges More Taiwanese to Back Reunification in Softer New Year Appeal</title>
+      <link>https://wireminute.com/s/xi-urges-taiwan-support-reunification-new-year-address.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/xi-urges-taiwan-support-reunification-new-year-address.html</guid>
+      <description>China&apos;s President Xi Jinping used his New Year address to invite more people in Taiwan to support what Beijing calls reunification, choosing family language over threats days after Donald Trump unsettled Taipei by suggesting the island was part of China.</description>
+      <pubDate>Fri, 01 Jan 2027 01:13:17 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-xi-urges-taiwan-support-reunification-new-year-address.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Hands EPA Chief Lee Zeldin Second Job as Acting UN Ambassador</title>
       <link>https://wireminute.com/s/trump-names-epa-chief-lee-zeldin-acting-un-ambassador.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 15:42:47 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-gucci-owner-kering-shares-fall-boss-milks-clients-like-cows.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UAE Orders Trial of flydubai Co-Pilot Over Plot to Crash Flight Into Tel Aviv Airport</title>
-      <link>https://wireminute.com/s/uae-orders-trial-flydubai-co-pilot-crash-plot-tel-aviv.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/uae-orders-trial-flydubai-co-pilot-crash-plot-tel-aviv.html</guid>
-      <description>The United Arab Emirates has ordered an Omani flydubai co-pilot to stand trial on hijacking and attempted murder charges, three months after he allegedly attacked his captain with an axe and tried to crash a Dubai to Tel Aviv flight carrying about 180 people.</description>
-      <pubDate>Wed, 30 Dec 2026 13:27:38 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-uae-orders-trial-flydubai-co-pilot-crash-plot-tel-aviv.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
