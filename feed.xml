@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:13:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:41:49 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Says No Iran Strikes Imminent as Tehran Warns It Is Ready for War</title>
+      <link>https://wireminute.com/s/trump-no-imminent-iran-strikes-tehran-ready-war-regional-talks.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-no-imminent-iran-strikes-tehran-ready-war-regional-talks.html</guid>
+      <description>Donald Trump has said no fresh US attacks on Iran are imminent, even as Tehran warned it is more prepared for war than ever and regional foreign ministers prepared to travel there for talks on Sunday.</description>
+      <pubDate>Fri, 01 Jan 2027 06:41:49 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-no-imminent-iran-strikes-tehran-ready-war-regional-talks.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Xi Urges More Taiwanese to Back Reunification in Softer New Year Appeal</title>
       <link>https://wireminute.com/s/xi-urges-taiwan-support-reunification-new-year-address.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 16:12:07 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-man-parachutes-leaning-tower-pisa-police-stop-van.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gucci Owner&apos;s Shares Slide After Boss Calls Top Clients Cows to Be Milked</title>
-      <link>https://wireminute.com/s/gucci-owner-kering-shares-fall-boss-milks-clients-like-cows.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/gucci-owner-kering-shares-fall-boss-milks-clients-like-cows.html</guid>
-      <description>Shares in Kering, the French group behind Gucci, fell sharply on Wednesday after leaked footage showed its chief executive describing the luxury house&apos;s biggest spenders as crazies who are milked like cows.</description>
-      <pubDate>Wed, 30 Dec 2026 15:42:47 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-gucci-owner-kering-shares-fall-boss-milks-clients-like-cows.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
