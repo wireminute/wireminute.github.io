@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:42:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:14:31 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Four Dead and 13 Missing After Flash Floods Sweep Sulawesi Villages</title>
+      <link>https://wireminute.com/s/indonesia-sulawesi-flash-floods-four-dead-13-missing.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/indonesia-sulawesi-flash-floods-four-dead-13-missing.html</guid>
+      <description>Torrential rain sent flash floods through villages in Indonesia&apos;s Central Sulawesi province, leaving at least four people dead and 13 unaccounted for as rescuers search communities cut off by washed away bridges.</description>
+      <pubDate>Fri, 01 Jan 2027 13:14:31 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-indonesia-sulawesi-flash-floods-four-dead-13-missing.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Six Civilians Killed in Ukraine During New Year Truce, Kyiv Says</title>
       <link>https://wireminute.com/s/ukraine-six-civilians-killed-new-year-truce-russia-violations.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 23:17:35 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-fed-officials-lean-more-rate-hikes-inflation-stalls.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Russia and Ukraine Could Return to Abu Dhabi Talks in January, Kremlin Says</title>
-      <link>https://wireminute.com/s/russia-ukraine-abu-dhabi-peace-talks-january-kremlin.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/russia-ukraine-abu-dhabi-peace-talks-january-kremlin.html</guid>
-      <description>Moscow says American envoys are working to bring Russian and Ukrainian negotiators back to Abu Dhabi as early as January, after a phone call between Vladimir Putin and Donald Trump.</description>
-      <pubDate>Wed, 30 Dec 2026 22:27:52 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-abu-dhabi-peace-talks-january-kremlin.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
