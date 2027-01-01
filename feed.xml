@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:42:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:56:58 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Three Crew Missing, Two of Them Indian, After Tanker Hit Near Hormuz</title>
+      <link>https://wireminute.com/s/three-crew-missing-two-indians-tanker-hit-hormuz-al-faya.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/three-crew-missing-two-indians-tanker-hit-hormuz-al-faya.html</guid>
+      <description>Three crew members, including two Indians, are missing after a projectile struck the Liberia-flagged supertanker MT Al Faya as it sailed toward Fujairah for a Strait of Hormuz transit, India&apos;s shipping minister said.</description>
+      <pubDate>Fri, 01 Jan 2027 09:56:58 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-three-crew-missing-two-indians-tanker-hit-hormuz-al-faya.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israeli Strikes Kill at Least 14 in Gaza as New Year Begins, Family of Seven Among Dead</title>
       <link>https://wireminute.com/s/israeli-strikes-kill-14-gaza-new-year-family-children.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 20:18:12 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-spain-king-nominates-feijoo-prime-minister-vox-support.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>South Korea Blocks Naver&apos;s $11 Billion Takeover of Upbit Owner Dunamu</title>
-      <link>https://wireminute.com/s/south-korea-blocks-naver-11-billion-upbit-takeover-dunamu.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/south-korea-blocks-naver-11-billion-upbit-takeover-dunamu.html</guid>
-      <description>South Korea&apos;s competition watchdog has stopped internet giant Naver from buying Dunamu, the company behind the country&apos;s biggest crypto exchange Upbit, in a deal worth about $11.3 billion, warning the merged group could dominate payments, trading and a future won stablecoin market.</description>
-      <pubDate>Wed, 30 Dec 2026 19:13:30 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-south-korea-blocks-naver-11-billion-upbit-takeover-dunamu.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
