@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:14:48 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>New Year Bonfire Blast in Northern France Injures 23, Six Critically</title>
+      <link>https://wireminute.com/s/france-new-year-bonfire-blast-montataire-23-injured-six-critical.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/france-new-year-bonfire-blast-montataire-23-injured-six-critical.html</guid>
+      <description>A blast as a New Year bonfire was being lit in Montataire, north of Paris, injured 23 people minutes before midnight, six of them critically, French authorities said.</description>
+      <pubDate>Fri, 01 Jan 2027 16:14:48 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-france-new-year-bonfire-blast-montataire-23-injured-six-critical.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lebanon Army Says 24 Wounded as Beirut Protests Turn Violent</title>
       <link>https://wireminute.com/s/lebanon-army-24-wounded-beirut-protests-hezbollah-disarmament.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 04:12:59 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hackers Cost Woolworths $647 Million in Christmas Sales as Online Shopping Stays Shut</title>
-      <link>https://wireminute.com/s/woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.html</guid>
-      <description>Australia&apos;s biggest supermarket chain says cyberattacks wiped about A$1 billion, or $647 million, from its sales in just over three weeks, and shoppers will have to wait until late January before online orders return.</description>
-      <pubDate>Thu, 31 Dec 2026 03:44:00 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-woolworths-cyberattacks-647-million-sales-hit-online-shopping-january.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
