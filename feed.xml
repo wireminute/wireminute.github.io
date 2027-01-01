@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:26:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:42:53 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Six Civilians Killed in Ukraine During New Year Truce, Kyiv Says</title>
+      <link>https://wireminute.com/s/ukraine-six-civilians-killed-new-year-truce-russia-violations.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ukraine-six-civilians-killed-new-year-truce-russia-violations.html</guid>
+      <description>Ukraine says six civilians have been killed and 15 wounded since a two day New Year ceasefire with Russia began, even as the pause brought relief from long range strikes across much of the country.</description>
+      <pubDate>Fri, 01 Jan 2027 12:42:53 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ukraine-six-civilians-killed-new-year-truce-russia-violations.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Pakistan Warns Afghan Taliban of Retribution for Harbouring Militants</title>
       <link>https://wireminute.com/s/pakistan-warns-afghan-taliban-retribution-harbouring-militants.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 22:27:52 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-russia-ukraine-abu-dhabi-peace-talks-january-kremlin.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ukraine and Russia Begin Second 48-Hour New Year Ceasefire</title>
-      <link>https://wireminute.com/s/ukraine-russia-second-48-hour-new-year-ceasefire.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/ukraine-russia-second-48-hour-new-year-ceasefire.html</guid>
-      <description>A second 48-hour pause in the fighting between Ukraine and Russia took effect late on Wednesday, hours after deadly strikes on both sides of the border.</description>
-      <pubDate>Wed, 30 Dec 2026 21:42:16 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-ukraine-russia-second-48-hour-new-year-ceasefire.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
