@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:14:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:28:14 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Uighur Language Loses Equal Status in Xinjiang as Mandarin First Rules Begin</title>
+      <link>https://wireminute.com/s/xinjiang-uighur-language-loses-equal-status-mandarin-rules.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/xinjiang-uighur-language-loses-equal-status-mandarin-rules.html</guid>
+      <description>New language rules in China&apos;s Xinjiang region have ended the Uighur language&apos;s equal official standing beside Mandarin, a change rights advocates say could push a mother tongue further out of schools, offices and public life.</description>
+      <pubDate>Fri, 01 Jan 2027 13:28:14 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-xinjiang-uighur-language-loses-equal-status-mandarin-rules.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Four Dead and 13 Missing After Flash Floods Sweep Sulawesi Villages</title>
       <link>https://wireminute.com/s/indonesia-sulawesi-flash-floods-four-dead-13-missing.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 00:41:43 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-explosion-heard-riyadh-houthis-threaten-al-majdoul-tower.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Fed Officials Lean Toward More Rate Hikes as Inflation Fight Stalls</title>
-      <link>https://wireminute.com/s/fed-officials-lean-more-rate-hikes-inflation-stalls.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/fed-officials-lean-more-rate-hikes-inflation-stalls.html</guid>
-      <description>Almost all Federal Reserve officials expected borrowing costs to rise again in 2027 when they met in December, minutes released on Wednesday show, with most saying progress toward 2 percent inflation had stalled.</description>
-      <pubDate>Wed, 30 Dec 2026 23:17:35 GMT</pubDate>
-      <category>Business</category>
-      <enclosure url="https://wireminute.com/images/thumb-fed-officials-lean-more-rate-hikes-inflation-stalls.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
