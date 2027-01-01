@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:12:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:42:28 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ethiopia&apos;s Abiy Accuses Outside Parties of Using Sudan War to Settle Scores</title>
+      <link>https://wireminute.com/s/ethiopia-abiy-accuses-outside-parties-sudan-war-egypt-arab-league.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/ethiopia-abiy-accuses-outside-parties-sudan-war-egypt-arab-league.html</guid>
+      <description>Ethiopian Prime Minister Abiy Ahmed has accused unnamed outside parties of exploiting Sudan&apos;s civil war against his country, while rejecting claims that Addis Ababa is interfering in the conflict across its northern border.</description>
+      <pubDate>Fri, 01 Jan 2027 21:42:28 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-ethiopia-abiy-accuses-outside-parties-sudan-war-egypt-arab-league.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Israeli Tanks Push Into Southern Syria as New Year Opens With Three Incursions</title>
       <link>https://wireminute.com/s/israeli-tanks-advance-southern-syria-daraa-quneitra-new-year.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 08:03:58 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-al-jazeera-cameraman-killed-drone-strike-sudan-hotel.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>US Quits UNESCO for Third Time, Leaving $757 Million Unpaid</title>
-      <link>https://wireminute.com/s/us-quits-unesco-third-time-757-million-unpaid.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/us-quits-unesco-third-time-757-million-unpaid.html</guid>
-      <description>The United States walked out of UNESCO on Thursday for the third time in its history, leaving the UN education and culture agency with an unpaid balance of $757.1 million.</description>
-      <pubDate>Thu, 31 Dec 2026 07:12:27 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-us-quits-unesco-third-time-757-million-unpaid.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
