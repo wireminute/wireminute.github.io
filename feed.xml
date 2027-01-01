@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:56:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:12:16 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>China Vows Countermeasures After US Bans Chinese Cars Until 2042</title>
+      <link>https://wireminute.com/s/china-vows-countermeasures-us-law-banning-chinese-cars-2042.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/china-vows-countermeasures-us-law-banning-chinese-cars-2042.html</guid>
+      <description>China said on Friday it will hit back against a new American law that shuts Chinese cars out of the United States until at least 2042, calling the ban protectionist and a breach of global trade rules.</description>
+      <pubDate>Fri, 01 Jan 2027 10:12:16 GMT</pubDate>
+      <category>Business</category>
+      <enclosure url="https://wireminute.com/images/thumb-china-vows-countermeasures-us-law-banning-chinese-cars-2042.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Three Crew Missing, Two of Them Indian, After Tanker Hit Near Hormuz</title>
       <link>https://wireminute.com/s/three-crew-missing-two-indians-tanker-hit-hormuz-al-faya.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 21:07:29 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-netanyahu-denies-cuba-drone-intelligence-trump-mar-a-lago.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Spain&apos;s King Nominates Feijoo to Lead First Right-Wing Government in Eight Years</title>
-      <link>https://wireminute.com/s/spain-king-nominates-feijoo-prime-minister-vox-support.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/spain-king-nominates-feijoo-prime-minister-vox-support.html</guid>
-      <description>King Felipe VI has asked conservative leader Alberto Nunez Feijoo to form Spain&apos;s next government, putting the country on course for its first right-wing administration in eight years with the backing of the far-right Vox party.</description>
-      <pubDate>Wed, 30 Dec 2026 20:18:12 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-spain-king-nominates-feijoo-prime-minister-vox-support.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
