@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:14:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:26:13 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Britain Starts Lifelong Tobacco Sales Ban for Anyone Born From 2009</title>
+      <link>https://wireminute.com/s/britain-lifelong-tobacco-sales-ban-born-2009-first-europe.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/britain-lifelong-tobacco-sales-ban-born-2009-first-europe.html</guid>
+      <description>Britain has become the first country in Europe to enforce a generational tobacco ban, making it illegal from Friday to sell cigarettes to people born from 1 January 2009 onward, for life.</description>
+      <pubDate>Fri, 01 Jan 2027 16:26:13 GMT</pubDate>
+      <category>Health</category>
+      <enclosure url="https://wireminute.com/images/thumb-britain-lifelong-tobacco-sales-ban-born-2009-first-europe.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>New Year Bonfire Blast in Northern France Injures 23, Six Critically</title>
       <link>https://wireminute.com/s/france-new-year-bonfire-blast-montataire-23-injured-six-critical.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 06:45:13 GMT</pubDate>
       <category>Business</category>
       <enclosure url="https://wireminute.com/images/thumb-trump-signs-law-banning-chinese-cars-us-until-2042.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>UN Demands Cuba Find Missing Opposition Leader Seized After US Strike</title>
-      <link>https://wireminute.com/s/un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.html</guid>
-      <description>A United Nations committee has opened an urgent case over Manuel Cuesta Morua, the Cuban opposition figure taken from his Havana home hours after the US attack on the port and not heard from since.</description>
-      <pubDate>Thu, 31 Dec 2026 04:12:59 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-un-urgent-action-cuba-opposition-leader-cuesta-morua-missing.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
