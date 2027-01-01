@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:42:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:56:26 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Machado Calls Venezuelans to Streets on January 23 to Demand 2027 Election</title>
+      <link>https://wireminute.com/s/machado-calls-january-23-protests-venezuela-election-2027.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/machado-calls-january-23-protests-venezuela-election-2027.html</guid>
+      <description>Venezuela opposition leader Maria Corina Machado has urged supporters at home and overseas to rally on January 23 and press the interim authorities to name a date for a presidential vote this year.</description>
+      <pubDate>Fri, 01 Jan 2027 21:56:26 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-machado-calls-january-23-protests-venezuela-election-2027.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Ethiopia&apos;s Abiy Accuses Outside Parties of Using Sudan War to Settle Scores</title>
       <link>https://wireminute.com/s/ethiopia-abiy-accuses-outside-parties-sudan-war-egypt-arab-league.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 08:36:41 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-israel-killed-palestinian-every-six-hours-2026-btselem.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Al Jazeera Cameraman Killed as Second Drone Hits His Sudan Hotel Room</title>
-      <link>https://wireminute.com/s/al-jazeera-cameraman-killed-drone-strike-sudan-hotel.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/al-jazeera-cameraman-killed-drone-strike-sudan-hotel.html</guid>
-      <description>Cameraman Al-Tayeb Hassan was killed on Thursday when drones struck the hotel housing his news team in Gedaref, in eastern Sudan near the Ethiopian border.</description>
-      <pubDate>Thu, 31 Dec 2026 08:03:58 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-al-jazeera-cameraman-killed-drone-strike-sudan-hotel.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
