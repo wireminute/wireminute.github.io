@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:43:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:57:18 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump Hands EPA Chief Lee Zeldin Second Job as Acting UN Ambassador</title>
+      <link>https://wireminute.com/s/trump-names-epa-chief-lee-zeldin-acting-un-ambassador.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/trump-names-epa-chief-lee-zeldin-acting-un-ambassador.html</guid>
+      <description>President Donald Trump has given Environmental Protection Agency chief Lee Zeldin a second senior post, naming him acting US envoy to the United Nations with immediate effect while he keeps running the EPA.</description>
+      <pubDate>Fri, 01 Jan 2027 00:57:18 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-trump-names-epa-chief-lee-zeldin-acting-un-ambassador.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Trump Lifts Canada Auto Tariffs to 35% as Carney Warns of Retaliation</title>
       <link>https://wireminute.com/s/trump-raises-canada-auto-tariffs-35-percent-carney.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Wed, 30 Dec 2026 13:27:38 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-uae-orders-trial-flydubai-co-pilot-crash-plot-tel-aviv.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Iran Warns South Korea of Consequences Over Hormuz Naval Expansion</title>
-      <link>https://wireminute.com/s/iran-warns-south-korea-consequences-hormuz-naval-expansion.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/iran-warns-south-korea-consequences-hormuz-naval-expansion.html</guid>
-      <description>Iran has warned South Korea it will face consequences after Seoul widened the mission of its Cheonghae naval unit towards waters south of Oman, closer to the Strait of Hormuz.</description>
-      <pubDate>Wed, 30 Dec 2026 12:57:05 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-iran-warns-south-korea-consequences-hormuz-naval-expansion.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
