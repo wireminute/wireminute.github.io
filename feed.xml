@@ -5,8 +5,17 @@
     <link>https://wireminute.com/</link>
     <description>Breaking news and live world updates from WireMinute: world, politics, business, technology, sports and health, reported in our own words and updated every minute.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:26:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:29:17 GMT</lastBuildDate>
     <atom:link href="https://wireminute.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Colombia Airstrike Kills 31 in Drug Trafficking Group, President Says</title>
+      <link>https://wireminute.com/s/colombia-airstrike-drug-group-31-killed-la-guajira.html</link>
+      <guid isPermaLink="true">https://wireminute.com/s/colombia-airstrike-drug-group-31-killed-la-guajira.html</guid>
+      <description>Colombia&apos;s president says a New Year air strike on an armed drug trafficking group in the north killed at least 31 people, the deadliest of 16 such operations since he took office in August.</description>
+      <pubDate>Sat, 02 Jan 2027 13:29:17 GMT</pubDate>
+      <category>World</category>
+      <enclosure url="https://wireminute.com/images/thumb-colombia-airstrike-drug-group-31-killed-la-guajira.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Iranian Media Report Saeed Jalili Killed With Wife and Son in US-Israeli Strikes</title>
       <link>https://wireminute.com/s/saeed-jalili-reported-killed-us-israeli-strikes-wife-son.html</link>
@@ -267,15 +276,6 @@
       <pubDate>Thu, 31 Dec 2026 12:57:39 GMT</pubDate>
       <category>World</category>
       <enclosure url="https://wireminute.com/images/thumb-iran-locked-loaded-painful-war-trump-new-strikes.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nine-Year-Old Roma Girl Shot Dead in Hungary After Racist Threats Were Reported</title>
-      <link>https://wireminute.com/s/hungary-roma-girl-nine-shot-dead-racist-threats-zalaszentbalazs.html</link>
-      <guid isPermaLink="true">https://wireminute.com/s/hungary-roma-girl-nine-shot-dead-racist-threats-zalaszentbalazs.html</guid>
-      <description>A nine-year-old Roma girl was shot dead in her family home in western Hungary on Wednesday evening, a day after a relative reported racist threats allegedly posted online by the man now detained over her killing.</description>
-      <pubDate>Thu, 31 Dec 2026 12:42:23 GMT</pubDate>
-      <category>World</category>
-      <enclosure url="https://wireminute.com/images/thumb-hungary-roma-girl-nine-shot-dead-racist-threats-zalaszentbalazs.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
